@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="660" viewBox="0 0 880 660" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Two nights with anomalous effective stellar colour response</title>
+<desc>Whole-plate colour term k on Xinglong 60/90 cm plates recorded as blue (GG13 + 103a-O). Gray bands: central 90% of blue / yellow.
+Comparison controls outside plotted hours also pass: 19-24 Jan 1983 spans both sides (14/14); 11 Sep 1980 has preceding controls only (4/4).</desc>
+<rect width="880" height="660" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="16.5" fill="#191919" text-anchor="start" font-weight="bold">Two nights with anomalous effective stellar colour response</text>
+<text x="24.0" y="52.0" font-size="11.8" fill="#666666" text-anchor="start" font-weight="normal">Whole-plate colour term k on Xinglong 60/90 cm plates recorded as blue (GG13 + 103a-O). Gray bands: central 90% of blue / yellow.</text>
+<text x="24.0" y="68.0" font-size="11.8" fill="#666666" text-anchor="start" font-weight="normal">Comparison controls outside plotted hours also pass: 19-24 Jan 1983 spans both sides (14/14); 11 Sep 1980 has preceding controls only (4/4).</text>
+<text x="90.0" y="124.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="bold">Night of 21 to 22 January 1983 (12 flagged; 14/14 controls on neighboring dates pass)</text>
+<rect x="90.0" y="158.6" width="745.0" height="40.1" fill="#efefef"/>
+<rect x="90.0" y="248.2" width="745.0" height="36.5" fill="#efefef"/>
+<text x="96.0" y="172.6" font-size="11.2" fill="#666666" text-anchor="start" font-weight="normal">plates recorded as blue (5-95%)</text>
+<text x="96.0" y="278.7" font-size="11.2" fill="#666666" text-anchor="start" font-weight="normal">plates recorded as yellow (5-95%)</text>
+<line x1="90.0" y1="306.0" x2="835.0" y2="306.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="310.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="90.0" y1="252.9" x2="835.0" y2="252.9" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="256.9" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="90.0" y1="199.8" x2="835.0" y2="199.8" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="203.8" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1</text>
+<line x1="90.0" y1="146.6" x2="835.0" y2="146.6" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="150.6" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1.5</text>
+<text x="90.0" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">18:00</text>
+<text x="214.2" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">20:00</text>
+<text x="338.3" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">22:00</text>
+<text x="462.5" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">00:00</text>
+<text x="586.7" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">02:00</text>
+<text x="710.8" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">04:00</text>
+<text x="835.0" y="322.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">06:00</text>
+<circle cx="561.3" cy="244.1" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="390.1" cy="240.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="415.6" cy="235.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="440.3" cy="239.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="462.5" cy="237.9" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="486.3" cy="243.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="511.8" cy="241.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="534.6" cy="242.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="584.4" cy="244.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="607.5" cy="240.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="628.4" cy="236.6" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="648.2" cy="237.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="668.4" cy="185.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="692.9" cy="182.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="713.5" cy="181.9" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="734.9" cy="177.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="24.0" y="124.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal">k</text>
+<text x="90.0" y="382.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="bold">Night of 11 to 12 September 1980 (10 flagged; 4/4 preceding controls pass, no following controls)</text>
+<rect x="90.0" y="416.6" width="745.0" height="40.1" fill="#efefef"/>
+<rect x="90.0" y="506.2" width="745.0" height="36.5" fill="#efefef"/>
+<text x="96.0" y="430.6" font-size="11.2" fill="#666666" text-anchor="start" font-weight="normal">plates recorded as blue (5-95%)</text>
+<text x="96.0" y="536.7" font-size="11.2" fill="#666666" text-anchor="start" font-weight="normal">plates recorded as yellow (5-95%)</text>
+<line x1="90.0" y1="564.0" x2="835.0" y2="564.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="568.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="90.0" y1="510.9" x2="835.0" y2="510.9" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="514.9" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="90.0" y1="457.8" x2="835.0" y2="457.8" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="461.8" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1</text>
+<line x1="90.0" y1="404.6" x2="835.0" y2="404.6" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="408.6" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1.5</text>
+<text x="90.0" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">18:00</text>
+<text x="214.2" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">20:00</text>
+<text x="338.3" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">22:00</text>
+<text x="462.5" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">00:00</text>
+<text x="586.7" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">02:00</text>
+<text x="710.8" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">04:00</text>
+<text x="835.0" y="580.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">06:00</text>
+<circle cx="236.9" cy="444.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="260.2" cy="446.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="337.8" cy="438.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="360.6" cy="443.1" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="406.5" cy="493.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="441.5" cy="494.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="476.0" cy="491.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="502.9" cy="491.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="523.5" cy="487.9" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="539.1" cy="490.1" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="557.1" cy="486.9" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="582.0" cy="490.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="596.5" cy="487.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="606.4" cy="486.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="24.0" y="382.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal">k</text>
+<text x="462.5" y="622.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">recorded START_O, Beijing time</text>
+<circle cx="98.0" cy="642.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="108.0" y="646.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">effective colour mismatch (all 4 quarters)</text>
+<circle cx="408.0" cy="642.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="418.0" y="646.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">matches recorded blue class</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>The night the meaning changed: 31 October 1956 (telescope 10)</title>
+<desc>Published asteroid time minus recorded START_O in half-exposures. Cuts: N540 to N670, exp &gt;= 10 min, fraction in (-0.4, 1.4),
+deduplicated by (plate, rounded 0.1). N600 is the last direct start; N604 is the first direct middle; N601-N603 are quarantined open.</desc>
+<rect width="880" height="392" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="16.5" fill="#191919" text-anchor="start" font-weight="bold">The night the meaning changed: 31 October 1956 (telescope 10)</text>
+<text x="24.0" y="52.0" font-size="11.8" fill="#666666" text-anchor="start" font-weight="normal">Published asteroid time minus recorded START_O in half-exposures. Cuts: N540 to N670, exp &gt;= 10 min, fraction in (-0.4, 1.4),</text>
+<text x="24.0" y="68.0" font-size="11.8" fill="#666666" text-anchor="start" font-weight="normal">deduplicated by (plate, rounded 0.1). N600 is the last direct start; N604 is the first direct middle; N601-N603 are quarantined open.</text>
+<rect x="439.4" y="114.0" width="17.1" height="200.0" fill="#fce8d5"/>
+<line x1="439.4" y1="114.0" x2="439.4" y2="314.0" stroke="#f47230" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="456.5" y1="114.0" x2="456.5" y2="314.0" stroke="#f47230" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="447.9" y="106.0" font-size="11" fill="#b85010" text-anchor="middle" font-weight="normal">N601-N603 open (N603/N604 4m overlap)</text>
+<line x1="95.0" y1="269.6" x2="835.0" y2="269.6" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="85.0" y="273.6" font-size="12" fill="#191919" text-anchor="end" font-weight="normal">middle (0)</text>
+<line x1="95.0" y1="158.4" x2="835.0" y2="158.4" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="85.0" y="162.4" font-size="12" fill="#191919" text-anchor="end" font-weight="normal">start (1)</text>
+<line x1="95.0" y1="114.0" x2="95.0" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="95.0" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N540</text>
+<line x1="208.8" y1="114.0" x2="208.8" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="208.8" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N560</text>
+<line x1="322.7" y1="114.0" x2="322.7" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="322.7" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N580</text>
+<line x1="436.5" y1="114.0" x2="436.5" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="436.5" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N600</text>
+<line x1="550.4" y1="114.0" x2="550.4" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="550.4" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N620</text>
+<line x1="664.2" y1="114.0" x2="664.2" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="664.2" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N640</text>
+<line x1="778.1" y1="114.0" x2="778.1" y2="314.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="778.1" y="330.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">N660</text>
+<circle cx="117.8" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="123.5" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="134.8" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="151.9" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="157.6" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="180.4" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="197.5" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="225.9" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="231.6" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="248.7" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="254.4" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="260.1" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="265.8" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="311.3" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="317.0" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="345.5" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="373.9" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="379.6" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="385.3" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="391.0" cy="158.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="396.7" cy="158.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="425.2" cy="158.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="436.5" cy="158.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="459.3" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="470.7" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="482.1" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="493.5" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="499.2" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="573.2" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="601.6" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="647.2" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="669.9" cy="269.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="687.0" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="709.8" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="738.2" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="743.9" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="755.3" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="766.7" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="778.1" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="789.5" cy="269.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="812.2" cy="269.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="823.6" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="829.3" cy="269.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="465.0" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">plate number</text>
+</svg>

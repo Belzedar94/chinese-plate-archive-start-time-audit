@@ -1,0 +1,49 @@
+Lines on plate, date and time in the headers of two scans, copied on 28 December 2026 from
+https://nadc.china-vo.org/data/data/legacyplate-image/file?path=scan&ext=fits&id=NAME
+The comments behind the slash are the ones of the archive.
+
+Plate BJ8603SD2776001
+OBSERVAT= 'Naoc    '           / Observatory site
+TELESCOP= '90      '           / Same as APERTURE in centimeter
+SZ_PLA  = '16*16   '           / Plate size in centimeter
+CD_PLA  = 'SD2776  '           / Plate number
+OBJECT  = 'Sco-Oph '           / Object
+DATE_O  = '1986-06-02'         / Observation date
+START_O = '21:42:49'           / Beginning time of the first observation
+STOP_O  = '-999    '           / End time of the first observation
+EXP_O   = '10m     '           / Exposure time in seconds
+START_S = '2016/06/28 10:41:06' / Beginning time of scanning in Beijing time
+STOP_S  = '2016/06/28 10:45:18' / End time of scanning in Beijing time
+FILENAME= 'BJ8603SD2776001'    / Name of the fits file
+TELE_ID = '03      '           / Telescope code
+APERTURE=                   90 / Telescope aperture in centimeter
+TIMESYS = '-999    '           / Time system of observation
+MULTIEXP=                 -999 / Multi-exposure times
+DATE_B1 = '-999    '           / Beginning time of the first observation
+DATE_E1 = '-999    '           / End time of the first observation
+EXPO1   = '-999    '           / Exposure time of the first exposure in seconds
+EXP_S   =               -999.0 / Exposure time of the scanning camera in seconds
+EQUINOX =               2000.0 / Equatorial coordinates definition (yr)
+
+Plate ZT6509SN187001
+OBSERVAT= 'PMO     '           / Observatory site
+TELESCOP= '40      '           / Same as APERTURE in centimeter
+SZ_PLA  = '30*30   '           / Plate size in centimeter
+CD_PLA  = 'SN0187  '           / Plate number
+OBJECT  = '(1385)Gaika; (778)Theffobalda; (641)Agnes' / Object
+DATE_O  = '1965-02-02'         / Observation date
+START_O = '17:20:00'           / Beginning time of the first observation
+STOP_O  = '-999    '           / End time of the first observation
+EXP_O   = '60m     '           / Exposure time in seconds
+START_S = '2017/02/10 21:07:45' / Beginning time of scanning in Beijing time
+STOP_S  = '2017/02/10 21:17:48' / End time of scanning in Beijing time
+FILENAME= 'ZT6509SN187001'     / Name of the fits file
+TELE_ID = '09      '           / Telescope code
+APERTURE=                   40 / Telescope aperture in centimeter
+TIMESYS = '-999    '           / Time system of observation
+MULTIEXP=                 -999 / Multi-exposure times
+DATE_B1 = '-999    '           / Beginning time of the first observation
+DATE_E1 = '-999    '           / End time of the first observation
+EXPO1   = '-999    '           / Exposure time of the first exposure in seconds
+EXP_S   =               -999.0 / Exposure time of the scanning camera in seconds
+EQUINOX =               2000.0 / Equatorial coordinates definition (yr)

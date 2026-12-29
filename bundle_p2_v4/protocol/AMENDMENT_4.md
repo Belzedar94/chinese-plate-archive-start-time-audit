@@ -1,0 +1,10 @@
+# Amendment 4
+
+Written on 28 December 2026 (time in `file_times.txt`), with about 10,600 of 15,692 star lists measured. All of this was decided after seeing results.
+
+1. **What went wrong.** By rule 2 of protocol 2 a block is decided if at least 80 per cent of its deciding plates accept one clock. Telescope 11 of Purple Mountain fell to 77 per cent for universal time, and telescope 10 stood at 80 per cent. No other clock gained: almost all of these plates accept no clock at all.
+2. **Why.** On the plates of 1950, 1951 and 1959 the offset of the refraction clock changes with the height of the field inside one night, from about +5 minutes at 60 to 74 degrees from the zenith to +100 minutes at 25 to 35 degrees. A wrong clock would give the same offset at every height. A fixed distortion of the plates gives exactly this. The error of `squeeze.csv` does not contain it.
+3. **An outside check.** Our orbits start in 1953. We drew 60 published positions of 1950 to 1952 (seed in `horizons40.py`) and asked JPL Horizons for the places. 50 could be used (miss below 30 arcsec, motion above 0.25 arcsec per minute). Median time error of the published times: -1.5 +- 0.9 minutes. The published times equal START_O. So START_O is universal time on these plates.
+4. **New rule for Purple Mountain.** The clock of telescopes 09, 10 and 11 comes from the published positions: at least 50 positions with an orbit, median time error below 5 minutes. Refraction does not decide here any more. It can only take a plate out: a plate that rejects universal time with chi2 of 25 or more, and that has no published position of its own, stays open.
+5. **Exceptions dropped.** Under the old rule 26 single plates of Purple Mountain had been given another clock because of refraction alone. After point 2 this is not safe. They are open now.
+6. **The missed limit stays visible.** The report shows the share of plates that accept universal time for each telescope of Purple Mountain, and the prediction of 95 per cent as missed.

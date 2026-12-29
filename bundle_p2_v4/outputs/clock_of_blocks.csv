@@ -1,0 +1,361 @@
+observatory,telescope,series,year_or_night,clock,best_clock,share_of_deciding_plates,plates_that_accept_only_this_clock,deciding_plates
+Beijing (Xinglong / pre-1968),&&,,1977,open,BT,1.00,2,2
+Beijing (Xinglong / pre-1968),03,,1987,open,BT,1.00,1,1
+Beijing (Xinglong / pre-1968),03,SD,1964,open,BT,0.75,1,4
+Beijing (Xinglong / pre-1968),03,SD,1965,open,LST,0.50,1,2
+Beijing (Xinglong / pre-1968),03,SD,1966,open,BT,1.00,2,2
+Beijing (Xinglong / pre-1968),03,SD,1973,BT,BT,1.00,3,13
+Beijing (Xinglong / pre-1968),03,SD,1974,BT,BT,1.00,8,8
+Beijing (Xinglong / pre-1968),03,SD,1976,open,BT,1.00,1,1
+Beijing (Xinglong / pre-1968),03,SD,1977,BT,BT,1.00,16,16
+Beijing (Xinglong / pre-1968),03,SD,1978,BT,BT,0.94,28,34
+Beijing (Xinglong / pre-1968),03,SD,1979,BT,BT,0.97,69,76
+Beijing (Xinglong / pre-1968),03,SD,1980,BT,BT,1.00,168,260
+Beijing (Xinglong / pre-1968),03,SD,1981,BT,BT,0.97,200,208
+Beijing (Xinglong / pre-1968),03,SD,1982,BT,BT,0.99,147,180
+Beijing (Xinglong / pre-1968),03,SD,1983,BT,BT,0.96,180,198
+Beijing (Xinglong / pre-1968),03,SD,1984,BT,BT,0.99,110,140
+Beijing (Xinglong / pre-1968),03,SD,1985,BT,BT,0.97,97,110
+Beijing (Xinglong / pre-1968),03,SD,1986,BT,BT,0.96,78,81
+Beijing (Xinglong / pre-1968),03,SD,1987,BT,BT,1.00,18,18
+Beijing (Xinglong / pre-1968),03,SD,1988,open,BT,1.00,0,2
+Beijing (Xinglong / pre-1968),03,SD,1989,BT,BT,1.00,4,21
+Beijing (Xinglong / pre-1968),03,SD,1990,BT,BT,0.95,27,40
+Beijing (Xinglong / pre-1968),03,SD,1991,BT,BT,1.00,54,61
+Beijing (Xinglong / pre-1968),03,SD,1992,BT,BT,0.97,37,38
+Beijing (Xinglong / pre-1968),03,SP,1980,BT,BT,0.90,9,10
+Beijing (Xinglong / pre-1968),03,SP,1981,open,UT,0.00,0,2
+Beijing (Xinglong / pre-1968),03,SP,1982,open,UT,0.00,0,1
+Beijing (Xinglong / pre-1968),03,SP,1984,open,BT,1.00,1,1
+Beijing (Xinglong / pre-1968),03,SP,1985,open,BT,1.00,1,1
+Beijing (Xinglong / pre-1968),03,SP,1986,open,LST,0.50,1,2
+Beijing (Xinglong / pre-1968),04,DA,1965,open,UT,0.43,0,23
+Beijing (Xinglong / pre-1968),04,DA,1971,BT,BT,1.00,4,4
+Beijing (Xinglong / pre-1968),04,DA,1975,open,BT,1.00,2,25
+Beijing (Xinglong / pre-1968),04,DA,1976,BT,BT,1.00,3,3
+Beijing (Xinglong / pre-1968),04,DA,1977,BT,BT,0.98,82,89
+Beijing (Xinglong / pre-1968),04,DA,1978,open,UT,0.75,4,8
+Beijing (Xinglong / pre-1968),04,DA,1979,BT,BT,0.94,85,139
+Beijing (Xinglong / pre-1968),04,DA,1980,BT,BT,0.98,121,180
+Beijing (Xinglong / pre-1968),04,DA,1981,BT,BT,0.99,379,420
+Beijing (Xinglong / pre-1968),04,DA,1982,BT,BT,0.97,206,272
+Beijing (Xinglong / pre-1968),04,DA,1983,BT,BT,0.98,161,170
+Beijing (Xinglong / pre-1968),04,DA,1984,BT,BT,0.95,68,110
+Beijing (Xinglong / pre-1968),04,DA,1985,BT,BT,0.95,111,154
+Beijing (Xinglong / pre-1968),04,DA,1986,BT,BT,0.91,50,55
+Beijing (Xinglong / pre-1968),04,DAN,1976,open,BT,1.00,2,3
+Beijing (Xinglong / pre-1968),04,DAP,1975,open,UT,1.00,2,2
+Qingdao,&&,,1960-10-18,UT,UT,1.00,2,2
+Qingdao,&&,,1960-10-20,UT,UT,1.00,2,2
+Qingdao,&&,,1960-10-21,open,UT,0.00,0,1
+Qingdao,&&,,1960-11-18,UT,UT,1.00,1,1
+Qingdao,&&,,1961-01-08,open,UT,0.00,0,1
+Qingdao,&&,,1961-01-11,open,UT,0.50,1,2
+Qingdao,&&,,1961-01-13,UT,UT,1.00,1,1
+Qingdao,&&,,1961-01-16,UT,UT,1.00,1,1
+Qingdao,&&,,1961-01-21,open,UT,0.75,3,4
+Qingdao,&&,,1961-01-22,UT,UT,1.00,1,1
+Qingdao,&&,,1964-05-10,open,UT,1.00,0,1
+Qingdao,&&,,1974-12-19,UT,UT,1.00,1,1
+Qingdao,&&,,1983-11-23,BT,BT,1.00,1,1
+Qingdao,&&,,1983-11-24,BT,BT,1.00,1,1
+Qingdao,&&,,1984-04-21,BT,BT,1.00,1,1
+Qingdao,&&,,1984-04-30,BT,BT,1.00,1,1
+Qingdao,&&,,1984-05-01,BT,BT,1.00,1,1
+Qingdao,&&,,1985-01-14,UT,UT,1.00,1,1
+Qingdao,&&,,1985-05-16,open,UT,1.00,0,1
+Qingdao,&&,,1986-11-09,open,UT,0.00,0,2
+Qingdao,&&,,1986-11-30,open,UT,0.00,0,1
+Qingdao,&&,,1986-12-06,open,UT,0.00,0,1
+Qingdao,&&,,1986-12-08,UT,UT,1.00,1,1
+Qingdao,&&,,1986-12-10,UT,UT,1.00,1,1
+Qingdao,&&,,1986-12-15,open,UT,0.00,0,1
+Qingdao,&&,,1987-03-25,BT,BT,1.00,1,1
+Qingdao,&&,,1997-01-02,BT,BT,1.00,1,1
+Qingdao,08,,1973-11-13,UT,UT,1.00,1,1
+Qingdao,08,,1973-11-18,UT,UT,1.00,1,1
+Qingdao,08,,1973-11-19,UT,UT,1.00,1,1
+Qingdao,08,,1973-11-21,UT,UT,1.00,2,2
+Qingdao,08,,1974-01-29,UT,UT,1.00,1,1
+Qingdao,08,,1974-02-01,UT,UT,1.00,1,1
+Qingdao,08,,1983-05-16,BT,BT,1.00,1,1
+Qingdao,08,,1983-06-06,BT,BT,1.00,2,2
+Qingdao,08,,1983-06-12,BT,BT,1.00,1,1
+Qingdao,08,,1983-11-07,open,BT,1.00,0,1
+Qingdao,08,,1983-11-08,open,BT,1.00,0,2
+Qingdao,08,,1983-11-09,open,BT,1.00,0,2
+Qingdao,08,,1983-11-10,BT,BT,1.00,1,1
+Qingdao,08,,1983-12-24,BT,BT,1.00,1,1
+Qingdao,08,,1983-12-25,BT,BT,1.00,4,4
+Qingdao,08,,1983-12-26,BT,BT,1.00,2,2
+Qingdao,08,,1983-12-27,BT,BT,1.00,1,1
+Qingdao,08,,1984-04-30,BT,BT,1.00,1,1
+Qingdao,08,,1984-05-01,BT,BT,1.00,1,1
+Qingdao,08,,1984-05-06,BT,BT,1.00,2,2
+Qingdao,08,,1984-08-16,open,BT,0.00,0,2
+Qingdao,08,,1984-08-18,open,UT,0.50,1,2
+Qingdao,08,,1985-09-08,UT,UT,1.00,1,1
+Qingdao,08,,1985-09-18,UT,UT,1.00,2,2
+Qingdao,08,,1985-09-19,UT,UT,1.00,1,1
+Qingdao,08,,1985-09-24,UT,UT,1.00,1,1
+Qingdao,08,,1985-09-25,UT,UT,1.00,1,1
+Qingdao,08,,1985-09-27,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-01,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-03,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-06,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-18,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-21,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-22,UT,UT,1.00,1,1
+Qingdao,08,,1985-10-23,UT,UT,1.00,2,2
+Qingdao,08,,1985-12-27,UT,UT,1.00,1,1
+Qingdao,08,,1986-05-03,UT,UT,1.00,2,2
+Qingdao,08,,1987-04-22,BT,BT,1.00,1,1
+Qingdao,08,,1987-04-26,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-08,BT,BT,1.00,2,2
+Qingdao,08,,1988-04-09,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-12,BT,BT,1.00,2,2
+Qingdao,08,,1988-04-13,BT,BT,1.00,2,2
+Qingdao,08,,1988-04-14,BT,BT,1.00,2,2
+Qingdao,08,,1988-04-15,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-18,BT,BT,1.00,2,2
+Qingdao,08,,1988-04-19,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-20,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-22,BT,BT,1.00,2,2
+Qingdao,08,,1988-04-23,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-24,BT,BT,1.00,1,1
+Qingdao,08,,1988-04-26,BT,BT,1.00,2,2
+Qingdao,08,,1988-07-22,BT,BT,1.00,1,1
+Qingdao,08,,1996-06-25,BT,BT,1.00,1,1
+Qingdao,08,,1996-07-05,BT,BT,1.00,1,1
+Qingdao,08,,1996-08-08,BT,BT,1.00,1,1
+Shanghai (Sheshan),01,,1903,open,BT,1.00,0,1
+Shanghai (Sheshan),01,,1904,open,LST,1.00,1,2
+Shanghai (Sheshan),01,,1905,open,LST,0.67,2,3
+Shanghai (Sheshan),01,,1912,open,BT,1.00,0,1
+Shanghai (Sheshan),01,,1913,open,LST,1.00,2,5
+Shanghai (Sheshan),01,,1914,open,LST,1.00,2,3
+Shanghai (Sheshan),01,,1915,open,LST,1.00,0,1
+Shanghai (Sheshan),01,,1916,open,LST,1.00,1,3
+Shanghai (Sheshan),01,,1917,open,LST,1.00,1,1
+Shanghai (Sheshan),01,,1918,open,LST,1.00,2,2
+Shanghai (Sheshan),01,,1923,open,BT,0.67,0,3
+Shanghai (Sheshan),01,,1955,open,BT,1.00,1,1
+Shanghai (Sheshan),01,,1959,open,BT,1.00,1,1
+Shanghai (Sheshan),01,,1983,LST,LST,1.00,3,3
+Shanghai (Sheshan),01,ANO,1969,open,UT,1.00,1,1
+Shanghai (Sheshan),01,CL,1912,open,LST,1.00,1,1
+Shanghai (Sheshan),01,CL,1917,open,BT,1.00,1,1
+Shanghai (Sheshan),01,CL,1954,open,LST,1.00,1,1
+Shanghai (Sheshan),01,CL,1955,open,BT,0.73,4,11
+Shanghai (Sheshan),01,CL,1956,BT,BT,1.00,9,10
+Shanghai (Sheshan),01,CL,1957,BT,BT,0.84,40,49
+Shanghai (Sheshan),01,CL,1958,open,BT,0.75,3,4
+Shanghai (Sheshan),01,CL,1960,BT,BT,0.89,7,9
+Shanghai (Sheshan),01,CL,1961,BT,BT,1.00,10,10
+Shanghai (Sheshan),01,CL,1963,BT,BT,0.80,8,10
+Shanghai (Sheshan),01,CL,1964,BT,BT,0.87,37,46
+Shanghai (Sheshan),01,CL,1967,open,LST,1.00,2,2
+Shanghai (Sheshan),01,CL,1968,LST,LST,1.00,10,10
+Shanghai (Sheshan),01,CL,1972,BT,BT,1.00,7,7
+Shanghai (Sheshan),01,CL,1973,open,LST,0.67,0,3
+Shanghai (Sheshan),01,CL,1974,BT,BT,1.00,4,4
+Shanghai (Sheshan),01,CL,1975,BT,BT,1.00,3,3
+Shanghai (Sheshan),01,CL,1979,open,BT,1.00,1,1
+Shanghai (Sheshan),01,CL,1980,BT,BT,1.00,7,8
+Shanghai (Sheshan),01,CL,1981,open,BT,0.67,1,3
+Shanghai (Sheshan),01,CL,1982,open,BT,1.00,0,4
+Shanghai (Sheshan),01,CL,1983,open,LST,0.75,3,4
+Shanghai (Sheshan),01,CL,1985,LST,LST,1.00,10,10
+Shanghai (Sheshan),01,CL,1986,LST,LST,0.95,14,19
+Shanghai (Sheshan),01,CL,1987,BT,BT,0.80,12,15
+Shanghai (Sheshan),01,CL,1988,LST,LST,1.00,7,11
+Shanghai (Sheshan),01,CL,1990,LST,LST,1.00,4,4
+Shanghai (Sheshan),01,CL,1992,LST,LST,1.00,6,18
+Shanghai (Sheshan),01,CL,1995,LST,LST,1.00,8,8
+Shanghai (Sheshan),01,CL,1998,open,LST,0.75,3,4
+Shanghai (Sheshan),01,D,1962,open,UT,1.00,1,1
+Shanghai (Sheshan),01,D,1964,UT,UT,1.00,10,10
+Shanghai (Sheshan),01,D,1982,UT,UT,1.00,3,3
+Shanghai (Sheshan),01,G,1955,open,LST,1.00,1,1
+Shanghai (Sheshan),01,G,1956,BT,BT,1.00,46,49
+Shanghai (Sheshan),01,G,1957,BT,BT,1.00,5,5
+Shanghai (Sheshan),01,G,1958,BT,BT,0.83,5,6
+Shanghai (Sheshan),01,G,1959,BT,BT,1.00,6,7
+Shanghai (Sheshan),01,G,1960,BT,BT,0.95,38,40
+Shanghai (Sheshan),01,G,1961,BT,BT,0.93,40,44
+Shanghai (Sheshan),01,G,1962,BT,BT,0.95,20,21
+Shanghai (Sheshan),01,G,1963,BT,BT,1.00,27,27
+Shanghai (Sheshan),01,G,1964,BT,BT,1.00,23,23
+Shanghai (Sheshan),01,G,1965,open,BT,1.00,2,2
+Shanghai (Sheshan),01,G,1978,open,BT,1.00,1,1
+Shanghai (Sheshan),01,G,1980,BT,BT,0.88,6,8
+Shanghai (Sheshan),01,G,1990,open,UT,0.00,0,1
+Shanghai (Sheshan),01,H,1982,open,BT,1.00,1,1
+Shanghai (Sheshan),01,H,1983,open,LST,0.67,2,3
+Shanghai (Sheshan),01,H,1984,open,BT,1.00,0,1
+Shanghai (Sheshan),01,H,1990,LST,LST,1.00,9,12
+Shanghai (Sheshan),01,H,1991,LST,LST,1.00,3,3
+Shanghai (Sheshan),01,H,1992,LST,LST,1.00,6,7
+Shanghai (Sheshan),01,NB,1903,open,UT,0.00,0,1
+Shanghai (Sheshan),01,NB,1912,open,LST,1.00,1,2
+Shanghai (Sheshan),01,NB,1913,open,UT,1.00,0,1
+Shanghai (Sheshan),01,NB,1914,open,BT,1.00,0,1
+Shanghai (Sheshan),01,P,1988,open,LST,1.00,2,3
+Shanghai (Sheshan),01,P,1990,LST,LST,1.00,10,10
+Shanghai (Sheshan),01,R,1967,open,LST,1.00,1,1
+Shanghai (Sheshan),01,RS,1985,open,UT,1.00,2,2
+Shanghai (Sheshan),01,S,1980,open,BT,1.00,2,2
+Shanghai (Sheshan),01,S,1983,open,UT,0.00,0,1
+Shanghai (Sheshan),01,S,1986,LST,LST,1.00,16,24
+Shanghai (Sheshan),01,S,1989,LST,LST,1.00,5,5
+Shanghai (Sheshan),01,S,1990,LST,LST,1.00,3,4
+Shanghai (Sheshan),01,S,1991,LST,LST,0.93,9,15
+Shanghai (Sheshan),01,V,1962,UT,UT,1.00,52,55
+Shanghai (Sheshan),01,V,1963,UT,UT,1.00,41,41
+Shanghai (Sheshan),01,V,1964,UT,UT,0.99,62,90
+Shanghai (Sheshan),01,V,1965,UT,UT,1.00,14,15
+Shanghai (Sheshan),01,V,1979,UT,UT,0.86,6,7
+Shanghai (Sheshan),01,V,1980,UT,UT,1.00,7,7
+Shanghai (Sheshan),01,V,1982,open,BT,0.57,4,7
+Shanghai (Sheshan),01,V,1984,UT,UT,1.00,4,4
+Shanghai (Sheshan),01,V,1990,UT,UT,1.00,7,7
+Shanghai (Sheshan),01,W,1949,open,UT,0.00,0,1
+Shanghai (Sheshan),01,W,1965,open,BT,1.00,1,1
+Shanghai (Sheshan),01,WM,1958,open,BT,1.00,1,1
+Shanghai (Sheshan),01,WM,1960,open,BT,1.00,1,1
+Shanghai (Sheshan),01,WM,1964,BT,BT,1.00,6,6
+Shanghai (Sheshan),01,comet,1965,UT,UT,1.00,4,4
+Shanghai (Sheshan),01,comet,1980,open,UT,1.00,1,1
+Shanghai (Sheshan),01,pluto,1956,UT,UT,1.00,3,3
+Shanghai (Sheshan),01,pluto,1964,open,UT,1.00,1,3
+Shanghai (Sheshan),02,CL,1989,open,BT,1.00,1,1
+Shanghai (Sheshan),02,CL,1992,open,LST,1.00,1,1
+Shanghai (Sheshan),02,CL,1993,open,LST,0.73,11,15
+Shanghai (Sheshan),02,CL,1998,LST,LST,0.93,13,14
+Shanghai (Sheshan),02,P,1988,open,BT,1.00,0,8
+Shanghai (Sheshan),02,S,1992,LST,LST,1.00,7,7
+Shanghai (Sheshan),02,S,1993,LST,LST,1.00,9,12
+Shanghai (Sheshan),02,SHI,1987,LST,LST,1.00,8,12
+Shanghai (Sheshan),02,SHI,1988,open,LST,1.00,2,2
+Shanghai (Sheshan),02,SHI,1992,open,LST,1.00,1,1
+Shanghai (Sheshan),04,DAN,1976,open,UT,1.00,1,1
+Yunnan,05,,1979-08-25,UT,UT,1.00,8,8
+Yunnan,05,,1979-08-30,UT,UT,1.00,2,2
+Yunnan,05,,1979-09-14,open,BT,1.00,0,1
+Yunnan,05,,1979-09-19,open,BT,1.00,0,1
+Yunnan,05,,1979-09-22,open,UT,0.00,0,1
+Yunnan,05,,1979-09-25,open,BT,1.00,0,1
+Yunnan,05,,1979-09-26,open,BT,1.00,0,1
+Yunnan,05,,1979-10-14,open,BT,1.00,0,1
+Yunnan,05,,1979-10-18,open,BT,1.00,0,1
+Yunnan,05,,1979-10-22,open,BT,1.00,0,3
+Yunnan,05,,1979-11-14,open,BT,0.75,1,4
+Yunnan,05,,1979-11-16,BT,BT,1.00,2,2
+Yunnan,05,,1979-12-11,open,UT,0.00,0,1
+Yunnan,05,,1979-12-22,open,BT,0.75,3,4
+Yunnan,05,,1980-01-13,BT,BT,1.00,4,4
+Yunnan,05,,1980-01-14,BT,BT,1.00,1,1
+Yunnan,05,,1980-01-15,BT,BT,1.00,1,1
+Yunnan,05,,1980-01-16,BT,BT,1.00,4,4
+Yunnan,05,,1980-01-17,BT,BT,1.00,1,1
+Yunnan,05,,1980-01-21,BT,BT,1.00,1,1
+Yunnan,05,,1980-01-25,BT,BT,1.00,3,3
+Yunnan,05,,1980-03-08,BT,BT,1.00,10,10
+Yunnan,05,,1980-03-09,open,BT,0.50,1,2
+Yunnan,05,,1980-04-12,BT,BT,1.00,2,2
+Yunnan,05,,1980-12-29,BT,BT,1.00,1,1
+Yunnan,05,,1980-12-30,BT,BT,1.00,3,3
+Yunnan,05,,1980-12-31,BT,BT,1.00,2,2
+Yunnan,05,,1981-01-01,BT,BT,1.00,2,2
+Yunnan,05,,1981-01-02,BT,BT,1.00,3,3
+Yunnan,05,,1981-01-03,BT,BT,1.00,5,5
+Yunnan,05,,1981-01-28,BT,BT,1.00,1,1
+Yunnan,05,,1981-01-31,BT,BT,1.00,1,1
+Yunnan,05,,1981-02-01,BT,BT,1.00,6,6
+Yunnan,05,,1981-02-26,BT,BT,1.00,4,4
+Yunnan,05,,1981-02-27,UT,UT,1.00,6,6
+Yunnan,05,,1981-02-28,UT,UT,1.00,3,4
+Yunnan,05,,1981-03-01,UT,UT,1.00,8,14
+Yunnan,05,,1981-03-02,UT,UT,1.00,8,8
+Yunnan,05,,1981-03-03,UT,UT,1.00,13,16
+Yunnan,05,,1981-03-04,UT,UT,0.92,11,12
+Yunnan,05,,1981-03-05,UT,UT,1.00,16,18
+Yunnan,05,,1981-05-01,BT,BT,0.96,27,28
+Yunnan,05,,1981-05-09,UT,UT,1.00,16,16
+Yunnan,05,,1981-05-26,UT,UT,1.00,1,6
+Yunnan,05,,1981-05-31,UT,UT,1.00,5,18
+Yunnan,05,,1981-09-26,open,BT,1.00,0,1
+Yunnan,05,,1981-09-30,BT,BT,1.00,1,4
+Yunnan,05,,1981-11-01,BT,BT,1.00,1,1
+Yunnan,05,,1981-11-04,BT,BT,1.00,1,1
+Yunnan,05,,1981-11-14,open,BT,1.00,0,1
+Yunnan,05,,1981-11-26,BT,BT,1.00,4,4
+Yunnan,05,,1981-11-27,BT,BT,1.00,3,3
+Yunnan,05,,1981-11-28,BT,BT,1.00,7,8
+Yunnan,05,,1982-01-19,BT,BT,1.00,6,6
+Yunnan,05,,1982-02-21,BT,BT,1.00,2,2
+Yunnan,05,,1982-02-22,BT,BT,1.00,6,6
+Yunnan,05,,1982-02-27,BT,BT,1.00,4,4
+Yunnan,05,,1982-03-01,BT,BT,1.00,3,3
+Yunnan,05,,1982-03-02,BT,BT,1.00,1,1
+Yunnan,05,,1982-03-22,BT,BT,1.00,2,2
+Yunnan,05,,1982-03-23,BT,BT,1.00,2,2
+Yunnan,05,,1982-03-24,BT,BT,1.00,4,4
+Yunnan,05,,1982-03-25,BT,BT,1.00,3,3
+Yunnan,05,,1982-03-27,BT,BT,1.00,1,1
+Yunnan,05,,1982-03-28,open,BT,0.50,1,2
+Yunnan,05,,1982-04-19,UT,UT,1.00,16,16
+Yunnan,05,,1982-04-23,UT,UT,1.00,8,8
+Yunnan,05,,1982-09-19,BT,BT,1.00,3,4
+Yunnan,05,,1982-10-12,open,BT,1.00,0,6
+Yunnan,05,,1982-10-13,open,BT,1.00,0,4
+Yunnan,05,,1983-03-20,open,BT,0.79,11,14
+Yunnan,05,,1983-03-21,BT,BT,1.00,4,4
+Yunnan,05,,1983-03-22,BT,BT,1.00,4,4
+Yunnan,05,,1983-03-23,BT,BT,1.00,10,10
+Yunnan,05,,1983-03-24,BT,BT,1.00,5,5
+Yunnan,05,,1983-04-08,UT,UT,1.00,5,15
+Yunnan,05,,1983-04-09,UT,UT,1.00,19,23
+Yunnan,05,,1983-04-10,UT,UT,1.00,20,25
+Yunnan,05,,1983-04-11,UT,UT,1.00,9,10
+Yunnan,05,,1983-05-06,BT,BT,1.00,1,1
+Yunnan,05,,1983-05-07,BT,BT,1.00,4,4
+Yunnan,05,,1983-05-08,BT,BT,1.00,3,3
+Yunnan,05,,1983-05-09,BT,BT,1.00,7,7
+Yunnan,05,,1983-05-10,BT,BT,1.00,5,5
+Yunnan,05,,1983-05-11,open,BT,0.75,3,4
+Yunnan,05,,1983-05-12,open,BT,0.67,2,3
+Yunnan,05,,1983-06-11,BT,BT,1.00,1,1
+Yunnan,05,,1983-07-04,BT,BT,1.00,1,1
+Yunnan,05,,1984-02-27,UT,UT,1.00,3,5
+Yunnan,05,,1984-03-28,BT,BT,1.00,3,3
+Yunnan,05,,1984-03-29,BT,BT,0.91,32,35
+Yunnan,05,,1984-03-30,BT,BT,0.96,22,23
+Yunnan,05,,1984-08-22,UT,UT,0.91,10,11
+Yunnan,05,,1984-08-25,UT,UT,1.00,1,1
+Yunnan,05,,1985-01-15,UT,UT,1.00,2,2
+Yunnan,05,,1985-01-16,UT,UT,1.00,2,2
+Yunnan,05,,1985-01-17,UT,UT,1.00,6,6
+Yunnan,05,,1985-01-18,UT,UT,1.00,4,4
+Yunnan,05,,1985-03-21,BT,BT,1.00,8,8
+Yunnan,05,,1985-05-15,LST,LST,1.00,1,2
+Yunnan,05,,1985-05-16,BT,BT,1.00,2,2
+Yunnan,05,,1985-05-18,BT,BT,1.00,12,12
+Yunnan,05,,1985-07-11,BT,BT,1.00,2,2
+Yunnan,05,,1985-08-04,BT,BT,1.00,1,1
+Yunnan,05,,1985-08-09,open,UT,0.50,1,2
+Yunnan,05,,1985-09-16,UT,UT,1.00,1,1
+Yunnan,05,,1985-09-20,UT,UT,1.00,1,1
+Yunnan,05,,1987-05-20,open,UT,1.00,0,1
+Yunnan,05,,1987-05-21,UT,UT,1.00,1,1
+Yunnan,05,,1987-05-22,UT,UT,1.00,1,1
+Yunnan,05,,1987-10-17,UT,UT,1.00,1,1
+Yunnan,05,,1987-10-19,open,UT,0.62,5,8
+Yunnan,05,,1990-05-01,UT,UT,1.00,3,3
+Yunnan,05,,1990-05-02,UT,UT,1.00,2,2
+Yunnan,05,,1990-05-04,UT,UT,1.00,1,1
+Purple Mountain,&&,,,open,UT,0.77,47,66
+Purple Mountain,09,,,UT,UT,0.97,2766,2996
+Purple Mountain,10,,,open,UT,0.73,348,527
+Purple Mountain,11,,,UT,UT,0.85,699,892
+Purple Mountain,1500,,,open,UT,1.00,1,1

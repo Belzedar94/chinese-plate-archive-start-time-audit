@@ -1,0 +1,2015 @@
+filename,field,v1_csv_value,fits_header_value,reason
+BJ6504DA152001,cd_pla,3,DA152,fits_header_comma_shift_repair
+BJ6504DA152001,filter_o,,none,fits_header_none_restore
+BJ6504DA152001,object,DA153,"Com star cluster ,DA153",fits_header_comma_shift_repair
+BJ6504DA203001,cd_pla,3,DA203,fits_header_comma_shift_repair
+BJ6504DA203001,filter_o,,none,fits_header_none_restore
+BJ6504DA203001,object,Ber star cluster DA204,"Com,Ber star cluster DA204",fits_header_comma_shift_repair
+BJ6504DA218001,cd_pla,3,DA218,fits_header_comma_shift_repair
+BJ6504DA218001,filter_o,,none,fits_header_none_restore
+BJ6504DA218001,object,Ber star cluster DA219,"Com,Ber star cluster DA219",fits_header_comma_shift_repair
+BJ6504DA219001,cd_pla,3,DA219,fits_header_comma_shift_repair
+BJ6504DA219001,filter_o,,none,fits_header_none_restore
+BJ6504DA219001,object,DA218 equal altitude),"RS Oph,DA218 equal altitude)",fits_header_comma_shift_repair
+BJ6504DA29001,cd_pla,Crab Nebula,DA29,fits_header_comma_shift_repair
+BJ6504DA29001,filter_o,,none,fits_header_none_restore
+BJ6504DA29001,object,M1,"Crab Nebula,NGC 1952,M1",fits_header_comma_shift_repair
+BJ6504DA392001,cd_pla,1,DA392,fits_header_comma_shift_repair
+BJ6504DA392001,filter_o,,none,fits_header_none_restore
+BJ6504DA392001,object,Aqr unnamed galaxy,"NGC 7606,Aqr unnamed galaxy",fits_header_comma_shift_repair
+BJ6504DA66001,cd_pla,2,DA66,fits_header_comma_shift_repair
+BJ6504DA66001,filter_o,,none,fits_header_none_restore
+BJ6504DA66001,object, UVLeo,"NPS , UVLeo",fits_header_comma_shift_repair
+BJ7203SD110001,cd_pla,1,SD110,fits_header_comma_shift_repair
+BJ7203SD110001,filter_o,,none,fits_header_none_restore
+BJ7203SD110001,object,VY Aqr,"Old Nova  identification,VY Aqr",fits_header_comma_shift_repair
+BJ7203SD115001,cd_pla,Cygnus filamentary nebula NGC 6960,SD115,fits_header_comma_shift_repair
+BJ7203SD115001,filter_o,,none,fits_header_none_restore
+BJ7203SD115001,object,6995,"Cygnus filamentary nebula NGC 6960,6992,6995",fits_header_comma_shift_repair
+BJ7203SD116001,cd_pla,1,SD116,fits_header_comma_shift_repair
+BJ7203SD116001,filter_o,,none,fits_header_none_restore
+BJ7203SD116001,object,Triangulum spiral galaxy),"NGC 598 (M33,Triangulum spiral galaxy)",fits_header_comma_shift_repair
+BJ7303SD209001,cd_pla,1,SD209,fits_header_comma_shift_repair
+BJ7303SD209001,object,NGC 654 etc.,"NGC  663 ,NGC 654 etc.",fits_header_comma_shift_repair
+BJ7404DA1077001,cd_pla,2,DA1077,fits_header_comma_shift_repair
+BJ7404DA1077001,filter_o,,none,fits_header_none_restore
+BJ7404DA1077001,object,CL SCO,"HK Sco,CL SCO",fits_header_comma_shift_repair
+BJ7404DA1082001,cd_pla,2,DA1082,fits_header_comma_shift_repair
+BJ7404DA1082001,filter_o,,none,fits_header_none_restore
+BJ7404DA1082001,object,CL SCO,"HK Sco,CL SCO",fits_header_comma_shift_repair
+BJ7804DA1494001,cd_pla,2,DA1494,fits_header_comma_shift_repair
+BJ7804DA1494001,filter_o,,none,fits_header_none_restore
+BJ7804DA1494001,object,+702575 standard photometric pair of stars,"BD602660,+702575 standard photometric pair of stars",fits_header_compound_restore
+BJ7804DA1495001,cd_pla,2,DA1495,fits_header_comma_shift_repair
+BJ7804DA1495001,filter_o,,none,fits_header_none_restore
+BJ7804DA1495001,object,-5Degree3730,"BD-6Degree3843,-5Degree3730",fits_header_comma_shift_repair
+BJ8003SD838001,cd_pla,FV,SD838,fits_header_comma_shift_repair
+BJ8003SD838001,object,V385,"Sct,RY,FR,FV,V366,V385",fits_header_comma_shift_repair
+BJ8003SP1082001,cd_pla,3,SP1082,fits_header_comma_shift_repair
+BJ8003SP1082001,object,Taurus  dark nebula,"Halpha emission-line star survey,Taurus  dark nebula",fits_header_comma_shift_repair
+BJ8003SP1087001,cd_pla,3,SP1087,fits_header_comma_shift_repair
+BJ8003SP1087001,object,,"Halpha emission-line star survey,",fits_header_comma_shift_repair
+BJ8003SP1088001,cd_pla,3,SP1088,fits_header_comma_shift_repair
+BJ8003SP1088001,object,,"Halpha emission-line star survey,",fits_header_comma_shift_repair
+BJ8103SD1136001,cd_pla,1,SD1136,fits_header_comma_shift_repair
+BJ8103SD1136001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8103SD1285001,cd_pla,1,SD1285,fits_header_comma_shift_repair
+BJ8103SD1285001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8103SD1304001,cd_pla,3,SD1304,fits_header_comma_shift_repair
+BJ8103SD1304001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8103SD1373001,filter_o,two filters,"BG23,GG5",fits_header_compound_restore
+BJ8103SD1374001,filter_o,two filters,"BG23,GG5",fits_header_compound_restore
+BJ8103SD2821001,cd_pla,1,SD2821,fits_header_comma_shift_repair
+BJ8103SD2821001,object,V825 Sco,"U Sco,V825 Sco",fits_header_comma_shift_repair
+BJ8104DA2923001,filter_o,,none,fits_header_none_restore
+BJ8203SD1404001,ALL,<missing_in_v1>,CD_PLA=SD1404;DATE_O=1982-01-01;START_O=18:15:00;EXP_O=15m,reconciled_from_live_15696_fits_index
+BJ8203SD1485001,cd_pla,1,SD1485,fits_header_comma_shift_repair
+BJ8203SD1485001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8203SD1695001,cd_pla,1,SD1695,fits_header_comma_shift_repair
+BJ8203SD1695001,object,Tau T1,"eHalpha  star locating,Tau T1",fits_header_comma_shift_repair
+BJ8203SD1696001,cd_pla,3,SD1696,fits_header_comma_shift_repair
+BJ8203SD1696001,object,M78,"eHalpha  star locating,M78",fits_header_comma_shift_repair
+BJ8203SD1697001,cd_pla,3,SD1697,fits_header_comma_shift_repair
+BJ8203SD1697001,object,Tan T3(weat),"eHalpha  star locating,Tan T3(weat)",fits_header_comma_shift_repair
+BJ8203SD1698001,cd_pla,3,SD1698,fits_header_comma_shift_repair
+BJ8203SD1698001,object,Tan T3(Eeat),"eHalpha  star locating,Tan T3(Eeat)",fits_header_comma_shift_repair
+BJ8203SD1701001,cd_pla,3,SD1701,fits_header_comma_shift_repair
+BJ8203SD1701001,object,IC348,"eHalpha  star locating,IC348",fits_header_comma_shift_repair
+BJ8203SD1702001,cd_pla,3,SD1702,fits_header_comma_shift_repair
+BJ8203SD1702001,object,Tri T1,"eHalpha  star locating,Tri T1",fits_header_comma_shift_repair
+BJ8203SP1236001,cd_pla,2,SP1236,fits_header_comma_shift_repair
+BJ8203SP1236001,object,NGC 1333,"Halpha emission-line star survey,NGC 1333",fits_header_comma_shift_repair
+BJ8203SP1237b001,cd_pla,2,SP1237b,fits_header_comma_shift_repair
+BJ8203SP1237b001,object,TauT3,"Halpha emission-line star survey,TauT3",fits_header_comma_shift_repair
+BJ8203SP1238001,cd_pla,2,SP1238,fits_header_comma_shift_repair
+BJ8203SP1238001,object,Mn8 L1622,"Halpha emission-line star survey ,Mn8 L1622",fits_header_comma_shift_repair
+BJ8203SP1239001,cd_pla,2,SP1239,fits_header_comma_shift_repair
+BJ8203SP1239001,object,IC348,"Halpha emission-line star survey,IC348",fits_header_comma_shift_repair
+BJ8203SP1240001,cd_pla,2,SP1240,fits_header_comma_shift_repair
+BJ8203SP1240001,object,TauT3,"eHalpha emission-line star survey,TauT3",fits_header_comma_shift_repair
+BJ8203SP1241001,cd_pla,2,SP1241,fits_header_comma_shift_repair
+BJ8203SP1241001,object,Mn8,"Halpha emission-line star survey ,Mn8",fits_header_comma_shift_repair
+BJ8203SP1242001,cd_pla,2,SP1242,fits_header_comma_shift_repair
+BJ8203SP1242001,object,TauT1,"Halpha emission-line star survey,TauT1",fits_header_comma_shift_repair
+BJ8203SP1246001,cd_pla,2,SP1246,fits_header_comma_shift_repair
+BJ8203SP1246001,object,NGC 1333,"Halpha  star survey,NGC 1333",fits_header_comma_shift_repair
+BJ8203SP1249001,cd_pla,2,SP1249,fits_header_comma_shift_repair
+BJ8203SP1249001,object,IC348,"eHalpha  star survey,IC348",fits_header_comma_shift_repair
+BJ8203SP1250001,cd_pla,2,SP1250,fits_header_comma_shift_repair
+BJ8203SP1250001,object,TauT1,"eHalpha emission-line star survey,TauT1",fits_header_comma_shift_repair
+BJ8203SP1251001,cd_pla,eHalpha emission-line star survey ,SP1251,fits_header_comma_shift_repair
+BJ8203SP1251001,object,LD1622),"eHalpha emission-line star survey ,Ovi(Mn8,LD1622)",fits_header_comma_shift_repair
+BJ8203SP1253001,cd_pla,2,SP1253,fits_header_comma_shift_repair
+BJ8203SP1253001,object,Tau T3,"eH alpha star  survey,Tau T3",fits_header_comma_shift_repair
+BJ8204DA3294001,cd_pla,1,DA3294a,fits_header_comma_shift_repair
+BJ8204DA3294001,filter_o,,none,fits_header_none_restore
+BJ8204DA3294001,object,NL Vul 1979,"V Sge,NL Vul 1979",fits_header_comma_shift_repair
+BJ8303SD1868001,cd_pla,1,SD1868,fits_header_comma_shift_repair
+BJ8303SD1868001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8303SD1910001,cd_pla,1,SD1910,fits_header_comma_shift_repair
+BJ8303SD1910001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8303SD1928001,cd_pla,1,SD1928,fits_header_comma_shift_repair
+BJ8303SD1928001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+BJ8303SD2024001,exp_o,10.0+100.0m,"10.0,100.0m",fits_header_compound_restore
+BJ8303SD2024001,filter_o,two filters,"GG13,UG2",fits_header_compound_restore
+BJ8304DA3819001,cd_pla,1,DA3819,fits_header_comma_shift_repair
+BJ8304DA3819001,filter_o,,none,fits_header_none_restore
+BJ8304DA3819001,object,4U0028+22,"emission-line galaxy identification,4U0028+22",fits_header_compound_restore
+BJ8304DA3820001,cd_pla,3,DA3820,fits_header_comma_shift_repair
+BJ8304DA3820001,filter_o,,none,fits_header_none_restore
+BJ8304DA3820001,object,4U0138+48,"emission-line galaxy identification,4U0138+48",fits_header_compound_restore
+BJ8304DA3821001,cd_pla,1,DA3821,fits_header_comma_shift_repair
+BJ8304DA3821001,filter_o,,none,fits_header_none_restore
+BJ8304DA3821001,object,4U0253+41,"emission-line galaxy identification,4U0253+41",fits_header_compound_restore
+BJ8403SD2162001,exp_o,70.0+10.0m,"70.0,10.0m",fits_header_compound_restore
+BJ8403SD2162001,filter_o,two filters,"UG2,GG13",fits_header_compound_restore
+BJ8403SD2164001,exp_o,70.0+10.0m,"70.0,10.0m",fits_header_compound_restore
+BJ8403SD2164001,filter_o,two filters,"UG2,GG13",fits_header_compound_restore
+BJ8403SD2166001,exp_o,70.0+10.0m,"70.0,10.0m",fits_header_compound_restore
+BJ8403SD2166001,filter_o,two filters,"UG2,GG13",fits_header_compound_restore
+BJ8403SD2167001,exp_o,70.0+10.0m,"70.0,10.0m",fits_header_compound_restore
+BJ8403SD2167001,filter_o,two filters,"UG2,GG13",fits_header_compound_restore
+BJ8403SD2168001,exp_o,70.0+10.0m,"70.0,10.0m",fits_header_compound_restore
+BJ8403SD2168001,filter_o,two filters,"UG2,GG13",fits_header_compound_restore
+BJ8503SD2409001,cd_pla,1',SD2409,fits_header_comma_shift_repair
+BJ8503SD2409001,object,WCom,"ON 325,WCom",fits_header_comma_shift_repair
+QD65&&Sa21001,cd_pla,2,Sa21,fits_header_comma_shift_repair
+QD65&&Sa21001,object,5187),"(5168,5187)",fits_header_comma_shift_repair
+QD65&&W005001,cd_pla,3,W005,fits_header_comma_shift_repair
+QD65&&W005001,object,5437),"(5436,5437)",fits_header_comma_shift_repair
+SH020138001,filter_o,,none,fits_header_none_restore
+SH020148001,filter_o,,none,fits_header_none_restore
+SH0201N38001,filter_o,,none,fits_header_none_restore
+SH0201NB02001,filter_o,,none,fits_header_none_restore
+SH0201NB031001,filter_o,,none,fits_header_none_restore
+SH030153001,filter_o,,none,fits_header_none_restore
+SH030155001,filter_o,,none,fits_header_none_restore
+SH030157001,filter_o,,none,fits_header_none_restore
+SH0401132001,filter_o,,none,fits_header_none_restore
+SH0401137001,filter_o,,none,fits_header_none_restore
+SH0401138001,filter_o,,none,fits_header_none_restore
+SH0401139001,filter_o,,none,fits_header_none_restore
+SH0401141001,filter_o,,none,fits_header_none_restore
+SH040129-1001,filter_o,,none,fits_header_none_restore
+SH040129-2001,filter_o,,none,fits_header_none_restore
+SH0501142002,filter_o,,none,fits_header_none_restore
+SH0501143001,filter_o,,none,fits_header_none_restore
+SH0501144001,filter_o,,none,fits_header_none_restore
+SH0501162001,filter_o,,none,fits_header_none_restore
+SH0501163001,filter_o,,none,fits_header_none_restore
+SH0801210001,filter_o,,none,fits_header_none_restore
+SH1201364001,filter_o,,none,fits_header_none_restore
+SH1201365001,filter_o,,none,fits_header_none_restore
+SH1201366001,filter_o,,none,fits_header_none_restore
+SH1201369001,filter_o,,none,fits_header_none_restore
+SH1301380001,filter_o,,none,fits_header_none_restore
+SH1301382001,filter_o,,none,fits_header_none_restore
+SH1301384001,filter_o,,none,fits_header_none_restore
+SH1301387001,filter_o,,none,fits_header_none_restore
+SH1301388001,filter_o,,none,fits_header_none_restore
+SH1301NB013001,filter_o,,none,fits_header_none_restore
+SH1401394001,filter_o,,none,fits_header_none_restore
+SH1401397001,filter_o,,none,fits_header_none_restore
+SH1501413001,filter_o,,none,fits_header_none_restore
+SH1601414001,filter_o,,none,fits_header_none_restore
+SH1601416001,filter_o,,none,fits_header_none_restore
+SH1601428001,filter_o,,none,fits_header_none_restore
+SH1801470001,filter_o,,none,fits_header_none_restore
+SH1801471001,filter_o,,none,fits_header_none_restore
+SH2301514001,filter_o,,none,fits_header_none_restore
+SH3001534001,filter_o,,none,fits_header_none_restore
+SH5601pluto56001001,cd_pla,2,pluto 56001,fits_header_comma_shift_repair
+SH5601pluto56001001,object,NGC3162,"Pluto,NGC3162",fits_header_comma_shift_repair
+SH5601pluto56002001,cd_pla,2,pluto 56002,fits_header_comma_shift_repair
+SH5601pluto56002001,object,NGC3162,"Pluto,NGC3162",fits_header_comma_shift_repair
+SH5601pluto56003001,cd_pla,2,pluto 56003,fits_header_comma_shift_repair
+SH5601pluto56003001,object,NGC7162,"Pluto,NGC7162",fits_header_comma_shift_repair
+SH8902SHI38001,cd_pla,1,shi38,fits_header_comma_shift_repair
+SH8902SHI38001,object,M79,"test photoconductive,M79",fits_header_comma_shift_repair
+SH9702CL97030001,filter_o,,none,fits_header_none_restore
+SH9702CL97030003,filter_o,,none,fits_header_none_restore
+SH980298070001,filter_o,,none,fits_header_none_restore
+SH980298070002,filter_o,,none,fits_header_none_restore
+SH980298070003,filter_o,,none,fits_header_none_restore
+YN8105Y2001,ALL,<missing_in_v1>,CD_PLA=Y2;DATE_O=1981-05-01;START_O=-999;EXP_O=-999,reconciled_from_live_15696_fits_index
+YN8105Y5001,ALL,<missing_in_v1>,CD_PLA=Y5;DATE_O=1981-05-07;START_O=-999;EXP_O=-999,reconciled_from_live_15696_fits_index
+YN8105Y6001,ALL,<missing_in_v1>,CD_PLA=Y6;DATE_O=1981-05-07;START_O=-999;EXP_O=-999,reconciled_from_live_15696_fits_index
+ZT5911T1688001,cd_pla,3,T1688,fits_header_comma_shift_repair
+ZT5911T1688001,object,(569)Misa,"(54)Alexandra,(569)Misa",fits_header_comma_shift_repair
+ZT6011T2231001,cd_pla,1,T2231,fits_header_comma_shift_repair
+ZT6011T2231001,object,(505),"(424),(505)",fits_header_comma_shift_repair
+ZT6111NO15001,cd_pla,1,NO15,fits_header_comma_shift_repair
+ZT6111NO15001,object,C2,"C1,C2",fits_header_comma_shift_repair
+ZT6111NO22001,cd_pla,2,NO22,fits_header_comma_shift_repair
+ZT6111NO22001,object,2,"Boo C1,2",fits_header_comma_shift_repair
+ZT6111NO8001,cd_pla,2,NO8,fits_header_comma_shift_repair
+ZT6111NO8001,object,C2,"C1,C2",fits_header_comma_shift_repair
+ZT6111NO9001,cd_pla,1,NO9,fits_header_comma_shift_repair
+ZT6111NO9001,object,C2,"C1,C2",fits_header_comma_shift_repair
+ZT63&&E14001,cd_pla,3,E14,fits_header_comma_shift_repair
+ZT63&&E14001,object,916,"star couple in declination ascension AG914,916",fits_header_comma_shift_repair
+ZT6409SN103001,cd_pla,3,SN0103,fits_header_comma_shift_repair
+ZT6409SN103001,object,6820,"trace  6819,6820",fits_header_comma_shift_repair
+ZT6409SN104001,cd_pla,3,SN0104,fits_header_comma_shift_repair
+ZT6409SN104001,object,6820,"trace  6819,6820",fits_header_comma_shift_repair
+ZT6409SN63001,cd_pla,3,SN0063,fits_header_comma_shift_repair
+ZT6409SN63001,object,SN52,"SN23,SN52",fits_header_comma_shift_repair
+ZT6409SN64001,cd_pla,3,SN0064,fits_header_comma_shift_repair
+ZT6409SN64001,object,SN52,"SN23,SN52",fits_header_comma_shift_repair
+ZT6409SN71001,cd_pla,SN12,SN0071,fits_header_comma_shift_repair
+ZT6409SN71001,object,38,"SN12,20,38",fits_header_comma_shift_repair
+ZT6409SN72001,cd_pla,SN12,SN0072,fits_header_comma_shift_repair
+ZT6409SN72001,object,38,"SN12,20,38",fits_header_comma_shift_repair
+ZT6409SN93001,cd_pla,7014,SN0093,fits_header_comma_shift_repair
+ZT6409SN93001,object,7017,"trace  702,703,707,708,7014,7015,7017",fits_header_comma_shift_repair
+ZT6409SN94001,cd_pla,7014,SN0094,fits_header_comma_shift_repair
+ZT6409SN94001,object,7017,"trace  702,703,707,708,7014,7015,7017",fits_header_comma_shift_repair
+ZT6509II120001,cd_pla,3,II120,fits_header_comma_shift_repair
+ZT6509II120001,object,x Per,"h,x Per",fits_header_comma_shift_repair
+ZT6509II121001,cd_pla,2,II121,fits_header_comma_shift_repair
+ZT6509II121001,object,x Per,"h,x Per",fits_header_comma_shift_repair
+ZT6509SN117001,cd_pla,2,SN0117,fits_header_comma_shift_repair
+ZT6509SN117001,object,6820,"trace  6819,6820",fits_header_comma_shift_repair
+ZT6509SN118001,cd_pla,2,SN0118,fits_header_comma_shift_repair
+ZT6509SN118001,object,6820,"trace  6819,6820",fits_header_comma_shift_repair
+ZT6509SN145001,cd_pla,trace  12211,SN0145,fits_header_comma_shift_repair
+ZT6509SN145001,object,13,"trace  12211,12,13",fits_header_comma_shift_repair
+ZT6509SN146001,cd_pla,trace  12211,SN0146,fits_header_comma_shift_repair
+ZT6509SN146001,object,13,"trace  12211,12,13",fits_header_comma_shift_repair
+ZT6509SN159001,cd_pla,3,SN0159,fits_header_comma_shift_repair
+ZT6509SN159001,object,12,"trace  12211,12",fits_header_comma_shift_repair
+ZT6509SN160001,cd_pla,3,SN0160,fits_header_comma_shift_repair
+ZT6509SN160001,object,12,"trace  12211,12",fits_header_comma_shift_repair
+ZT6509SN165001,cd_pla,1,SN0165,fits_header_comma_shift_repair
+ZT6509SN165001,object,3,"trace  SN1392,3",fits_header_comma_shift_repair
+ZT6509SN166001,cd_pla,1,SN0166,fits_header_comma_shift_repair
+ZT6509SN166001,object,3,"trace  SN1392,3",fits_header_comma_shift_repair
+ZT6509SN183001,cd_pla,2,SN0183,fits_header_comma_shift_repair
+ZT6509SN183001,object,trace  1624,"trace Purple Mountain II comet (the fifth time),trace  1624",fits_header_comma_shift_repair
+ZT6509SN184001,cd_pla,2,SN0184,fits_header_comma_shift_repair
+ZT6509SN184001,object,trace  1624,"trace Purple Mountain II comet (the fifth time),trace  1624",fits_header_comma_shift_repair
+ZT6509SN185001,cd_pla,trace  SN1646,SN0185,fits_header_comma_shift_repair
+ZT6509SN185001,object,8,"trace  SN1646,7,8",fits_header_comma_shift_repair
+ZT6509SN186001,cd_pla,trace  SN1646,SN0186,fits_header_comma_shift_repair
+ZT6509SN186001,object,8,"trace  SN1646,7,8",fits_header_comma_shift_repair
+ZT6509SN197001,cd_pla,trace  SN1624,SN0197,fits_header_comma_shift_repair
+ZT6509SN197001,object,1842,"trace  SN1624,1785,1842",fits_header_comma_shift_repair
+ZT6509SN198001,cd_pla,trace  SN1624,SN0198,fits_header_comma_shift_repair
+ZT6509SN198001,object,1842,"trace  SN1624,1785,1842",fits_header_comma_shift_repair
+ZT6509SN215001,cd_pla,2,SN0215,fits_header_comma_shift_repair
+ZT6509SN215001,object,4,"trace  SN2083,4",fits_header_comma_shift_repair
+ZT6509SN216001,cd_pla,2,SN0216,fits_header_comma_shift_repair
+ZT6509SN216001,object,4,"trace  SN2083,4",fits_header_comma_shift_repair
+ZT6509SN221001,cd_pla,2,SN0221,fits_header_comma_shift_repair
+ZT6509SN221001,object,7,"trace  SN1646,7",fits_header_comma_shift_repair
+ZT6509SN222001,cd_pla,2,SN0222,fits_header_comma_shift_repair
+ZT6509SN222001,object,7,"trace  SN1646,7",fits_header_comma_shift_repair
+ZT6509SN231001,cd_pla,1,SN0231,fits_header_comma_shift_repair
+ZT6509SN231001,object,3,"trace  SN2162,3",fits_header_comma_shift_repair
+ZT6509SN232001,cd_pla,2,SN0232,fits_header_comma_shift_repair
+ZT6509SN232001,object,3,"trace  SN2162,3",fits_header_comma_shift_repair
+ZT6509SN393001,cd_pla,trace  SN3581,SN0393,fits_header_comma_shift_repair
+ZT6509SN393001,object,5,"trace  SN3581,2,5",fits_header_comma_shift_repair
+ZT6509SN394001,cd_pla,trace  SN3581,SN0394,fits_header_comma_shift_repair
+ZT6509SN394001,object,5,"trace  SN3581,2,5",fits_header_comma_shift_repair
+ZT6509SN399001,cd_pla,1,SN0399,fits_header_comma_shift_repair
+ZT6509SN399001,object,6,"trace  SN3725,6",fits_header_comma_shift_repair
+ZT6509SN400001,cd_pla,1,SN0400,fits_header_comma_shift_repair
+ZT6509SN400001,object,6,"trace  SN3725,6",fits_header_comma_shift_repair
+ZT6509SN401001,cd_pla,1,SN0401,fits_header_comma_shift_repair
+ZT6509SN401001,object,SN373,"trace  SN352,SN373",fits_header_comma_shift_repair
+ZT6509SN404001,cd_pla,1,SN0404,fits_header_comma_shift_repair
+ZT6509SN404001,object,SN376,"trace  SN345,SN376",fits_header_comma_shift_repair
+ZT6509SN427001,cd_pla,1,SN0427,fits_header_comma_shift_repair
+ZT6509SN427001,object,SN398,"trace  SN388,SN398",fits_header_comma_shift_repair
+ZT6509SN428001,cd_pla,1,SN0428,fits_header_comma_shift_repair
+ZT6509SN428001,object,SN398,"trace  SN388,SN398",fits_header_comma_shift_repair
+ZT6509SN505001,cd_pla,2,SN0505,fits_header_comma_shift_repair
+ZT6509SN505001,object,SN473,"trace  SN472,SN473",fits_header_comma_shift_repair
+ZT6509SN522001,cd_pla,2,SN0522,fits_header_comma_shift_repair
+ZT6509SN522001,object,p.o.43,"(1300),p.o.43",fits_header_comma_shift_repair
+ZT6609SN596001,cd_pla,1,SN0596,fits_header_comma_shift_repair
+ZT6609SN596001,object,etc.,"p.o.67; (1128); (101); (1190); (635); (1445); (1055),etc.",fits_header_comma_shift_repair
+ZT6609SN597001,cd_pla,1,SN0597,fits_header_comma_shift_repair
+ZT6609SN597001,object,etc.,"p.o.67; (1128); (101); (1190); (635); (1445); (1055),etc.",fits_header_comma_shift_repair
+ZT7409SN1413001,cd_pla,1,SN1413,fits_header_comma_shift_repair
+ZT7409SN1413001,object, comet Loras,"asteroid(26), comet Loras",fits_header_comma_shift_repair
+ZT7409SN1414001,cd_pla,1,SN1414,fits_header_comma_shift_repair
+ZT7409SN1414001,object, comet Loras,"asteroid(26), comet Loras",fits_header_comma_shift_repair
+ZT7509I295001,cd_pla,3,I295,fits_header_comma_shift_repair
+ZT7509I295001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT7509I296001,cd_pla,3,I296,fits_header_comma_shift_repair
+ZT7509I296001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT7609SN1754001,cd_pla,3,SN1754,fits_header_comma_shift_repair
+ZT7609SN1754001,object,1975 ),"special aster(Dec 15th,1975 )",fits_header_comma_shift_repair
+ZT7709SN1897001,cd_pla,(1186),SN1897,fits_header_comma_shift_repair
+ZT7709SN1897001,object,(5),"(885),(421),(1842),(1186),(154),(5)",fits_header_comma_shift_repair
+ZT7709SN1898001,cd_pla,(1186),SN1898,fits_header_comma_shift_repair
+ZT7709SN1898001,object,(5),"(885),(421),(1842),(1186),(154),(5)",fits_header_comma_shift_repair
+ZT7709SN1899001,cd_pla,(1135),SN1899,fits_header_comma_shift_repair
+ZT7709SN1899001,object,(244),"(1135),(595),(244)",fits_header_comma_shift_repair
+ZT7709SN1900001,cd_pla,(1135),SN1900,fits_header_comma_shift_repair
+ZT7709SN1900001,object,(244),"(1135),(595),(244)",fits_header_comma_shift_repair
+ZT7709SN1901001,cd_pla,(1947),SN1901,fits_header_comma_shift_repair
+ZT7709SN1901001,object,(482),"(1055),(903),(1294),(1947),(629),(482)",fits_header_comma_shift_repair
+ZT7709SN1902001,cd_pla,(1947),SN1902,fits_header_comma_shift_repair
+ZT7709SN1902001,object,(482),"(1055),(903),(1294),(1947),(629),(482)",fits_header_comma_shift_repair
+ZT7809SN2009001,cd_pla,(761),SN20009,fits_header_comma_shift_repair
+ZT7809SN2009001,object,(691),"(1007),(761),(940),(691)",fits_header_comma_shift_repair
+ZT7809SN2010001,cd_pla,(761),SN20010,fits_header_comma_shift_repair
+ZT7809SN2010001,object,(691),"(1007),(761),(940),(691)",fits_header_comma_shift_repair
+ZT7809SN2011001,cd_pla,(1081),SN20011,fits_header_comma_shift_repair
+ZT7809SN2011001,object,(958),"(752),(477),(1483),(1081),(1772),(958)",fits_header_comma_shift_repair
+ZT7809SN2012001,cd_pla,(1081),SN20012,fits_header_comma_shift_repair
+ZT7809SN2012001,object,(958),"(752),(477),(1483),(1081),(1772),(958)",fits_header_comma_shift_repair
+ZT7809SN2013001,cd_pla,(791),SN20013,fits_header_comma_shift_repair
+ZT7809SN2013001,object,(1251),"(443),(1233),(62),(639),(791),(1153),(1251)",fits_header_comma_shift_repair
+ZT7809SN2014001,cd_pla,(791),SN20014,fits_header_comma_shift_repair
+ZT7809SN2014001,object,(1251),"(443),(1233),(62),(639),(791),(1153),(1251)",fits_header_comma_shift_repair
+ZT7809SN2015001,cd_pla,(1295),SN20015,fits_header_comma_shift_repair
+ZT7809SN2015001,object,(190),"(419),(1611),(1295),(389),(190)",fits_header_comma_shift_repair
+ZT7809SN2016001,cd_pla,(1295),SN20016,fits_header_comma_shift_repair
+ZT7809SN2016001,object,(190),"(419),(1611),(1295),(389),(190)",fits_header_comma_shift_repair
+ZT7809SN2017001,cd_pla,(826),SN20017,fits_header_comma_shift_repair
+ZT7809SN2017001,object,(1244),"(1836),(826),(688),(1244)",fits_header_comma_shift_repair
+ZT7809SN2018001,cd_pla,(826),SN20018,fits_header_comma_shift_repair
+ZT7809SN2018001,object,(1244),"(1836),(826),(688),(1244)",fits_header_comma_shift_repair
+ZT7809SN2019001,cd_pla,(1211),SN20019,fits_header_comma_shift_repair
+ZT7809SN2019001,object,(243),"(1493),(9493),(1382),(1211),(1157),(243)",fits_header_comma_shift_repair
+ZT7809SN2020001,cd_pla,(1211),SN20020,fits_header_comma_shift_repair
+ZT7809SN2020001,object,(243),"(1493),(9493),(1382),(1211),(1157),(243)",fits_header_comma_shift_repair
+ZT7809SN2021001,cd_pla,(201),SN20021,fits_header_comma_shift_repair
+ZT7809SN2021001,object,(292),"(1542),(933),(810),(1825),(201),(442),(292)",fits_header_comma_shift_repair
+ZT7809SN2022001,cd_pla,(201),SN20022,fits_header_comma_shift_repair
+ZT7809SN2022001,object,(292),"(1542),(933),(810),(1825),(201),(442),(292)",fits_header_comma_shift_repair
+ZT7809SN2023001,cd_pla,(108),SN20023,fits_header_comma_shift_repair
+ZT7809SN2023001,object,(659),"(1426),(108),(530),(659)",fits_header_comma_shift_repair
+ZT7809SN2024001,cd_pla,(108),SN20024,fits_header_comma_shift_repair
+ZT7809SN2024001,object,(659),"(1426),(108),(530),(659)",fits_header_comma_shift_repair
+ZT7809SN2025001,cd_pla,(201),SN20025,fits_header_comma_shift_repair
+ZT7809SN2025001,object,(297),"(810),(933),(201),(442),(297)",fits_header_comma_shift_repair
+ZT7809SN2026001,cd_pla,(201),SN20026,fits_header_comma_shift_repair
+ZT7809SN2026001,object,(297),"(810),(933),(201),(442),(297)",fits_header_comma_shift_repair
+ZT7809SN2027001,cd_pla,(624),SN20027,fits_header_comma_shift_repair
+ZT7809SN2027001,object,(289),"(1491),(589),(314),(624),(561),(289)",fits_header_comma_shift_repair
+ZT7809SN2028001,cd_pla,(624),SN20028,fits_header_comma_shift_repair
+ZT7809SN2028001,object,(289),"(1491),(589),(314),(624),(561),(289)",fits_header_comma_shift_repair
+ZT7809SN2029001,cd_pla,1,SN20029,fits_header_comma_shift_repair
+ZT7809SN2029001,object,(1743),"(642),(1743)",fits_header_comma_shift_repair
+ZT7809SN2030001,cd_pla,1,SN20030,fits_header_comma_shift_repair
+ZT7809SN2030001,object,(1743),"(642),(1743)",fits_header_comma_shift_repair
+ZT7809SN2031001,cd_pla,1,SN20031,fits_header_comma_shift_repair
+ZT7809SN2031001,object,(1434),"(1154),(1434)",fits_header_comma_shift_repair
+ZT7809SN2032001,cd_pla,1,SN20032,fits_header_comma_shift_repair
+ZT7809SN2032001,object,(1434),"(1154),(1434)",fits_header_comma_shift_repair
+ZT7809SN2033001,cd_pla,(807),SN20033,fits_header_comma_shift_repair
+ZT7809SN2033001,object,comet 1978d,"(1546),(137),(541),(1656),(807),(1628),comet 1978d",fits_header_comma_shift_repair
+ZT7809SN2034001,cd_pla,(807),SN20034,fits_header_comma_shift_repair
+ZT7809SN2034001,object,comet 1978d,"(1546),(137),(541),(1656),(807),(1628),comet 1978d",fits_header_comma_shift_repair
+ZT7809SN2035001,cd_pla,(806),SN20035,fits_header_comma_shift_repair
+ZT7809SN2035001,object,(498),"(1893),(185),(806),(4004),(498)",fits_header_comma_shift_repair
+ZT7809SN2036001,cd_pla,(806),SN20036,fits_header_comma_shift_repair
+ZT7809SN2036001,object,(498),"(1893),(185),(806),(4004),(498)",fits_header_comma_shift_repair
+ZT7809SN2037001,cd_pla,(246),SN20037,fits_header_comma_shift_repair
+ZT7809SN2037001,object,(1675),"(246),(1412),(1675)",fits_header_comma_shift_repair
+ZT7809SN2038001,cd_pla,(246),SN20038,fits_header_comma_shift_repair
+ZT7809SN2038001,object,(1675),"(246),(1412),(1675)",fits_header_comma_shift_repair
+ZT7809SN2039001,cd_pla,(309),SN20039,fits_header_comma_shift_repair
+ZT7809SN2039001,object,(1854),"(642),(204),(1363),(1079),(1793),(309),(1204),(1854)",fits_header_comma_shift_repair
+ZT7809SN2040001,cd_pla,(309),SN20040,fits_header_comma_shift_repair
+ZT7809SN2040001,object,(1854),"(642),(204),(1363),(1079),(1793),(309),(1204),(1854)",fits_header_comma_shift_repair
+ZT7809SN2041001,cd_pla,(185),SN20041,fits_header_comma_shift_repair
+ZT7809SN2041001,object,(410),"(1893),(185),(806),(410)",fits_header_comma_shift_repair
+ZT7809SN2042001,cd_pla,(185),SN20042,fits_header_comma_shift_repair
+ZT7809SN2042001,object,(410),"(1893),(185),(806),(410)",fits_header_comma_shift_repair
+ZT7809SN2043001,cd_pla,(1154),SN20043,fits_header_comma_shift_repair
+ZT7809SN2043001,object,(1667),"(196),(1088),(1083),(1154),(1434),(1667)",fits_header_comma_shift_repair
+ZT7809SN2044001,cd_pla,(1154),SN20044,fits_header_comma_shift_repair
+ZT7809SN2044001,object,(1667),"(196),(1088),(1083),(1154),(1434),(1667)",fits_header_comma_shift_repair
+ZT7809SN2045001,cd_pla,(1168),SN20045,fits_header_comma_shift_repair
+ZT7809SN2045001,object,(320),"(312),(43),(465),(1168),(388),(320)",fits_header_comma_shift_repair
+ZT7809SN2046001,cd_pla,(1168),SN20046,fits_header_comma_shift_repair
+ZT7809SN2046001,object,(320),"(312),(43),(465),(1168),(388),(320)",fits_header_comma_shift_repair
+ZT7809SN2047001,cd_pla,(1621),SN20047,fits_header_comma_shift_repair
+ZT7809SN2047001,object,(1767),"(875),(854),(1424),(1912),(1621),(894),(1767)",fits_header_comma_shift_repair
+ZT7809SN2048001,cd_pla,(1621),SN20048,fits_header_comma_shift_repair
+ZT7809SN2048001,object,(1767),"(875),(854),(1424),(1912),(1621),(894),(1767)",fits_header_comma_shift_repair
+ZT7809SN2049001,cd_pla,(1074),SN20049,fits_header_comma_shift_repair
+ZT7809SN2049001,object,(1777),"(557),(1046),(77),(248),(1183),(1074),(1479),(1777)",fits_header_comma_shift_repair
+ZT7809SN2050001,cd_pla,(1074),SN20050,fits_header_comma_shift_repair
+ZT7809SN2050001,object,(1777),"(557),(1046),(77),(248),(1183),(1074),(1479),(1777)",fits_header_comma_shift_repair
+ZT7809SN2055001,cd_pla,(1464),SN20055,fits_header_comma_shift_repair
+ZT7809SN2055001,object,(521),"(1464),(1614),(521)",fits_header_comma_shift_repair
+ZT7809SN2056001,cd_pla,(1464),SN20056,fits_header_comma_shift_repair
+ZT7809SN2056001,object,(521),"(1464),(1614),(521)",fits_header_comma_shift_repair
+ZT7809SN2057001,cd_pla,(551),SN20057,fits_header_comma_shift_repair
+ZT7809SN2057001,object,(76),"(310),(551),(391),(76)",fits_header_comma_shift_repair
+ZT7809SN2058001,cd_pla,(551),SN20058,fits_header_comma_shift_repair
+ZT7809SN2058001,object,(76),"(310),(551),(391),(76)",fits_header_comma_shift_repair
+ZT7809SN2059001,cd_pla,(136),SN20059,fits_header_comma_shift_repair
+ZT7809SN2059001,object,(365),"(136),(1605),(365)",fits_header_comma_shift_repair
+ZT7809SN2060001,cd_pla,(136),SN20060,fits_header_comma_shift_repair
+ZT7809SN2060001,object,(365),"(136),(1605),(365)",fits_header_comma_shift_repair
+ZT7809SN2061001,cd_pla,(1827),SN20061,fits_header_comma_shift_repair
+ZT7809SN2061001,object,(1261),"(171),(1956),(308),(16),(811),(1827),(666),(1261)",fits_header_comma_shift_repair
+ZT7809SN2062001,cd_pla,(1827),SN20062,fits_header_comma_shift_repair
+ZT7809SN2062001,object,(1261),"(171),(1956),(308),(16),(811),(1827),(666),(1261)",fits_header_comma_shift_repair
+ZT7809SN2063001,cd_pla,(45),SN20063,fits_header_comma_shift_repair
+ZT7809SN2063001,object,(1649),"(1030),(692),(1369),(45),(924),(1649)",fits_header_comma_shift_repair
+ZT7809SN2064001,cd_pla,(45),SN20064,fits_header_comma_shift_repair
+ZT7809SN2064001,object,(1649),"(1030),(692),(1369),(45),(924),(1649)",fits_header_comma_shift_repair
+ZT7809SN2065001,cd_pla,(1261),SN20065,fits_header_comma_shift_repair
+ZT7809SN2065001,object,(750),"(1827),(666),(1261),(770),(750)",fits_header_comma_shift_repair
+ZT7809SN2066001,cd_pla,(1261),SN20066,fits_header_comma_shift_repair
+ZT7809SN2066001,object,(750),"(1827),(666),(1261),(770),(750)",fits_header_comma_shift_repair
+ZT7809SN2067001,cd_pla,(308),SN20067,fits_header_comma_shift_repair
+ZT7809SN2067001,object,(16),"(308),(811),(16)",fits_header_comma_shift_repair
+ZT7809SN2068001,cd_pla,(308),SN20068,fits_header_comma_shift_repair
+ZT7809SN2068001,object,(16),"(308),(811),(16)",fits_header_comma_shift_repair
+ZT7809SN2071001,cd_pla,(313),SN20071,fits_header_comma_shift_repair
+ZT7809SN2071001,object,(995),"(313),(865),(995)",fits_header_comma_shift_repair
+ZT7809SN2072001,cd_pla,(313),SN20072,fits_header_comma_shift_repair
+ZT7809SN2072001,object,(995),"(313),(865),(995)",fits_header_comma_shift_repair
+ZT7809SN2073001,cd_pla,(1918),SN20073,fits_header_comma_shift_repair
+ZT7809SN2073001,object,(888),"(1918),(67),(888)",fits_header_comma_shift_repair
+ZT7809SN2074001,cd_pla,(1918),SN20074,fits_header_comma_shift_repair
+ZT7809SN2074001,object,(888),"(1918),(67),(888)",fits_header_comma_shift_repair
+ZT7809SN2075001,cd_pla,(179),SN20075,fits_header_comma_shift_repair
+ZT7809SN2075001,object,(350),"(179),(1004),(350)",fits_header_comma_shift_repair
+ZT7809SN2076001,cd_pla,(179),SN20076,fits_header_comma_shift_repair
+ZT7809SN2076001,object,(350),"(179),(1004),(350)",fits_header_comma_shift_repair
+ZT7809SN2077001,cd_pla,1,SN20077,fits_header_comma_shift_repair
+ZT7809SN2077001,object,(360),"(1333),(360)",fits_header_comma_shift_repair
+ZT7809SN2078001,cd_pla,1,SN20078,fits_header_comma_shift_repair
+ZT7809SN2078001,object,(360),"(1333),(360)",fits_header_comma_shift_repair
+ZT7809SN2079001,cd_pla,(1528),SN20079,fits_header_comma_shift_repair
+ZT7809SN2079001,object,(1369),"(1528),(329),(1369)",fits_header_comma_shift_repair
+ZT7809SN2080001,cd_pla,(1528),SN20080,fits_header_comma_shift_repair
+ZT7809SN2080001,object,(1369),"(1528),(329),(1369)",fits_header_comma_shift_repair
+ZT7809SN2081001,cd_pla,1,SN20081,fits_header_comma_shift_repair
+ZT7809SN2081001,object,(1021),"(532),(1021)",fits_header_comma_shift_repair
+ZT7809SN2082001,cd_pla,1,SN20082,fits_header_comma_shift_repair
+ZT7809SN2082001,object,(1021),"(532),(1021)",fits_header_comma_shift_repair
+ZT7809SN2083001,cd_pla,(929),SN20083,fits_header_comma_shift_repair
+ZT7809SN2083001,object,(1859),"(929),(48),(1859)",fits_header_comma_shift_repair
+ZT7809SN2084001,cd_pla,(929),SN20084,fits_header_comma_shift_repair
+ZT7809SN2084001,object,(1859),"(929),(48),(1859)",fits_header_comma_shift_repair
+ZT7809SN2087001,cd_pla,(677),SN20087,fits_header_comma_shift_repair
+ZT7809SN2087001,object,(385),"(677),(1234),(385)",fits_header_comma_shift_repair
+ZT7809SN2088001,cd_pla,(677),SN20088,fits_header_comma_shift_repair
+ZT7809SN2088001,object,(385),"(677),(1234),(385)",fits_header_comma_shift_repair
+ZT7809SN2091001,cd_pla,1,SN2091,fits_header_comma_shift_repair
+ZT7809SN2091001,object,(1117),"(654),(1117)",fits_header_comma_shift_repair
+ZT7809SN2092001,cd_pla,1,SN2092,fits_header_comma_shift_repair
+ZT7809SN2092001,object,(1117),"(654),(1117)",fits_header_comma_shift_repair
+ZT7809SN2093001,cd_pla,(3437),SN2093,fits_header_comma_shift_repair
+ZT7809SN2093001,object,(1340),"(1846),(74),(1142),(331),(277),(3437),(953),(1340)",fits_header_comma_shift_repair
+ZT7809SN2094001,cd_pla,(3437),SN2094,fits_header_comma_shift_repair
+ZT7809SN2094001,object,(1340),"(1846),(74),(1142),(331),(277),(3437),(953),(1340)",fits_header_comma_shift_repair
+ZT7809SN2095001,cd_pla,(143),SN2095,fits_header_comma_shift_repair
+ZT7809SN2095001,object,(1086),"(143),(591),(1086)",fits_header_comma_shift_repair
+ZT7809SN2096001,cd_pla,(143),SN2096,fits_header_comma_shift_repair
+ZT7809SN2096001,object,(1086),"(143),(591),(1086)",fits_header_comma_shift_repair
+ZT7809SN2097001,cd_pla,(1924),SN2097,fits_header_comma_shift_repair
+ZT7809SN2097001,object,(1846),"(843),(150),(1541),(1225),(1924),(611),(1846)",fits_header_comma_shift_repair
+ZT7809SN2098001,cd_pla,(1924),SN2098,fits_header_comma_shift_repair
+ZT7809SN2098001,object,(1846),"(843),(150),(1541),(1225),(1924),(611),(1846)",fits_header_comma_shift_repair
+ZT7809SN2099001,cd_pla,(1202),SN2099,fits_header_comma_shift_repair
+ZT7809SN2099001,object,(1218),"(1071),(1805),(1202),(755),(1218)",fits_header_comma_shift_repair
+ZT7809SN2100001,cd_pla,(1202),SN2100,fits_header_comma_shift_repair
+ZT7809SN2100001,object,(1218),"(1071),(1805),(1202),(755),(1218)",fits_header_comma_shift_repair
+ZT7809SN2101001,cd_pla,(1010),SN2101,fits_header_comma_shift_repair
+ZT7809SN2101001,object,(721),"(1618),(1010),(1595),(721)",fits_header_comma_shift_repair
+ZT7809SN2102001,cd_pla,(1010),SN2102,fits_header_comma_shift_repair
+ZT7809SN2102001,object,(721),"(1618),(1010),(1595),(721)",fits_header_comma_shift_repair
+ZT7809SN2105001,cd_pla,(1504),SN2105,fits_header_comma_shift_repair
+ZT7809SN2105001,object,(105),"(1144),(1693),(1833),(1384),(1504),(251),(105)",fits_header_comma_shift_repair
+ZT7809SN2106001,cd_pla,(1504),SN2106,fits_header_comma_shift_repair
+ZT7809SN2106001,object,(105),"(1144),(1693),(1833),(1384),(1504),(251),(105)",fits_header_comma_shift_repair
+ZT7809SN2107001,cd_pla,(813),SN2107,fits_header_comma_shift_repair
+ZT7809SN2107001,object,(167),"(813),(140),(167)",fits_header_comma_shift_repair
+ZT7809SN2108001,cd_pla,(813),SN2108,fits_header_comma_shift_repair
+ZT7809SN2108001,object,(167),"(813),(140),(167)",fits_header_comma_shift_repair
+ZT7809SN2111001,cd_pla,po 488,SN2111,fits_header_comma_shift_repair
+ZT7809SN2111001,object,(65),"po 488,(275),(65)",fits_header_comma_shift_repair
+ZT7809SN2112001,cd_pla,po 488,SN2112,fits_header_comma_shift_repair
+ZT7809SN2112001,object,(65),"po 488,(275),(65)",fits_header_comma_shift_repair
+ZT7809SN2117001,cd_pla,(1504),SN2117,fits_header_comma_shift_repair
+ZT7809SN2117001,object,(105),"(1754),(1144),(1693),(1833),(1504),(251),(105)",fits_header_comma_shift_repair
+ZT7809SN2118001,cd_pla,(1504),SN2118,fits_header_comma_shift_repair
+ZT7809SN2118001,object,(105),"(1754),(1144),(1693),(1833),(1504),(251),(105)",fits_header_comma_shift_repair
+ZT7809SN2119001,cd_pla,(1269),SN2119,fits_header_comma_shift_repair
+ZT7809SN2119001,object,(522),"(1522),(1269),(753),(522)",fits_header_comma_shift_repair
+ZT7809SN2120001,cd_pla,(1269),SN2120,fits_header_comma_shift_repair
+ZT7809SN2120001,object,(522),"(1522),(1269),(753),(522)",fits_header_comma_shift_repair
+ZT7809SN2123001,cd_pla,(533),SN2123,fits_header_comma_shift_repair
+ZT7809SN2123001,object,(1137),"(343),(953),(533),(1071),(1137)",fits_header_comma_shift_repair
+ZT7809SN2124001,cd_pla,(533),SN2124,fits_header_comma_shift_repair
+ZT7809SN2124001,object,(1137),"(343),(953),(533),(1071),(1137)",fits_header_comma_shift_repair
+ZT7809SN2125001,cd_pla,(919),SN2125,fits_header_comma_shift_repair
+ZT7809SN2125001,object,(1794),"(988),(90),(919),(813),(1794)",fits_header_comma_shift_repair
+ZT7809SN2126001,cd_pla,(919),SN2126,fits_header_comma_shift_repair
+ZT7809SN2126001,object,(1794),"(988),(90),(919),(813),(1794)",fits_header_comma_shift_repair
+ZT7809SN2127001,cd_pla,(1545),SN2127,fits_header_comma_shift_repair
+ZT7809SN2127001,object,(1857),"(1599),(1296),(1545),(189),(1857)",fits_header_comma_shift_repair
+ZT7809SN2128001,cd_pla,(1545),SN2128,fits_header_comma_shift_repair
+ZT7809SN2128001,object,(1857),"(1599),(1296),(1545),(189),(1857)",fits_header_comma_shift_repair
+ZT7809SN2129001,cd_pla,(899),SN2129,fits_header_comma_shift_repair
+ZT7809SN2129001,object,(657),"(899),(227),(657)",fits_header_comma_shift_repair
+ZT7809SN2130001,cd_pla,(899),SN2130,fits_header_comma_shift_repair
+ZT7809SN2130001,object,(657),"(899),(227),(657)",fits_header_comma_shift_repair
+ZT7809SN2133001,cd_pla,(1713),SN2133,fits_header_comma_shift_repair
+ZT7809SN2133001,object,(1561),"(503),(1897),(153),(637),(1048),(1713),(46),(1561)",fits_header_comma_shift_repair
+ZT7809SN2134001,cd_pla,(1713),SN2134,fits_header_comma_shift_repair
+ZT7809SN2134001,object,(1561),"(503),(1897),(153),(637),(1048),(1713),(46),(1561)",fits_header_comma_shift_repair
+ZT7809SN2157001,cd_pla,(208),SN2157,fits_header_comma_shift_repair
+ZT7809SN2157001,object,(954),"(229),(1147),(1851),(208),(395),(954)",fits_header_comma_shift_repair
+ZT7809SN2158001,cd_pla,(208),SN2158,fits_header_comma_shift_repair
+ZT7809SN2158001,object,(954),"(229),(1147),(1851),(208),(395),(954)",fits_header_comma_shift_repair
+ZT7809SN2161001,cd_pla,(182),SN2161,fits_header_comma_shift_repair
+ZT7809SN2161001,object,(441),"(10),(182),(1383),(441)",fits_header_comma_shift_repair
+ZT7809SN2162001,cd_pla,(182),SN2162,fits_header_comma_shift_repair
+ZT7809SN2162001,object,(441),"(10),(182),(1383),(441)",fits_header_comma_shift_repair
+ZT7809SN2163001,cd_pla,(1553),SN2163,fits_header_comma_shift_repair
+ZT7809SN2163001,object,(149),"(50),(334),(1553),(1336),(149)",fits_header_comma_shift_repair
+ZT7809SN2164001,cd_pla,(1553),SN2164,fits_header_comma_shift_repair
+ZT7809SN2164001,object,(149),"(50),(334),(1553),(1336),(149)",fits_header_comma_shift_repair
+ZT7809SN2165001,cd_pla,(1955),SN2165,fits_header_comma_shift_repair
+ZT7809SN2165001,object,(1100),"(1109),(1243),(1706),(1955),(223),(1100)",fits_header_comma_shift_repair
+ZT7809SN2166001,cd_pla,(1955),SN2166,fits_header_comma_shift_repair
+ZT7809SN2166001,object,(1100),"(1109),(1243),(1706),(1955),(223),(1100)",fits_header_comma_shift_repair
+ZT7809SN2167001,cd_pla,(1807),SN2167,fits_header_comma_shift_repair
+ZT7809SN2167001,object,(1063),"(1150),(700),(1807),(1348),(1063)",fits_header_comma_shift_repair
+ZT7809SN2168001,cd_pla,(1807),SN2168,fits_header_comma_shift_repair
+ZT7809SN2168001,object,(1063),"(1150),(700),(1807),(1348),(1063)",fits_header_comma_shift_repair
+ZT7809SN2175001,cd_pla,(986),SN2175,fits_header_comma_shift_repair
+ZT7809SN2175001,object,(799),"(1556),(986),(870),(799)",fits_header_comma_shift_repair
+ZT7809SN2176001,cd_pla,(986),SN2176,fits_header_comma_shift_repair
+ZT7809SN2176001,object,(799),"(1556),(986),(870),(799)",fits_header_comma_shift_repair
+ZT7809SN2191001,cd_pla,(1882),SN2191,fits_header_comma_shift_repair
+ZT7809SN2191001,object,(634),"(1882),(484),(634)",fits_header_comma_shift_repair
+ZT7809SN2192001,cd_pla,(1882),SN2192,fits_header_comma_shift_repair
+ZT7809SN2192001,object,(634),"(1882),(484),(634)",fits_header_comma_shift_repair
+ZT7809SN2197001,cd_pla,(1496),SN2197,fits_header_comma_shift_repair
+ZT7809SN2197001,object,etc.,"(1954),(1577),(413),(1247),(1880),(1638),(1496),(584),etc.",fits_header_comma_shift_repair
+ZT7809SN2198001,cd_pla,(1496),SN2198,fits_header_comma_shift_repair
+ZT7809SN2198001,object,etc.,"(1954),(1577),(413),(1247),(1880),(1638),(1496),(584),etc.",fits_header_comma_shift_repair
+ZT7809SN2199001,cd_pla,(1228),SN2199,fits_header_comma_shift_repair
+ZT7809SN2199001,object,(1152),"(1481),(116),(1228),(1741),(1152)",fits_header_comma_shift_repair
+ZT7809SN2200001,cd_pla,(1228),SN2200,fits_header_comma_shift_repair
+ZT7809SN2200001,object,(1152),"(1481),(116),(1228),(1741),(1152)",fits_header_comma_shift_repair
+ZT7809SN2201001,cd_pla,(1022),SN2201,fits_header_comma_shift_repair
+ZT7809SN2201001,object,(1633),"(1847),(1022),(1731),(1633)",fits_header_comma_shift_repair
+ZT7809SN2202001,cd_pla,(1022),SN2202,fits_header_comma_shift_repair
+ZT7809SN2202001,object,(1633),"(1847),(1022),(1731),(1633)",fits_header_comma_shift_repair
+ZT7909SN2209001,cd_pla,1,SN2209,fits_header_comma_shift_repair
+ZT7909SN2209001,object,SN2208,"track SN2198,SN2208",fits_header_comma_shift_repair
+ZT7909SN2210001,cd_pla,1,SN2210,fits_header_comma_shift_repair
+ZT7909SN2210001,object,SN2208,"track SN2198,SN2208",fits_header_comma_shift_repair
+ZT7909SN2211001,cd_pla,(332),SN2211,fits_header_comma_shift_repair
+ZT7909SN2211001,object,(505),"(1047),(630),(237),(21),(577),(1544),(332),(363),(505)",fits_header_comma_shift_repair
+ZT7909SN2212001,cd_pla,(332),SN2212,fits_header_comma_shift_repair
+ZT7909SN2212001,object,(505),"(1047),(630),(237),(21),(577),(1544),(332),(363),(505)",fits_header_comma_shift_repair
+ZT7909SN2217001,cd_pla,po 562,SN2217,fits_header_comma_shift_repair
+ZT7909SN2217001,object,(1062),"po 562,(303),(1062)",fits_header_comma_shift_repair
+ZT7909SN2218001,cd_pla,po 562,SN2218,fits_header_comma_shift_repair
+ZT7909SN2218001,object,(1062),"po 562,(303),(1062)",fits_header_comma_shift_repair
+ZT7909SN2219001,cd_pla,3,SN2219,fits_header_comma_shift_repair
+ZT7909SN2219001,object,(981),"(1439),(981)",fits_header_comma_shift_repair
+ZT7909SN2220001,cd_pla,2,SN2220,fits_header_comma_shift_repair
+ZT7909SN2220001,object,(981),"(1439),(981)",fits_header_comma_shift_repair
+ZT7909SN2221001,cd_pla,(122),SN2221,fits_header_comma_shift_repair
+ZT7909SN2221001,object,(609),"(1312),(122),(1345),(609)",fits_header_comma_shift_repair
+ZT7909SN2222001,cd_pla,(122),SN2222,fits_header_comma_shift_repair
+ZT7909SN2222001,object,(609),"(1312),(122),(1345),(609)",fits_header_comma_shift_repair
+ZT7909SN2229001,cd_pla,(809),SN2229,fits_header_comma_shift_repair
+ZT7909SN2229001,object,(774),"(1732),(809),(1257),(774)",fits_header_comma_shift_repair
+ZT7909SN2230001,cd_pla,(809),SN2230,fits_header_comma_shift_repair
+ZT7909SN2230001,object,(774),"(1732),(809),(1257),(774)",fits_header_comma_shift_repair
+ZT7909SN2231001,cd_pla,po 574,SN2231,fits_header_comma_shift_repair
+ZT7909SN2231001,object,(1178),"po 574,(903),(1178)",fits_header_comma_shift_repair
+ZT7909SN2232001,cd_pla,po 574,SN2232,fits_header_comma_shift_repair
+ZT7909SN2232001,object,(1178),"po 574,(903),(1178)",fits_header_comma_shift_repair
+ZT7909SN2233001,cd_pla,(1699),SN2233,fits_header_comma_shift_repair
+ZT7909SN2233001,object,(299),"(170),(1312),(122),(1345),(609),(1699),(1082),(299)",fits_header_comma_shift_repair
+ZT7909SN2234001,cd_pla,(1699),SN2234,fits_header_comma_shift_repair
+ZT7909SN2234001,object,(299),"(170),(1312),(122),(1345),(609),(1699),(1082),(299)",fits_header_comma_shift_repair
+ZT7909SN2235001,cd_pla,(2041),SN2235,fits_header_comma_shift_repair
+ZT7909SN2235001,object,(1135),"po 570,(2041),(736),(1135)",fits_header_comma_shift_repair
+ZT7909SN2236001,cd_pla,(2041),SN2236,fits_header_comma_shift_repair
+ZT7909SN2236001,object,(1135),"po 570,(2041),(736),(1135)",fits_header_comma_shift_repair
+ZT7909SN2245001,cd_pla,(1077),SN2245,fits_header_comma_shift_repair
+ZT7909SN2245001,object,(1784),"po 570,(851),(1077),(1443),(1784)",fits_header_comma_shift_repair
+ZT7909SN2246001,cd_pla,(1077),SN2246,fits_header_comma_shift_repair
+ZT7909SN2246001,object,(1784),"po 570,(851),(1077),(1443),(1784)",fits_header_comma_shift_repair
+ZT7909SN2247001,cd_pla,(377),SN2247,fits_header_comma_shift_repair
+ZT7909SN2247001,object,(1560),"(1836),(338),(539),(513),(377),(853),(1560)",fits_header_comma_shift_repair
+ZT7909SN2248001,cd_pla,(377),SN2248,fits_header_comma_shift_repair
+ZT7909SN2248001,object,(1560),"(1836),(338),(539),(513),(377),(853),(1560)",fits_header_comma_shift_repair
+ZT7909SN2249001,cd_pla,(1613),SN2249,fits_header_comma_shift_repair
+ZT7909SN2249001,object,(470),"(846),(49),(375),(1613),(114),(470)",fits_header_comma_shift_repair
+ZT7909SN2250001,cd_pla,(1613),SN2250,fits_header_comma_shift_repair
+ZT7909SN2250001,object,(470),"(846),(49),(375),(1613),(114),(470)",fits_header_comma_shift_repair
+ZT7909SN2251001,cd_pla,(1784),SN2251,fits_header_comma_shift_repair
+ZT7909SN2251001,object,(1164),"po 575,(851),(1305),(1443),(1784),(2032),(1164)",fits_header_comma_shift_repair
+ZT7909SN2252001,cd_pla,(1784),SN2252,fits_header_comma_shift_repair
+ZT7909SN2252001,object,(1164),"po 575,(851),(1305),(1443),(1784),(2032),(1164)",fits_header_comma_shift_repair
+ZT7909SN2253001,cd_pla,(905),SN2253,fits_header_comma_shift_repair
+ZT7909SN2253001,object,(1948),"(1646),(940),(92),(905),(629),(1948)",fits_header_comma_shift_repair
+ZT7909SN2254001,cd_pla,(905),SN2254,fits_header_comma_shift_repair
+ZT7909SN2254001,object,(1948),"(1646),(940),(92),(905),(629),(1948)",fits_header_comma_shift_repair
+ZT7909SN2255001,cd_pla,1,SN2255,fits_header_comma_shift_repair
+ZT7909SN2255001,object,1979BA,"(1927),1979BA",fits_header_comma_shift_repair
+ZT7909SN2256001,cd_pla,1,SN2256,fits_header_comma_shift_repair
+ZT7909SN2256001,object,1979BA,"(1927),1979BA",fits_header_comma_shift_repair
+ZT7909SN2257001,cd_pla,(769),SN2257,fits_header_comma_shift_repair
+ZT7909SN2257001,object,(1012),"(1159),(1557),(394),(769),(1397),(1012)",fits_header_comma_shift_repair
+ZT7909SN2258001,cd_pla,(769),SN2258,fits_header_comma_shift_repair
+ZT7909SN2258001,object,(1012),"(1159),(1557),(394),(769),(1397),(1012)",fits_header_comma_shift_repair
+ZT7909SN2259001,cd_pla,(260),SN2259,fits_header_comma_shift_repair
+ZT7909SN2259001,object,(1570),"(461),(1878),(260),(1585),(1570)",fits_header_comma_shift_repair
+ZT7909SN2260001,cd_pla,(260),SN2260,fits_header_comma_shift_repair
+ZT7909SN2260001,object,(1570),"(461),(1878),(260),(1585),(1570)",fits_header_comma_shift_repair
+ZT7909SN2261001,cd_pla,(1307),SN2261,fits_header_comma_shift_repair
+ZT7909SN2261001,object,(1590),"(552),(1307),(1714),(1590)",fits_header_comma_shift_repair
+ZT7909SN2262001,cd_pla,(1307),SN2262,fits_header_comma_shift_repair
+ZT7909SN2262001,object,(1590),"(552),(1307),(1714),(1590)",fits_header_comma_shift_repair
+ZT7909SN2263001,cd_pla,(1611),SN2263,fits_header_comma_shift_repair
+ZT7909SN2263001,object,(1092),"(606),(1659),(1737),(1611),(1098),(1092)",fits_header_comma_shift_repair
+ZT7909SN2264001,cd_pla,(1611),SN2264,fits_header_comma_shift_repair
+ZT7909SN2264001,object,(1092),"(606),(1659),(1737),(1611),(1098),(1092)",fits_header_comma_shift_repair
+ZT7909SN2265001,cd_pla,(905),SN2265,fits_header_comma_shift_repair
+ZT7909SN2265001,object,(1418),"(479),(226),(905),(1948),(1418)",fits_header_comma_shift_repair
+ZT7909SN2266001,cd_pla,(905),SN2266,fits_header_comma_shift_repair
+ZT7909SN2266001,object,(1418),"(479),(226),(905),(1948),(1418)",fits_header_comma_shift_repair
+ZT7909SN2267001,cd_pla,(349),SN2267,fits_header_comma_shift_repair
+ZT7909SN2267001,object,(746),"(1220),(1460),(349),(487),(746)",fits_header_comma_shift_repair
+ZT7909SN2268001,cd_pla,(349),SN2268,fits_header_comma_shift_repair
+ZT7909SN2268001,object,(746),"(1220),(1460),(349),(487),(746)",fits_header_comma_shift_repair
+ZT7909SN2269001,cd_pla,(1164),SN2269,fits_header_comma_shift_repair
+ZT7909SN2269001,object,(447),"(1850),(361),(1164),(1354),(447)",fits_header_comma_shift_repair
+ZT7909SN2270001,cd_pla,(1164),SN2270,fits_header_comma_shift_repair
+ZT7909SN2270001,object,(447),"(1850),(361),(1164),(1354),(447)",fits_header_comma_shift_repair
+ZT7909SN2271001,cd_pla,(798),SN2271,fits_header_comma_shift_repair
+ZT7909SN2271001,object,(102),"(1411),(1425),(798),(1371),(102)",fits_header_comma_shift_repair
+ZT7909SN2272001,cd_pla,(798),SN2272,fits_header_comma_shift_repair
+ZT7909SN2272001,object,(102),"(1411),(1425),(798),(1371),(102)",fits_header_comma_shift_repair
+ZT7909SN2273001,cd_pla,(622),SN2273,fits_header_comma_shift_repair
+ZT7909SN2273001,object,(1487),"(1354),(269),(115),(622),(725),(1487)",fits_header_comma_shift_repair
+ZT7909SN2274001,cd_pla,(622),SN2274,fits_header_comma_shift_repair
+ZT7909SN2274001,object,(1487),"(1354),(269),(115),(622),(725),(1487)",fits_header_comma_shift_repair
+ZT7909SN2275001,cd_pla,(916),SN2275,fits_header_comma_shift_repair
+ZT7909SN2275001,object,(1659),"(1677),(1371),(102),(916),(606),(1659)",fits_header_comma_shift_repair
+ZT7909SN2276001,cd_pla,(916),SN2276,fits_header_comma_shift_repair
+ZT7909SN2276001,object,(1659),"(1677),(1371),(102),(916),(606),(1659)",fits_header_comma_shift_repair
+ZT7909SN2277001,cd_pla,(1098),SN2277,fits_header_comma_shift_repair
+ZT7909SN2277001,object,(1092),"(1739),(1098),(485),(1092)",fits_header_comma_shift_repair
+ZT7909SN2278001,cd_pla,(1098),SN2278,fits_header_comma_shift_repair
+ZT7909SN2278001,object,(1092),"(1739),(1098),(485),(1092)",fits_header_comma_shift_repair
+ZT7909SN2281001,cd_pla,(817),SN2281,fits_header_comma_shift_repair
+ZT7909SN2281001,object,(600),"(861),(364),(817),(128),(600)",fits_header_comma_shift_repair
+ZT7909SN2282001,cd_pla,(817),SN2282,fits_header_comma_shift_repair
+ZT7909SN2282001,object,(600),"(861),(364),(817),(128),(600)",fits_header_comma_shift_repair
+ZT7909SN2283001,cd_pla,(147),SN2283,fits_header_comma_shift_repair
+ZT7909SN2283001,object,(841),"(421),(958),(147),(1121),(841)",fits_header_comma_shift_repair
+ZT7909SN2284001,cd_pla,(147),SN2284,fits_header_comma_shift_repair
+ZT7909SN2284001,object,(841),"(421),(958),(147),(1121),(841)",fits_header_comma_shift_repair
+ZT7909SN2285001,cd_pla,(845),SN2285,fits_header_comma_shift_repair
+ZT7909SN2285001,object,(70),"(528),(638),(845),(278),(70)",fits_header_comma_shift_repair
+ZT7909SN2286001,cd_pla,(845),SN2286,fits_header_comma_shift_repair
+ZT7909SN2286001,object,(70),"(528),(638),(845),(278),(70)",fits_header_comma_shift_repair
+ZT7909SN2289001,cd_pla,(1715),SN2289,fits_header_comma_shift_repair
+ZT7909SN2289001,object,(1162),"(333),(243),(1715),(440),(1162)",fits_header_comma_shift_repair
+ZT7909SN2290001,cd_pla,(1715),SN2290,fits_header_comma_shift_repair
+ZT7909SN2290001,object,(1162),"(333),(243),(1715),(440),(1162)",fits_header_comma_shift_repair
+ZT7909SN2291001,cd_pla,(1271),SN2291,fits_header_comma_shift_repair
+ZT7909SN2291001,object,(2038),"(1600),(289),(1271),(1270),(2038)",fits_header_comma_shift_repair
+ZT7909SN2292001,cd_pla,(1271),SN2292,fits_header_comma_shift_repair
+ZT7909SN2292001,object,(2038),"(1600),(289),(1271),(1270),(2038)",fits_header_comma_shift_repair
+ZT7909SN2295001,cd_pla,(1703),SN2295,fits_header_comma_shift_repair
+ZT7909SN2295001,object,(518),"(1291),(1689),(1703),(1952),(518)",fits_header_comma_shift_repair
+ZT7909SN2296001,cd_pla,(1703),SN2296,fits_header_comma_shift_repair
+ZT7909SN2296001,object,(518),"(1291),(1689),(1703),(1952),(518)",fits_header_comma_shift_repair
+ZT7909SN2297001,cd_pla,(962),SN2297,fits_header_comma_shift_repair
+ZT7909SN2297001,object,(562),"(22),(449),(188),(838),(1594),(962),(367),(562)",fits_header_comma_shift_repair
+ZT7909SN2298001,cd_pla,(962),SN2298,fits_header_comma_shift_repair
+ZT7909SN2298001,object,(562),"(22),(449),(188),(838),(1594),(962),(367),(562)",fits_header_comma_shift_repair
+ZT7909SN2299001,cd_pla,(866),SN2299,fits_header_comma_shift_repair
+ZT7909SN2299001,object,(137),"(1180),(346),(866),(439),(137)",fits_header_comma_shift_repair
+ZT7909SN2300001,cd_pla,(866),SN2300,fits_header_comma_shift_repair
+ZT7909SN2300001,object,(137),"(1180),(346),(866),(439),(137)",fits_header_comma_shift_repair
+ZT7909SN2301001,cd_pla,(52),SN2301,fits_header_comma_shift_repair
+ZT7909SN2301001,object,(242),"(52),(456),(242)",fits_header_comma_shift_repair
+ZT7909SN2302001,cd_pla,(52),SN2302,fits_header_comma_shift_repair
+ZT7909SN2302001,object,(242),"(52),(456),(242)",fits_header_comma_shift_repair
+ZT7909SN2303001,cd_pla,(383),SN2303,fits_header_comma_shift_repair
+ZT7909SN2303001,object,(847),"(22),(449),(188),(1909),(1594),(383),(1757),(847)",fits_header_comma_shift_repair
+ZT7909SN2304001,cd_pla,(383),SN2304,fits_header_comma_shift_repair
+ZT7909SN2304001,object,(847),"(22),(449),(188),(1909),(1594),(383),(1757),(847)",fits_header_comma_shift_repair
+ZT7909SN2305001,cd_pla,(1101),SN2305,fits_header_comma_shift_repair
+ZT7909SN2305001,object,(1628),"(727),(1101),(6),(1628)",fits_header_comma_shift_repair
+ZT7909SN2306001,cd_pla,(1101),SN2306,fits_header_comma_shift_repair
+ZT7909SN2306001,object,(1628),"(727),(1101),(6),(1628)",fits_header_comma_shift_repair
+ZT7909SN2307001,cd_pla,(253),SN2307,fits_header_comma_shift_repair
+ZT7909SN2307001,object,(252),"(216),(1874),(689),(253),(537),(252)",fits_header_comma_shift_repair
+ZT7909SN2308001,cd_pla,(253),SN2308,fits_header_comma_shift_repair
+ZT7909SN2308001,object,(252),"(216),(1874),(689),(253),(537),(252)",fits_header_comma_shift_repair
+ZT7909SN2309001,cd_pla,(850),SN2309,fits_header_comma_shift_repair
+ZT7909SN2309001,object,(1275),"(1783),(850),(1723),(1275)",fits_header_comma_shift_repair
+ZT7909SN2310001,cd_pla,(850),SN2310,fits_header_comma_shift_repair
+ZT7909SN2310001,object,(1275),"(1783),(850),(1723),(1275)",fits_header_comma_shift_repair
+ZT7909SN2312001,cd_pla,(572),SN2312,fits_header_comma_shift_repair
+ZT7909SN2312001,object,(894),"(365),(572),(1441),(894)",fits_header_comma_shift_repair
+ZT7909SN2314001,cd_pla,(357),SN2314,fits_header_comma_shift_repair
+ZT7909SN2314001,object,(1067),"(1069),(1959),(1945),(442),(357),(1057),(1067)",fits_header_comma_shift_repair
+ZT7909SN2317001,cd_pla,(94),SN2317,fits_header_comma_shift_repair
+ZT7909SN2317001,object,(312),"(45),(1488),(1259),(946),(1797),(580),(94),(209),(312)",fits_header_comma_shift_repair
+ZT7909SN2318001,cd_pla,(94),SN2318,fits_header_comma_shift_repair
+ZT7909SN2318001,object,(312),"(45),(1488),(1259),(946),(1797),(580),(94),(209),(312)",fits_header_comma_shift_repair
+ZT7909SN2319001,cd_pla,(10),SN2319,fits_header_comma_shift_repair
+ZT7909SN2319001,object,(111),"(248),(1002),(382),(10),(295),(111)",fits_header_comma_shift_repair
+ZT7909SN2320001,cd_pla,(10),SN2320,fits_header_comma_shift_repair
+ZT7909SN2320001,object,(111),"(248),(1002),(382),(10),(295),(111)",fits_header_comma_shift_repair
+ZT7909SN2321001,cd_pla,(1672),SN2321,fits_header_comma_shift_repair
+ZT7909SN2321001,object,(1003),"(1183),(1369),(1672),(44),(1003)",fits_header_comma_shift_repair
+ZT7909SN2322001,cd_pla,(1672),SN2322,fits_header_comma_shift_repair
+ZT7909SN2322001,object,(1003),"(1183),(1369),(1672),(44),(1003)",fits_header_comma_shift_repair
+ZT7909SN2323001,cd_pla,(124),SN2323,fits_header_comma_shift_repair
+ZT7909SN2323001,object,(1855),"(1256),(968),(124),(673),(1855)",fits_header_comma_shift_repair
+ZT7909SN2324001,cd_pla,(124),SN2324,fits_header_comma_shift_repair
+ZT7909SN2324001,object,(1855),"(1256),(968),(124),(673),(1855)",fits_header_comma_shift_repair
+ZT7909SN2325001,cd_pla,(1637),SN2325,fits_header_comma_shift_repair
+ZT7909SN2325001,object,(321),"(1482),(1992),(1637),(867),(321)",fits_header_comma_shift_repair
+ZT7909SN2326001,cd_pla,(1637),SN2326,fits_header_comma_shift_repair
+ZT7909SN2326001,object,(321),"(1482),(1992),(1637),(867),(321)",fits_header_comma_shift_repair
+ZT7909SN2327001,cd_pla,(1408),SN2327,fits_header_comma_shift_repair
+ZT7909SN2327001,object,(200),"(835),(1408),(1353),(200)",fits_header_comma_shift_repair
+ZT7909SN2328001,cd_pla,(1408),SN2328,fits_header_comma_shift_repair
+ZT7909SN2328001,object,(200),"(835),(1408),(1353),(200)",fits_header_comma_shift_repair
+ZT7909SN2329001,cd_pla,(1755),SN2329,fits_header_comma_shift_repair
+ZT7909SN2329001,object,(655),"(770),(1755),(859),(655)",fits_header_comma_shift_repair
+ZT7909SN2330001,cd_pla,(1755),SN2330,fits_header_comma_shift_repair
+ZT7909SN2330001,object,(655),"(770),(1755),(859),(655)",fits_header_comma_shift_repair
+ZT7909SN2331001,cd_pla,(10),SN2331,fits_header_comma_shift_repair
+ZT7909SN2331001,object,(111),"(382),(875),(10),(1315),(111)",fits_header_comma_shift_repair
+ZT7909SN2332001,cd_pla,(10),SN2332,fits_header_comma_shift_repair
+ZT7909SN2332001,object,(111),"(382),(875),(10),(1315),(111)",fits_header_comma_shift_repair
+ZT7909SN2333001,cd_pla,(214),SN2333,fits_header_comma_shift_repair
+ZT7909SN2333001,object,(444),"(263),(1074),(214),(1130),(444)",fits_header_comma_shift_repair
+ZT7909SN2334001,cd_pla,(214),SN2334,fits_header_comma_shift_repair
+ZT7909SN2334001,object,(444),"(263),(1074),(214),(1130),(444)",fits_header_comma_shift_repair
+ZT7909SN2335001,cd_pla,(405),SN2335,fits_header_comma_shift_repair
+ZT7909SN2335001,object,(507),"(476),(405),(174),(507)",fits_header_comma_shift_repair
+ZT7909SN2336001,cd_pla,(405),SN2336,fits_header_comma_shift_repair
+ZT7909SN2336001,object,(507),"(476),(405),(174),(507)",fits_header_comma_shift_repair
+ZT7909SN2337001,cd_pla,(10),SN2337,fits_header_comma_shift_repair
+ZT7909SN2337001,object,(111),"(382),(875),(10),(1315),(111)",fits_header_comma_shift_repair
+ZT7909SN2338001,cd_pla,(10),SN2338,fits_header_comma_shift_repair
+ZT7909SN2338001,object,(111),"(382),(875),(10),(1315),(111)",fits_header_comma_shift_repair
+ZT7909SN2339001,cd_pla,(1755),SN2339,fits_header_comma_shift_repair
+ZT7909SN2339001,object,(655),"(1755),(859),(655)",fits_header_comma_shift_repair
+ZT7909SN2340001,cd_pla,(1755),SN2340,fits_header_comma_shift_repair
+ZT7909SN2340001,object,(655),"(1755),(859),(655)",fits_header_comma_shift_repair
+ZT7909SN2343001,cd_pla,(1482),SN2343,fits_header_comma_shift_repair
+ZT7909SN2343001,object,(321),"(1003),(1482),(1637),(321)",fits_header_comma_shift_repair
+ZT7909SN2344001,cd_pla,(1482),SN2344,fits_header_comma_shift_repair
+ZT7909SN2344001,object,(321),"(1003),(1482),(1637),(321)",fits_header_comma_shift_repair
+ZT7909SN2345001,cd_pla,(492),SN2345,fits_header_comma_shift_repair
+ZT7909SN2345001,object,(151),"(321),(1635),(492),(288),(151)",fits_header_comma_shift_repair
+ZT7909SN2346001,cd_pla,(492),SN2346,fits_header_comma_shift_repair
+ZT7909SN2346001,object,(151),"(321),(1635),(492),(288),(151)",fits_header_comma_shift_repair
+ZT7909SN2347001,cd_pla,(53),SN2347,fits_header_comma_shift_repair
+ZT7909SN2347001,object,(2031),"(636),(567),(53),(1830),(2031)",fits_header_comma_shift_repair
+ZT7909SN2348001,cd_pla,(53),SN2348,fits_header_comma_shift_repair
+ZT7909SN2348001,object,(2031),"(636),(567),(53),(1830),(2031)",fits_header_comma_shift_repair
+ZT7909SN2351001,cd_pla,(673),SN2351,fits_header_comma_shift_repair
+ZT7909SN2351001,object,(263),"(1074),(1256),(968),(673),(1855),(263)",fits_header_comma_shift_repair
+ZT7909SN2352001,cd_pla,(673),SN2352,fits_header_comma_shift_repair
+ZT7909SN2352001,object,(263),"(1074),(1256),(968),(673),(1855),(263)",fits_header_comma_shift_repair
+ZT7909SN2363001,cd_pla,(1856),SN2363,fits_header_comma_shift_repair
+ZT7909SN2363001,object,(2031),"(207),(636),(1856),(1830),(2031)",fits_header_comma_shift_repair
+ZT7909SN2364001,cd_pla,(1856),SN2364,fits_header_comma_shift_repair
+ZT7909SN2364001,object,(2031),"(207),(636),(1856),(1830),(2031)",fits_header_comma_shift_repair
+ZT7909SN2369001,cd_pla,(565),SN2369,fits_header_comma_shift_repair
+ZT7909SN2369001,object,(255),"(1126),(1769),(565),(631),(255)",fits_header_comma_shift_repair
+ZT7909SN2370001,cd_pla,(565),SN2370,fits_header_comma_shift_repair
+ZT7909SN2370001,object,(255),"(1126),(1769),(565),(631),(255)",fits_header_comma_shift_repair
+ZT7909SN2371001,cd_pla,(1830),SN2371,fits_header_comma_shift_repair
+ZT7909SN2371001,object,(2031),"(207),(636),(1856),(1830),(2031),(2031)",fits_header_comma_shift_repair
+ZT7909SN2372001,cd_pla,(1830),SN2372,fits_header_comma_shift_repair
+ZT7909SN2372001,object,(2031),"(207),(636),(1856),(1830),(2031),(2031)",fits_header_comma_shift_repair
+ZT7909SN2377001,cd_pla,(583),SN2377,fits_header_comma_shift_repair
+ZT7909SN2377001,object,(420),"(523),(1365),(583),(979),(420)",fits_header_comma_shift_repair
+ZT7909SN2378001,cd_pla,(583),SN2378,fits_header_comma_shift_repair
+ZT7909SN2378001,object,(420),"(523),(1365),(583),(979),(420)",fits_header_comma_shift_repair
+ZT7909SN2401001,cd_pla,1,SN2401,fits_header_comma_shift_repair
+ZT7909SN2401001,object,especially fast aster,"1979VA,especially fast aster",fits_header_comma_shift_repair
+ZT7909SN2402001,cd_pla,1,SN2402,fits_header_comma_shift_repair
+ZT7909SN2402001,object,especially fast aster,"1979VA,especially fast aster",fits_header_comma_shift_repair
+ZT7909SN2421001,cd_pla,(1950),SN2421,fits_header_comma_shift_repair
+ZT7909SN2421001,object,(42),"(1751),(425),(797),(1950),(596),(42)",fits_header_comma_shift_repair
+ZT7909SN2429001,cd_pla,(261),SN2429,fits_header_comma_shift_repair
+ZT7909SN2429001,object,(142),"(27),(1142),(1940),(1720),(1535),(261),(24),(142)",fits_header_comma_shift_repair
+ZT7909SN2433001,cd_pla,(658),SN2433,fits_header_comma_shift_repair
+ZT7909SN2433001,object,(884),"(1824),(272),(454),(435),(658),(1627),(884)",fits_header_comma_shift_repair
+ZT7909SN2434001,cd_pla,(658),SN2434,fits_header_comma_shift_repair
+ZT7909SN2434001,object,(884),"(1824),(272),(454),(435),(658),(1627),(884)",fits_header_comma_shift_repair
+ZT7909SN2435001,cd_pla,(12),SN2435,fits_header_comma_shift_repair
+ZT7909SN2435001,object,(808),"(48),(67),(1984),(12),(1075),(808)",fits_header_comma_shift_repair
+ZT7909SN2436001,cd_pla,(12),SN2436,fits_header_comma_shift_repair
+ZT7909SN2436001,object,(808),"(48),(67),(1984),(12),(1075),(808)",fits_header_comma_shift_repair
+ZT7909SN2441001,cd_pla,(1950),SN2441,fits_header_comma_shift_repair
+ZT7909SN2441001,object,(42),"(1751),(425),(797),(1950),(596),(42)",fits_header_comma_shift_repair
+ZT7909SN2442001,cd_pla,(1950),SN2442,fits_header_comma_shift_repair
+ZT7909SN2442001,object,(42),"(1751),(425),(797),(1950),(596),(42)",fits_header_comma_shift_repair
+ZT7909SN2443001,cd_pla,(1056),SN2443,fits_header_comma_shift_repair
+ZT7909SN2443001,object,(1940),"(1994),(755),(1277),(1986),(1056),(27),(1940)",fits_header_comma_shift_repair
+ZT7909SN2444001,cd_pla,(1056),SN2444,fits_header_comma_shift_repair
+ZT7909SN2444001,object,(1940),"(1994),(755),(1277),(1986),(1056),(27),(1940)",fits_header_comma_shift_repair
+ZT7909SN2447001,cd_pla,(1733),SN2447,fits_header_comma_shift_repair
+ZT7909SN2447001,object,(65),"1979YA,(790),(1172),(1733),(662),(65)",fits_header_comma_shift_repair
+ZT7909SN2448001,cd_pla,(1733),SN2448,fits_header_comma_shift_repair
+ZT7909SN2448001,object,(65),"1979YA,(790),(1172),(1733),(662),(65)",fits_header_comma_shift_repair
+ZT7909SN2449001,cd_pla,(882),SN2449,fits_header_comma_shift_repair
+ZT7909SN2449001,object,(1595),"(334),(1704),(882),(951),(1595)",fits_header_comma_shift_repair
+ZT7909SN2450001,cd_pla,(882),SN2450,fits_header_comma_shift_repair
+ZT7909SN2450001,object,(1595),"(334),(1704),(882),(951),(1595)",fits_header_comma_shift_repair
+ZT7909SN2451001,cd_pla,(307),SN2451,fits_header_comma_shift_repair
+ZT7909SN2451001,object,(138),"(140),(959),(717),(307),(1010),(138)",fits_header_comma_shift_repair
+ZT7909SN2452001,cd_pla,(307),SN2452,fits_header_comma_shift_repair
+ZT7909SN2452001,object,(138),"(140),(959),(717),(307),(1010),(138)",fits_header_comma_shift_repair
+ZT7909SN2453001,cd_pla,(1708),SN2453,fits_header_comma_shift_repair
+ZT7909SN2453001,object,(831),"(525),(1708),(821),(831)",fits_header_comma_shift_repair
+ZT7909SN2454001,cd_pla,(1708),SN2454,fits_header_comma_shift_repair
+ZT7909SN2454001,object,(831),"(525),(1708),(821),(831)",fits_header_comma_shift_repair
+ZT7909SN2455001,cd_pla,(307),SN2455,fits_header_comma_shift_repair
+ZT7909SN2455001,object,(140),"(522),(1280),(822),(307),(150),(140)",fits_header_comma_shift_repair
+ZT7909SN2456001,cd_pla,(307),SN2456,fits_header_comma_shift_repair
+ZT7909SN2456001,object,(140),"(522),(1280),(822),(307),(150),(140)",fits_header_comma_shift_repair
+ZT7909SN2457001,cd_pla,(514),SN2457,fits_header_comma_shift_repair
+ZT7909SN2457001,object,(1234),"(586),(1176),(514),(213),(1234)",fits_header_comma_shift_repair
+ZT7909SN2458001,cd_pla,(514),SN2458,fits_header_comma_shift_repair
+ZT7909SN2458001,object,(1234),"(586),(1176),(514),(213),(1234)",fits_header_comma_shift_repair
+ZT7909SN2461001,cd_pla,(741),SN2461,fits_header_comma_shift_repair
+ZT7909SN2461001,object,(717),"(1280),(741),(959),(717)",fits_header_comma_shift_repair
+ZT7909SN2462001,cd_pla,(741),SN2462,fits_header_comma_shift_repair
+ZT7909SN2462001,object,(717),"(1280),(741),(959),(717)",fits_header_comma_shift_repair
+ZT7909SN2463001,cd_pla,(1010),SN2463,fits_header_comma_shift_repair
+ZT7909SN2463001,object,(1234),"(307),(1010),(138),(1234)",fits_header_comma_shift_repair
+ZT7909SN2464001,cd_pla,(1010),SN2464,fits_header_comma_shift_repair
+ZT7909SN2464001,object,(1234),"(307),(1010),(138),(1234)",fits_header_comma_shift_repair
+ZT7909SN2469001,cd_pla,1,SN2469,fits_header_comma_shift_repair
+ZT7909SN2469001,object,Pleiades,"seek possible comet,Pleiades",fits_header_comma_shift_repair
+ZT7909SN2470001,cd_pla,1,SN2470,fits_header_comma_shift_repair
+ZT7909SN2470001,object,Pleiades,"seek possible comet,Pleiades",fits_header_comma_shift_repair
+ZT7909SN2471001,cd_pla,(1336),SN2471,fits_header_comma_shift_repair
+ZT7909SN2471001,object,(231),"(275),(1336),(1841),(231)",fits_header_comma_shift_repair
+ZT7909SN2472001,cd_pla,(1336),SN2472,fits_header_comma_shift_repair
+ZT7909SN2472001,object,(231),"(275),(1336),(1841),(231)",fits_header_comma_shift_repair
+ZT7909SN2473001,cd_pla,(634),SN2473,fits_header_comma_shift_repair
+ZT7909SN2473001,object,(870),"(1052),(634),(1137),(870)",fits_header_comma_shift_repair
+ZT7909SN2474001,cd_pla,(634),SN2474,fits_header_comma_shift_repair
+ZT7909SN2474001,object,(870),"(1052),(634),(1137),(870)",fits_header_comma_shift_repair
+ZT7909SN2475001,cd_pla,(1811),SN2475,fits_header_comma_shift_repair
+ZT7909SN2475001,object,(1823),"(46),(1811),(30),(1823)",fits_header_comma_shift_repair
+ZT7909SN2476001,cd_pla,(1811),SN2476,fits_header_comma_shift_repair
+ZT7909SN2476001,object,(1823),"(46),(1811),(30),(1823)",fits_header_comma_shift_repair
+ZT7909SN2477001,cd_pla,(799),SN2477,fits_header_comma_shift_repair
+ZT7909SN2477001,object,(55) etc.,"(160),(799),(317),(55) etc.",fits_header_comma_shift_repair
+ZT7909SN2478001,cd_pla,(799),SN2478,fits_header_comma_shift_repair
+ZT7909SN2478001,object,(55) etc.,"(160),(799),(317),(55) etc.",fits_header_comma_shift_repair
+ZT7909SN2479001,cd_pla,(1661),SN2479,fits_header_comma_shift_repair
+ZT7909SN2479001,object,(488) etc.,"(1262),(1661),(1947),(488) etc.",fits_header_comma_shift_repair
+ZT7909SN2480001,cd_pla,(1661),SN2480,fits_header_comma_shift_repair
+ZT7909SN2480001,object,(488) etc.,"(1262),(1661),(1947),(488) etc.",fits_header_comma_shift_repair
+ZT8009SN2481001,cd_pla,(758),SN2481,fits_header_comma_shift_repair
+ZT8009SN2481001,object,(21) etc.,"(597),(758),(609),(21) etc.",fits_header_comma_shift_repair
+ZT8009SN2482001,cd_pla,(758),SN2482,fits_header_comma_shift_repair
+ZT8009SN2482001,object,(21) etc.,"(597),(758),(609),(21) etc.",fits_header_comma_shift_repair
+ZT8009SN2483001,cd_pla,(79),SN2483,fits_header_comma_shift_repair
+ZT8009SN2483001,object,(31) etc.,"(79),(1058),(31) etc.",fits_header_comma_shift_repair
+ZT8009SN2484001,cd_pla,(79),SN2484,fits_header_comma_shift_repair
+ZT8009SN2484001,object,(31) etc.,"(79),(1058),(31) etc.",fits_header_comma_shift_repair
+ZT8009SN2485001,cd_pla,(1289),SN2485,fits_header_comma_shift_repair
+ZT8009SN2485001,object,(1225) etc.,"(1289),(332),(1225) etc.",fits_header_comma_shift_repair
+ZT8009SN2486001,cd_pla,(1289),SN2486,fits_header_comma_shift_repair
+ZT8009SN2486001,object,(1225) etc.,"(1289),(332),(1225) etc.",fits_header_comma_shift_repair
+ZT8009SN2487001,cd_pla,(621),SN2487,fits_header_comma_shift_repair
+ZT8009SN2487001,object,(122) etc.,"(621),(872),(122) etc.",fits_header_comma_shift_repair
+ZT8009SN2488001,cd_pla,(621),SN2488,fits_header_comma_shift_repair
+ZT8009SN2488001,object,(122) etc.,"(621),(872),(122) etc.",fits_header_comma_shift_repair
+ZT8009SN2489001,cd_pla,(1058),SN2489,fits_header_comma_shift_repair
+ZT8009SN2489001,object,(1857) etc.,"(1058),(49),(1857) etc.",fits_header_comma_shift_repair
+ZT8009SN2490001,cd_pla,(1058),SN2490,fits_header_comma_shift_repair
+ZT8009SN2490001,object,(1857) etc.,"(1058),(49),(1857) etc.",fits_header_comma_shift_repair
+ZT8009SN2491001,cd_pla,1,SN2491,fits_header_comma_shift_repair
+ZT8009SN2491001,object,(392) etc.,"(303),(392) etc.",fits_header_comma_shift_repair
+ZT8009SN2492001,cd_pla,1,SN2492,fits_header_comma_shift_repair
+ZT8009SN2492001,object,(392) etc.,"(303),(392) etc.",fits_header_comma_shift_repair
+ZT8009SN2493001,cd_pla,(592),SN2493,fits_header_comma_shift_repair
+ZT8009SN2493001,object,(18) etc.,"(592),(558),(18) etc.",fits_header_comma_shift_repair
+ZT8009SN2494001,cd_pla,(592),SN2494,fits_header_comma_shift_repair
+ZT8009SN2494001,object,(18) etc.,"(592),(558),(18) etc.",fits_header_comma_shift_repair
+ZT8009SN2496001,cd_pla,(715),SN2496,fits_header_comma_shift_repair
+ZT8009SN2496001,object,(1633) etc.,"(715),(119),(1633) etc.",fits_header_comma_shift_repair
+ZT8009SN2497001,cd_pla,(774),SN2497,fits_header_comma_shift_repair
+ZT8009SN2497001,object,(1506) etc.,"(774),(1181),(1506) etc.",fits_header_comma_shift_repair
+ZT8009SN2498001,cd_pla,(774),SN2498,fits_header_comma_shift_repair
+ZT8009SN2498001,object,(1506) etc.,"(774),(1181),(1506) etc.",fits_header_comma_shift_repair
+ZT8009SN2499001,cd_pla,(1348),SN2499,fits_header_comma_shift_repair
+ZT8009SN2499001,object,(794) etc.,"(1348),(481),(794) etc.",fits_header_comma_shift_repair
+ZT8009SN2500001,cd_pla,(1348),SN2500,fits_header_comma_shift_repair
+ZT8009SN2500001,object,(794) etc.,"(1348),(481),(794) etc.",fits_header_comma_shift_repair
+ZT8009SN2502001,cd_pla,(21),SN2502,fits_header_comma_shift_repair
+ZT8009SN2502001,object,(872) etc.,"(21),(503),(872) etc.",fits_header_comma_shift_repair
+ZT8009SN2503001,cd_pla,(487),SN2503,fits_header_comma_shift_repair
+ZT8009SN2503001,object,(817),"(622),(490),(1102),(412),(487),(2089),(817)",fits_header_comma_shift_repair
+ZT8009SN2504001,cd_pla,(487),SN2504,fits_header_comma_shift_repair
+ZT8009SN2504001,object,(817),"(622),(490),(1102),(412),(487),(2089),(817)",fits_header_comma_shift_repair
+ZT8009SN2505001,cd_pla,(8),SN2505,fits_header_comma_shift_repair
+ZT8009SN2505001,object,(429),"(1791),(374),(168),(8),(714),(429)",fits_header_comma_shift_repair
+ZT8009SN2506001,cd_pla,(8),SN2506,fits_header_comma_shift_repair
+ZT8009SN2506001,object,(429),"(1791),(374),(168),(8),(714),(429)",fits_header_comma_shift_repair
+ZT8009SN2507001,cd_pla,(760),SN2507,fits_header_comma_shift_repair
+ZT8009SN2507001,object,(1766),"(847),(1510),(386),(805),(400),(760),(1187),(1766)",fits_header_comma_shift_repair
+ZT8009SN2508001,cd_pla,(760),SN2508,fits_header_comma_shift_repair
+ZT8009SN2508001,object,(1766),"(847),(1510),(386),(805),(400),(760),(1187),(1766)",fits_header_comma_shift_repair
+ZT8009SN2509001,cd_pla,(1546),SN2509,fits_header_comma_shift_repair
+ZT8009SN2509001,object,(949),"(874),(1546),(937),(949)",fits_header_comma_shift_repair
+ZT8009SN2510001,cd_pla,(1546),SN2510,fits_header_comma_shift_repair
+ZT8009SN2510001,object,(949),"(874),(1546),(937),(949)",fits_header_comma_shift_repair
+ZT8009SN2511001,cd_pla,1,SN2511,fits_header_comma_shift_repair
+ZT8009SN2511001,object,(101) etc.,"(1171),(101) etc.",fits_header_comma_shift_repair
+ZT8009SN2512001,cd_pla,1,SN2512,fits_header_comma_shift_repair
+ZT8009SN2512001,object,(101) etc.,"(1171),(101) etc.",fits_header_comma_shift_repair
+ZT8009SN2513001,cd_pla,1,SN2513,fits_header_comma_shift_repair
+ZT8009SN2513001,object,(1546) etc.,"(874),(1546) etc.",fits_header_comma_shift_repair
+ZT8009SN2514001,cd_pla,1,SN2514,fits_header_comma_shift_repair
+ZT8009SN2514001,object,(1546) etc.,"(874),(1546) etc.",fits_header_comma_shift_repair
+ZT8009SN2517001,cd_pla,1,SN2517,fits_header_comma_shift_repair
+ZT8009SN2517001,object,(864) etc.,"(1463),(864) etc.",fits_header_comma_shift_repair
+ZT8009SN2518001,cd_pla,1,SN2518,fits_header_comma_shift_repair
+ZT8009SN2518001,object,(864) etc.,"(1463),(864) etc.",fits_header_comma_shift_repair
+ZT8009SN2519001,cd_pla,1,SN2519,fits_header_comma_shift_repair
+ZT8009SN2519001,object,(582) etc.,"(341),(582) etc.",fits_header_comma_shift_repair
+ZT8009SN2520001,cd_pla,1,SN2520,fits_header_comma_shift_repair
+ZT8009SN2520001,object,(582) etc.,"(341),(582) etc.",fits_header_comma_shift_repair
+ZT8009SN2521001,cd_pla,1,SN2521,fits_header_comma_shift_repair
+ZT8009SN2521001,object,(112) etc.,"(2090),(112) etc.",fits_header_comma_shift_repair
+ZT8009SN2522001,cd_pla,1,SN2522,fits_header_comma_shift_repair
+ZT8009SN2522001,object,(112) etc.,"(2090),(112) etc.",fits_header_comma_shift_repair
+ZT8009SN2523001,cd_pla,1,SN2523,fits_header_comma_shift_repair
+ZT8009SN2523001,object,(1061) etc.,"(1366),(1061) etc.",fits_header_comma_shift_repair
+ZT8009SN2524001,cd_pla,1,SN2524,fits_header_comma_shift_repair
+ZT8009SN2524001,object,(1061) etc.,"(1366),(1061) etc.",fits_header_comma_shift_repair
+ZT8009SN2527001,cd_pla,1,SN2527,fits_header_comma_shift_repair
+ZT8009SN2527001,object,(131) etc.,"(688),(131) etc.",fits_header_comma_shift_repair
+ZT8009SN2528001,cd_pla,1,SN2528,fits_header_comma_shift_repair
+ZT8009SN2528001,object,(131) etc.,"(688),(131) etc.",fits_header_comma_shift_repair
+ZT8009SN2531001,cd_pla,(698),SN2531,fits_header_comma_shift_repair
+ZT8009SN2531001,object,(943) etc.,"(698),(651),(943) etc.",fits_header_comma_shift_repair
+ZT8009SN2532001,cd_pla,(698),SN2532,fits_header_comma_shift_repair
+ZT8009SN2532001,object,(943) etc.,"(698),(651),(943) etc.",fits_header_comma_shift_repair
+ZT8009SN2533001,cd_pla,(250),SN2533,fits_header_comma_shift_repair
+ZT8009SN2533001,object,(752) etc.,"(250),(1850),(752) etc.",fits_header_comma_shift_repair
+ZT8009SN2534001,cd_pla,(250),SN2534,fits_header_comma_shift_repair
+ZT8009SN2534001,object,(752) etc.,"(250),(1850),(752) etc.",fits_header_comma_shift_repair
+ZT8009SN2535001,cd_pla,2,SN2535,fits_header_comma_shift_repair
+ZT8009SN2535001,object,(748) etc.,"(2006),(748) etc.",fits_header_comma_shift_repair
+ZT8009SN2536001,cd_pla,2,SN2536,fits_header_comma_shift_repair
+ZT8009SN2536001,object,(748) etc.,"(2006),(748) etc.",fits_header_comma_shift_repair
+ZT8009SN2539001,cd_pla,1,SN2539,fits_header_comma_shift_repair
+ZT8009SN2539001,object,(34) etc.,"(1907),(34) etc.",fits_header_comma_shift_repair
+ZT8009SN2540001,cd_pla,1,SN2540,fits_header_comma_shift_repair
+ZT8009SN2540001,object,(34) etc.,"(1907),(34) etc.",fits_header_comma_shift_repair
+ZT8009SN2541001,cd_pla,2,SN2541,fits_header_comma_shift_repair
+ZT8009SN2541001,object,(1700) etc.,"(1835),(1700) etc.",fits_header_comma_shift_repair
+ZT8009SN2542001,cd_pla,2,SN2542,fits_header_comma_shift_repair
+ZT8009SN2542001,object,(1700) etc.,"(1835),(1700) etc.",fits_header_comma_shift_repair
+ZT8009SN2545001,cd_pla,(241),SN2545,fits_header_comma_shift_repair
+ZT8009SN2545001,object,(1233),"(241),(1881),(1233)",fits_header_comma_shift_repair
+ZT8009SN2546001,cd_pla,(241),SN2546,fits_header_comma_shift_repair
+ZT8009SN2546001,object,(1233),"(241),(1881),(1233)",fits_header_comma_shift_repair
+ZT8009SN2547001,cd_pla,1,SN2547,fits_header_comma_shift_repair
+ZT8009SN2547001,object,(1939) etc.,"(477),(1939) etc.",fits_header_comma_shift_repair
+ZT8009SN2548001,cd_pla,1,SN2548,fits_header_comma_shift_repair
+ZT8009SN2548001,object,(1939) etc.,"(477),(1939) etc.",fits_header_comma_shift_repair
+ZT8009SN2555001,cd_pla,2,SN2555,fits_header_comma_shift_repair
+ZT8009SN2555001,object,(1888) etc.,"(406),(1888) etc.",fits_header_comma_shift_repair
+ZT8009SN2556001,cd_pla,1,SN2556,fits_header_comma_shift_repair
+ZT8009SN2556001,object,(1888) etc.,"(406),(1888) etc.",fits_header_comma_shift_repair
+ZT8009SN2557001,cd_pla,1,SN2557,fits_header_comma_shift_repair
+ZT8009SN2557001,object,(1514) etc.,"(1581),(1514) etc.",fits_header_comma_shift_repair
+ZT8009SN2558001,cd_pla,1,SN2558,fits_header_comma_shift_repair
+ZT8009SN2558001,object,(1514) etc.,"(1581),(1514) etc.",fits_header_comma_shift_repair
+ZT8009SN2573001,cd_pla,(1332),SN2573,fits_header_comma_shift_repair
+ZT8009SN2573001,object,track SN25622,"(477),(1332),(1739),track SN25622",fits_header_comma_shift_repair
+ZT8009SN2574001,cd_pla,(1332),SN2574,fits_header_comma_shift_repair
+ZT8009SN2574001,object,track SN25622,"(477),(1332),(1739),track SN25622",fits_header_comma_shift_repair
+ZT8009SN2581001,cd_pla,(2053),SN2581,fits_header_comma_shift_repair
+ZT8009SN2581001,object,(894),"(1356),(933),(1359),(2053),(585),(894)",fits_header_comma_shift_repair
+ZT8009SN2582001,cd_pla,(2053),SN2582,fits_header_comma_shift_repair
+ZT8009SN2582001,object,(894),"(1356),(933),(1359),(2053),(585),(894)",fits_header_comma_shift_repair
+ZT8009SN2583001,cd_pla,(1854),SN2583,fits_header_comma_shift_repair
+ZT8009SN2583001,object,(1201) etc.,"(1854),(1363),(1201) etc.",fits_header_comma_shift_repair
+ZT8009SN2584001,cd_pla,(1854),SN2584,fits_header_comma_shift_repair
+ZT8009SN2584001,object,(1201) etc.,"(1854),(1363),(1201) etc.",fits_header_comma_shift_repair
+ZT8009SN2585001,cd_pla,(1029),SN2585,fits_header_comma_shift_repair
+ZT8009SN2585001,object,(720) etc.,"(1029),(992),(720) etc.",fits_header_comma_shift_repair
+ZT8009SN2586001,cd_pla,(1029),SN2586,fits_header_comma_shift_repair
+ZT8009SN2586001,object,(720) etc.,"(1029),(992),(720) etc.",fits_header_comma_shift_repair
+ZT8009SN2587001,cd_pla,(1865),SN2587,fits_header_comma_shift_repair
+ZT8009SN2587001,object,(1458) etc.,"(1865),(1216),(1458) etc.",fits_header_comma_shift_repair
+ZT8009SN2588001,cd_pla,(1865),SN2588,fits_header_comma_shift_repair
+ZT8009SN2588001,object,(1458) etc.,"(1865),(1216),(1458) etc.",fits_header_comma_shift_repair
+ZT8009SN2589001,cd_pla,(81),SN2589,fits_header_comma_shift_repair
+ZT8009SN2589001,object,(1244) etc.,"(81),(1436),(1244) etc.",fits_header_comma_shift_repair
+ZT8009SN2590001,cd_pla,(81),SN2590,fits_header_comma_shift_repair
+ZT8009SN2590001,object,(1244) etc.,"(81),(1436),(1244) etc.",fits_header_comma_shift_repair
+ZT8009SN2595001,cd_pla,1,SN2595,fits_header_comma_shift_repair
+ZT8009SN2595001,object,(478) etc.,"(2010),(478) etc.",fits_header_comma_shift_repair
+ZT8009SN2596001,cd_pla,1,SN2596,fits_header_comma_shift_repair
+ZT8009SN2596001,object,(478) etc.,"(2010),(478) etc.",fits_header_comma_shift_repair
+ZT8009SN2605001,cd_pla,1,SN2605,fits_header_comma_shift_repair
+ZT8009SN2605001,object,(161) etc.,"(1324),(161) etc.",fits_header_comma_shift_repair
+ZT8009SN2606001,cd_pla,1,SN2606,fits_header_comma_shift_repair
+ZT8009SN2606001,object,(161) etc.,"(1324),(161) etc.",fits_header_comma_shift_repair
+ZT8009SN2607001,cd_pla,1,SN2607,fits_header_comma_shift_repair
+ZT8009SN2607001,object,(756) etc.,"(1680),(756) etc.",fits_header_comma_shift_repair
+ZT8009SN2608001,cd_pla,1,SN2608,fits_header_comma_shift_repair
+ZT8009SN2608001,object,(756) etc.,"(1680),(756) etc.",fits_header_comma_shift_repair
+ZT8009SN2609001,cd_pla,1,SN2609,fits_header_comma_shift_repair
+ZT8009SN2609001,object,(532) etc.,"(1865),(532) etc.",fits_header_comma_shift_repair
+ZT8009SN2610001,cd_pla,1,SN2610,fits_header_comma_shift_repair
+ZT8009SN2610001,object,(532) etc.,"(1865),(532) etc.",fits_header_comma_shift_repair
+ZT8009SN2611001,cd_pla,1,SN2611,fits_header_comma_shift_repair
+ZT8009SN2611001,object,(294) etc.,"(301),(294) etc.",fits_header_comma_shift_repair
+ZT8009SN2612001,cd_pla,1,SN2612,fits_header_comma_shift_repair
+ZT8009SN2612001,object,(294) etc.,"(301),(294) etc.",fits_header_comma_shift_repair
+ZT8009SN2613001,cd_pla,2,SN2613,fits_header_comma_shift_repair
+ZT8009SN2613001,object,(2043) etc.,"(376),(2043) etc.",fits_header_comma_shift_repair
+ZT8009SN2614001,cd_pla,3,SN2614,fits_header_comma_shift_repair
+ZT8009SN2614001,object,(2043) etc.,"(376),(2043) etc.",fits_header_comma_shift_repair
+ZT8009SN2615001,cd_pla,1,SN2615,fits_header_comma_shift_repair
+ZT8009SN2615001,object,(653) etc.,"(787),(653) etc.",fits_header_comma_shift_repair
+ZT8009SN2616001,cd_pla,1,SN2616,fits_header_comma_shift_repair
+ZT8009SN2616001,object,(653) etc.,"(787),(653) etc.",fits_header_comma_shift_repair
+ZT8009SN2617001,cd_pla,1,SN2617,fits_header_comma_shift_repair
+ZT8009SN2617001,object,(1073) etc.,"(1097),(1073) etc.",fits_header_comma_shift_repair
+ZT8009SN2618001,cd_pla,1,SN2618,fits_header_comma_shift_repair
+ZT8009SN2618001,object,(1073) etc.,"(1097),(1073) etc.",fits_header_comma_shift_repair
+ZT8009SN2619001,cd_pla,2,SN2619,fits_header_comma_shift_repair
+ZT8009SN2619001,object,(1663) etc.,"(1161),(1663) etc.",fits_header_comma_shift_repair
+ZT8009SN2620001,cd_pla,2,SN2620,fits_header_comma_shift_repair
+ZT8009SN2620001,object,(1663) etc.,"(1161),(1663) etc.",fits_header_comma_shift_repair
+ZT8009SN2621001,cd_pla,2,SN2621,fits_header_comma_shift_repair
+ZT8009SN2621001,object,(1054) etc.,"(1990),(1054) etc.",fits_header_comma_shift_repair
+ZT8009SN2622001,cd_pla,2,SN2622,fits_header_comma_shift_repair
+ZT8009SN2622001,object,(1054) etc.,"(1990),(1054) etc.",fits_header_comma_shift_repair
+ZT8009SN2633001,cd_pla,1,SN2633,fits_header_comma_shift_repair
+ZT8009SN2633001,object,(1083) etc.,"(1968),(1083) etc.",fits_header_comma_shift_repair
+ZT8009SN2634001,cd_pla,2,SN2634,fits_header_comma_shift_repair
+ZT8009SN2634001,object,(1083) etc.,"(1968),(1083) etc.",fits_header_comma_shift_repair
+ZT8009SN2635001,cd_pla,3,SN2635,fits_header_comma_shift_repair
+ZT8009SN2635001,object,(1163) etc.,"(931),(1163) etc.",fits_header_comma_shift_repair
+ZT8009SN2636001,cd_pla,3,SN2636,fits_header_comma_shift_repair
+ZT8009SN2636001,object,(1163) etc.,"(931),(1163) etc.",fits_header_comma_shift_repair
+ZT8009SN2641001,cd_pla,2,SN2641,fits_header_comma_shift_repair
+ZT8009SN2641001,object,(977) etc.,"(534),(977) etc.",fits_header_comma_shift_repair
+ZT8009SN2642001,cd_pla,2,SN2642,fits_header_comma_shift_repair
+ZT8009SN2642001,object,(977) etc.,"(534),(977) etc.",fits_header_comma_shift_repair
+ZT8009SN2649001,cd_pla,(1755),SN2649,fits_header_comma_shift_repair
+ZT8009SN2649001,object,(783),"(1755),(1690),(783)",fits_header_comma_shift_repair
+ZT8009SN2650001,cd_pla,(1755),SN2650,fits_header_comma_shift_repair
+ZT8009SN2650001,object,(783),"(1755),(1690),(783)",fits_header_comma_shift_repair
+ZT8009SN2651001,cd_pla,(1382),SN2651,fits_header_comma_shift_repair
+ZT8009SN2651001,object,(1214),"(1482),(222),(144),(1382),(767),(1214)",fits_header_comma_shift_repair
+ZT8009SN2652001,cd_pla,(1382),SN2652,fits_header_comma_shift_repair
+ZT8009SN2652001,object,(1214),"(1482),(222),(144),(1382),(767),(1214)",fits_header_comma_shift_repair
+ZT8009SN2661001,cd_pla,1,SN2661,fits_header_comma_shift_repair
+ZT8009SN2661001,object,(897) etc.,"(1270),(897) etc.",fits_header_comma_shift_repair
+ZT8009SN2662001,cd_pla,1,SN2662,fits_header_comma_shift_repair
+ZT8009SN2662001,object,(897) etc.,"(1270),(897) etc.",fits_header_comma_shift_repair
+ZT8009SN2665001,cd_pla,1,SN2665,fits_header_comma_shift_repair
+ZT8009SN2665001,object,(782) etc.,"(146),(782) etc.",fits_header_comma_shift_repair
+ZT8009SN2666001,cd_pla,1,SN2666,fits_header_comma_shift_repair
+ZT8009SN2666001,object,(782) etc.,"(146),(782) etc.",fits_header_comma_shift_repair
+ZT8009SN2667001,cd_pla,1,SN2667,fits_header_comma_shift_repair
+ZT8009SN2667001,object,(120) etc.,"(2027),(120) etc.",fits_header_comma_shift_repair
+ZT8009SN2668001,cd_pla,1,SN2668,fits_header_comma_shift_repair
+ZT8009SN2668001,object,(120) etc.,"(2027),(120) etc.",fits_header_comma_shift_repair
+ZT8009SN2669001,cd_pla,1,SN2669,fits_header_comma_shift_repair
+ZT8009SN2669001,object,(1057) etc.,"(248),(1057) etc.",fits_header_comma_shift_repair
+ZT8009SN2670001,cd_pla,1,SN2670,fits_header_comma_shift_repair
+ZT8009SN2670001,object,(1057) etc.,"(248),(1057) etc.",fits_header_comma_shift_repair
+ZT8009SN2671001,cd_pla,4,SN2671,fits_header_comma_shift_repair
+ZT8009SN2671001,object,7),"track SN2638(2,3,4,6,7)",fits_header_comma_shift_repair
+ZT8009SN2672001,cd_pla,4,SN2672,fits_header_comma_shift_repair
+ZT8009SN2672001,object,7),"track SN2638(2,3,4,6,7)",fits_header_comma_shift_repair
+ZT8010zitaidachang001,filter_o,,none,fits_header_none_restore
+ZT8109SN2683001,cd_pla,1,SN2683,fits_header_comma_shift_repair
+ZT8109SN2683001,object,(1867) etc.,"(1297),(1867) etc.",fits_header_comma_shift_repair
+ZT8109SN2684001,cd_pla,1,SN2684,fits_header_comma_shift_repair
+ZT8109SN2684001,object,(1867) etc.,"(1297),(1867) etc.",fits_header_comma_shift_repair
+ZT8109SN2685001,cd_pla,1,SN2685,fits_header_comma_shift_repair
+ZT8109SN2685001,object,(179) etc.,"(655),(179) etc.",fits_header_comma_shift_repair
+ZT8109SN2686001,cd_pla,1,SN2686,fits_header_comma_shift_repair
+ZT8109SN2686001,object,(179) etc.,"(655),(179) etc.",fits_header_comma_shift_repair
+ZT8109SN2695001,cd_pla,(928),SN2695,fits_header_comma_shift_repair
+ZT8109SN2695001,object,(476) etc.,"(928),(420),(476) etc.",fits_header_comma_shift_repair
+ZT8109SN2696001,cd_pla,(928),SN2696,fits_header_comma_shift_repair
+ZT8109SN2696001,object,(476) etc.,"(928),(420),(476) etc.",fits_header_comma_shift_repair
+ZT8109SN2697001,cd_pla,(1793),SN2697,fits_header_comma_shift_repair
+ZT8109SN2697001,object,(1650) etc.,"(1793),(360),(1650) etc.",fits_header_comma_shift_repair
+ZT8109SN2698001,cd_pla,(1793),SN2698,fits_header_comma_shift_repair
+ZT8109SN2698001,object,(1650) etc.,"(1793),(360),(1650) etc.",fits_header_comma_shift_repair
+ZT8109SN2699001,cd_pla,(2223),SN2699,fits_header_comma_shift_repair
+ZT8109SN2699001,object,(572),"(2223),p.o.561,(572)",fits_header_comma_shift_repair
+ZT8109SN2700001,cd_pla,(2223),SN2700,fits_header_comma_shift_repair
+ZT8109SN2700001,object,(572),"(2223),p.o.561,(572)",fits_header_comma_shift_repair
+ZT8109SN2701001,cd_pla,(87),SN2701,fits_header_comma_shift_repair
+ZT8109SN2701001,object,(1427) etc.,"(87),(61),(1427) etc.",fits_header_comma_shift_repair
+ZT8109SN2702001,cd_pla,(87),SN2702,fits_header_comma_shift_repair
+ZT8109SN2702001,object,(1427) etc.,"(87),(61),(1427) etc.",fits_header_comma_shift_repair
+ZT8109SN2703001,cd_pla,(1539),SN2703,fits_header_comma_shift_repair
+ZT8109SN2703001,object,(200) etc.,"(1539),(214),(200) etc.",fits_header_comma_shift_repair
+ZT8109SN2704001,cd_pla,(1539),SN2704,fits_header_comma_shift_repair
+ZT8109SN2704001,object,(200) etc.,"(1539),(214),(200) etc.",fits_header_comma_shift_repair
+ZT8109SN2705001,cd_pla,(1085),SN2705,fits_header_comma_shift_repair
+ZT8109SN2705001,object,(1389) etc.,"(1085),(206),(1389) etc.",fits_header_comma_shift_repair
+ZT8109SN2706001,cd_pla,(1085),SN2706,fits_header_comma_shift_repair
+ZT8109SN2706001,object,(1389) etc.,"(1085),(206),(1389) etc.",fits_header_comma_shift_repair
+ZT8109SN2707001,cd_pla,(1352),SN2707,fits_header_comma_shift_repair
+ZT8109SN2707001,object,(972) etc.(track SN2686),"(1352),(306),(972) etc.(track SN2686)",fits_header_comma_shift_repair
+ZT8109SN2708001,cd_pla,(1352),SN2708,fits_header_comma_shift_repair
+ZT8109SN2708001,object,(972) etc.(track SN2686),"(1352),(306),(972) etc.(track SN2686)",fits_header_comma_shift_repair
+ZT8109SN2711001,cd_pla,(295),SN2711,fits_header_comma_shift_repair
+ZT8109SN2711001,object,(234) etc.,"(295),(1672),(234) etc.",fits_header_comma_shift_repair
+ZT8109SN2712001,cd_pla,(295),SN2712,fits_header_comma_shift_repair
+ZT8109SN2712001,object,(234) etc.,"(295),(1672),(234) etc.",fits_header_comma_shift_repair
+ZT8109SN2715001,cd_pla,(2009),SN2715,fits_header_comma_shift_repair
+ZT8109SN2715001,object,(708) etc.,"(2009),(744),(708) etc.",fits_header_comma_shift_repair
+ZT8109SN2716001,cd_pla,(2009),SN2716,fits_header_comma_shift_repair
+ZT8109SN2716001,object,(708) etc.,"(2009),(744),(708) etc.",fits_header_comma_shift_repair
+ZT8109SN2717001,cd_pla,(709),SN2717,fits_header_comma_shift_repair
+ZT8109SN2717001,object,(660) etc.,"(709),(524),(660) etc.",fits_header_comma_shift_repair
+ZT8109SN2718001,cd_pla,(709),SN2718,fits_header_comma_shift_repair
+ZT8109SN2718001,object,(660) etc.,"(709),(524),(660) etc.",fits_header_comma_shift_repair
+ZT8109SN2729001,cd_pla,(1341),SN2729,fits_header_comma_shift_repair
+ZT8109SN2729001,object,(183) etc.,"(1341),(511),(183) etc.",fits_header_comma_shift_repair
+ZT8109SN2730001,cd_pla,(1341),SN2730,fits_header_comma_shift_repair
+ZT8109SN2730001,object,(183) etc.,"(1341),(511),(183) etc.",fits_header_comma_shift_repair
+ZT8109SN2731001,cd_pla,(953),SN2731,fits_header_comma_shift_repair
+ZT8109SN2731001,object,(68) etc.,"(953),(1124),(68) etc.",fits_header_comma_shift_repair
+ZT8109SN2732001,cd_pla,(953),SN2732,fits_header_comma_shift_repair
+ZT8109SN2732001,object,(68) etc.,"(953),(1124),(68) etc.",fits_header_comma_shift_repair
+ZT8109SN2733001,cd_pla,1,SN2733,fits_header_comma_shift_repair
+ZT8109SN2733001,object,(1502) etc.,"(1247),(1502) etc.",fits_header_comma_shift_repair
+ZT8109SN2734001,cd_pla,1,SN2734,fits_header_comma_shift_repair
+ZT8109SN2734001,object,(1502) etc.,"(1247),(1502) etc.",fits_header_comma_shift_repair
+ZT8109SN2735001,cd_pla,1,SN2735,fits_header_comma_shift_repair
+ZT8109SN2735001,object,(713) etc.,"(121),(713) etc.",fits_header_comma_shift_repair
+ZT8109SN2736001,cd_pla,1,SN2736,fits_header_comma_shift_repair
+ZT8109SN2736001,object,(713) etc.,"(121),(713) etc.",fits_header_comma_shift_repair
+ZT8109SN2737001,cd_pla,1,SN2737,fits_header_comma_shift_repair
+ZT8109SN2737001,object,(27) etc.,"(60),(27) etc.",fits_header_comma_shift_repair
+ZT8109SN2738001,cd_pla,1,SN2738,fits_header_comma_shift_repair
+ZT8109SN2738001,object,(27) etc.,"(60),(27) etc.",fits_header_comma_shift_repair
+ZT8109SN2739001,cd_pla,1,SN2739,fits_header_comma_shift_repair
+ZT8109SN2739001,object,(1771) etc.,"(342),(1771) etc.",fits_header_comma_shift_repair
+ZT8109SN2740001,cd_pla,1,SN2740,fits_header_comma_shift_repair
+ZT8109SN2740001,object,(1771) etc.,"(342),(1771) etc.",fits_header_comma_shift_repair
+ZT8109SN2741001,cd_pla,1,SN2741,fits_header_comma_shift_repair
+ZT8109SN2741001,object,(1350) etc.,"(9),(1350) etc.",fits_header_comma_shift_repair
+ZT8109SN2742001,cd_pla,1,SN2742,fits_header_comma_shift_repair
+ZT8109SN2742001,object,(1350) etc.,"(9),(1350) etc.",fits_header_comma_shift_repair
+ZT8109SN2743001,cd_pla,1,SN2743,fits_header_comma_shift_repair
+ZT8109SN2743001,object,(1837) etc.,"(1023),(1837) etc.",fits_header_comma_shift_repair
+ZT8109SN2744001,cd_pla,1,SN2744,fits_header_comma_shift_repair
+ZT8109SN2744001,object,(1837) etc.,"(1023),(1837) etc.",fits_header_comma_shift_repair
+ZT8109SN2745001,cd_pla,1,SN2745,fits_header_comma_shift_repair
+ZT8109SN2745001,object,(975) etc.,"(1135),(975) etc.",fits_header_comma_shift_repair
+ZT8109SN2746001,cd_pla,1,SN2746,fits_header_comma_shift_repair
+ZT8109SN2746001,object,(975) etc.,"(1135),(975) etc.",fits_header_comma_shift_repair
+ZT8109SN2747001,cd_pla,1,SN2747,fits_header_comma_shift_repair
+ZT8109SN2747001,object,(1857) etc.,"(552),(1857) etc.",fits_header_comma_shift_repair
+ZT8109SN2748001,cd_pla,1,SN2748,fits_header_comma_shift_repair
+ZT8109SN2748001,object,(1857) etc.,"(552),(1857) etc.",fits_header_comma_shift_repair
+ZT8109SN2749001,cd_pla,1,SN2749,fits_header_comma_shift_repair
+ZT8109SN2749001,object,(1043) etc.,"(35),(1043) etc.",fits_header_comma_shift_repair
+ZT8109SN2750001,cd_pla,1,SN2750,fits_header_comma_shift_repair
+ZT8109SN2750001,object,(1043) etc.,"(35),(1043) etc.",fits_header_comma_shift_repair
+ZT8109SN2751001,cd_pla,1,SN2751,fits_header_comma_shift_repair
+ZT8109SN2751001,object,(1807) etc.,"(1165),(1807) etc.",fits_header_comma_shift_repair
+ZT8109SN2752001,cd_pla,1,SN2752,fits_header_comma_shift_repair
+ZT8109SN2752001,object,(1807) etc.,"(1165),(1807) etc.",fits_header_comma_shift_repair
+ZT8109SN2757001,cd_pla,1,SN2757,fits_header_comma_shift_repair
+ZT8109SN2757001,object,(764) etc.,"(1398),(764) etc.",fits_header_comma_shift_repair
+ZT8109SN2758001,cd_pla,1,SN2758,fits_header_comma_shift_repair
+ZT8109SN2758001,object,(764) etc.,"(1398),(764) etc.",fits_header_comma_shift_repair
+ZT8109SN2763001,cd_pla,new sky region[(845),SN2763,fits_header_comma_shift_repair
+ZT8109SN2763001,object,(868) etc.],"new sky region[(845),(676),(868) etc.]",fits_header_comma_shift_repair
+ZT8109SN2764001,cd_pla,new sky region[(845),SN2764,fits_header_comma_shift_repair
+ZT8109SN2764001,object,(868) etc.],"new sky region[(845),(676),(868) etc.]",fits_header_comma_shift_repair
+ZT8109SN2765001,cd_pla,1,SN2765,fits_header_comma_shift_repair
+ZT8109SN2765001,object,(2151) etc.,"(394),(2151) etc.",fits_header_comma_shift_repair
+ZT8109SN2766001,cd_pla,1,SN2766,fits_header_comma_shift_repair
+ZT8109SN2766001,object,(2151) etc.,"(394),(2151) etc.",fits_header_comma_shift_repair
+ZT8109SN2767001,cd_pla,1,SN2767,fits_header_comma_shift_repair
+ZT8109SN2767001,object,(1150) etc.,"(1084),(1150) etc.",fits_header_comma_shift_repair
+ZT8109SN2768001,cd_pla,1,SN2768,fits_header_comma_shift_repair
+ZT8109SN2768001,object,(1150) etc.,"(1084),(1150) etc.",fits_header_comma_shift_repair
+ZT8109SN2771001,cd_pla,1,SN2771,fits_header_comma_shift_repair
+ZT8109SN2771001,object,(1476) etc.,"(139),(1476) etc.",fits_header_comma_shift_repair
+ZT8109SN2772001,cd_pla,1,SN2772,fits_header_comma_shift_repair
+ZT8109SN2772001,object,(1476) etc.,"(139),(1476) etc.",fits_header_comma_shift_repair
+ZT8109SN2773001,cd_pla,1,SN2773,fits_header_comma_shift_repair
+ZT8109SN2773001,object,(1506) etc.,"(800),(1506) etc.",fits_header_comma_shift_repair
+ZT8109SN2774001,cd_pla,1,SN2774,fits_header_comma_shift_repair
+ZT8109SN2774001,object,(1506) etc.,"(800),(1506) etc.",fits_header_comma_shift_repair
+ZT8109SN2776001,cd_pla,1,SN2776,fits_header_comma_shift_repair
+ZT8109SN2776001,object,(63) etc.,"(1991),(63) etc.",fits_header_comma_shift_repair
+ZT8109SN2777001,cd_pla,1,SN2777,fits_header_comma_shift_repair
+ZT8109SN2777001,object,(339) etc.,"(416),(339) etc.",fits_header_comma_shift_repair
+ZT8109SN2778001,cd_pla,1,SN2778,fits_header_comma_shift_repair
+ZT8109SN2778001,object,(339) etc.,"(416),(339) etc.",fits_header_comma_shift_repair
+ZT8109SN2779001,cd_pla,1,SN2779,fits_header_comma_shift_repair
+ZT8109SN2779001,object,(806),"(2073),(806)",fits_header_comma_shift_repair
+ZT8109SN2780001,cd_pla,1,SN2780,fits_header_comma_shift_repair
+ZT8109SN2780001,object,(806),"(2073),(806)",fits_header_comma_shift_repair
+ZT8109SN2781001,cd_pla,1,SN2781,fits_header_comma_shift_repair
+ZT8109SN2781001,object,(589),"(866),(589)",fits_header_comma_shift_repair
+ZT8109SN2782001,cd_pla,1,SN2782,fits_header_comma_shift_repair
+ZT8109SN2782001,object,(589),"(866),(589)",fits_header_comma_shift_repair
+ZT8109SN2783001,cd_pla,1,SN2783,fits_header_comma_shift_repair
+ZT8109SN2783001,object,(1578),"(1840),(1578)",fits_header_comma_shift_repair
+ZT8109SN2784001,cd_pla,1,SN2784,fits_header_comma_shift_repair
+ZT8109SN2784001,object,(1578),"(1840),(1578)",fits_header_comma_shift_repair
+ZT8109SN2785001,cd_pla,1,SN2785,fits_header_comma_shift_repair
+ZT8109SN2785001,object,(1628),"(2109),(1628)",fits_header_comma_shift_repair
+ZT8109SN2786001,cd_pla,1,SN2786,fits_header_comma_shift_repair
+ZT8109SN2786001,object,(1628),"(2109),(1628)",fits_header_comma_shift_repair
+ZT8109SN2787001,cd_pla,1,SN2787,fits_header_comma_shift_repair
+ZT8109SN2787001,object,(159),"(922),(159)",fits_header_comma_shift_repair
+ZT8109SN2788001,cd_pla,1,SN2788,fits_header_comma_shift_repair
+ZT8109SN2788001,object,(159),"(922),(159)",fits_header_comma_shift_repair
+ZT8109SN2789001,cd_pla,1,SN2789,fits_header_comma_shift_repair
+ZT8109SN2789001,object,(1039),"(1147),(1039)",fits_header_comma_shift_repair
+ZT8109SN2790001,cd_pla,1,SN2790,fits_header_comma_shift_repair
+ZT8109SN2790001,object,(1039),"(1147),(1039)",fits_header_comma_shift_repair
+ZT8109SN2791001,cd_pla,1,SN2791,fits_header_comma_shift_repair
+ZT8109SN2791001,object,(1095),"(59),(1095)",fits_header_comma_shift_repair
+ZT8109SN2792001,cd_pla,(59),SN2792,fits_header_comma_shift_repair
+ZT8109SN2792001,object,(1101),"(59),(1095),(1101)",fits_header_comma_shift_repair
+ZT8109SN2793001,cd_pla,1,SN2793,fits_header_comma_shift_repair
+ZT8109SN2793001,object,(1484),"(814),(1484)",fits_header_comma_shift_repair
+ZT8109SN2794001,cd_pla,1,SN2794,fits_header_comma_shift_repair
+ZT8109SN2794001,object,(1484),"(814),(1484)",fits_header_comma_shift_repair
+ZT8109SN2795001,cd_pla,1,SN2795,fits_header_comma_shift_repair
+ZT8109SN2795001,object,(314),"(1665),(314)",fits_header_comma_shift_repair
+ZT8109SN2796001,cd_pla,1,SN2796,fits_header_comma_shift_repair
+ZT8109SN2796001,object,(314),"(1665),(314)",fits_header_comma_shift_repair
+ZT8109SN2797001,cd_pla,1,SN2797,fits_header_comma_shift_repair
+ZT8109SN2797001,object,(2051),"(1894),(2051)",fits_header_comma_shift_repair
+ZT8109SN2798001,cd_pla,1,SN2798,fits_header_comma_shift_repair
+ZT8109SN2798001,object,(2051),"(1894),(2051)",fits_header_comma_shift_repair
+ZT8109SN2811001,cd_pla,1,SN2811,fits_header_comma_shift_repair
+ZT8109SN2811001,object,(1615) etc.,"(1791),(1615) etc.",fits_header_comma_shift_repair
+ZT8109SN2812001,cd_pla,1,SN2812,fits_header_comma_shift_repair
+ZT8109SN2812001,object,(1615) etc.,"(1791),(1615) etc.",fits_header_comma_shift_repair
+ZT8109SN2817001,cd_pla,1,SN2817,fits_header_comma_shift_repair
+ZT8109SN2817001,object,(1375) etc.,"(599),(1375) etc.",fits_header_comma_shift_repair
+ZT8109SN2818001,cd_pla,1,SN2818,fits_header_comma_shift_repair
+ZT8109SN2818001,object,(1375) etc.,"(599),(1375) etc.",fits_header_comma_shift_repair
+ZT8109SN2843001,cd_pla,(2111),SN2843,fits_header_comma_shift_repair
+ZT8109SN2843001,object,(978),"(850),(1564),(943),(900),(2111),(1783),(978)",fits_header_comma_shift_repair
+ZT8109SN2844001,cd_pla,(2111),SN2844,fits_header_comma_shift_repair
+ZT8109SN2844001,object,(978),"(850),(1564),(943),(900),(2111),(1783),(978)",fits_header_comma_shift_repair
+ZT8109SN2855001,cd_pla,(1291),SN2855,fits_header_comma_shift_repair
+ZT8109SN2855001,object,(726),"(560),(1291),(346),(726)",fits_header_comma_shift_repair
+ZT8109SN2856001,cd_pla,(1291),SN2856,fits_header_comma_shift_repair
+ZT8109SN2856001,object,(726),"(560),(1291),(346),(726)",fits_header_comma_shift_repair
+ZT8109SN2857001,cd_pla,(449),SN2857,fits_header_comma_shift_repair
+ZT8109SN2857001,object,(291),"(171),(1462),(1058),(449),(1965),(291)",fits_header_comma_shift_repair
+ZT8109SN2858001,cd_pla,(449),SN2858,fits_header_comma_shift_repair
+ZT8109SN2858001,object,(291),"(171),(1462),(1058),(449),(1965),(291)",fits_header_comma_shift_repair
+ZT8109SN2859001,cd_pla,(235),SN2859,fits_header_comma_shift_repair
+ZT8109SN2859001,object,(22),"(1133),(235),(748),(22)",fits_header_comma_shift_repair
+ZT8109SN2860001,cd_pla,(235),SN2860,fits_header_comma_shift_repair
+ZT8109SN2860001,object,(22),"(1133),(235),(748),(22)",fits_header_comma_shift_repair
+ZT8109SN2861001,cd_pla,(2080),SN2861,fits_header_comma_shift_repair
+ZT8109SN2861001,object,(465),"(1447),(883),(2080),(1213),(465)",fits_header_comma_shift_repair
+ZT8109SN2862001,cd_pla,(2080),SN2862,fits_header_comma_shift_repair
+ZT8109SN2862001,object,(465),"(1447),(883),(2080),(1213),(465)",fits_header_comma_shift_repair
+ZT8109SN2863001,cd_pla,(1251),SN2863,fits_header_comma_shift_repair
+ZT8109SN2863001,object,(1881),"(1287),(1251),(540),(1881)",fits_header_comma_shift_repair
+ZT8109SN2864001,cd_pla,(1251),SN2864,fits_header_comma_shift_repair
+ZT8109SN2864001,object,(1881),"(1287),(1251),(540),(1881)",fits_header_comma_shift_repair
+ZT8109SN2865001,cd_pla,(1728),SN2865,fits_header_comma_shift_repair
+ZT8109SN2865001,object,(575),"(471),(1728),(710),(575)",fits_header_comma_shift_repair
+ZT8109SN2866001,cd_pla,(1728),SN2866,fits_header_comma_shift_repair
+ZT8109SN2866001,object,(575),"(471),(1728),(710),(575)",fits_header_comma_shift_repair
+ZT8109SN2867001,cd_pla,(432),SN2867,fits_header_comma_shift_repair
+ZT8109SN2867001,object,(996),"(1486),(1189),(2142),(1815),(432),(1209),(996)",fits_header_comma_shift_repair
+ZT8109SN2868001,cd_pla,(432),SN2868,fits_header_comma_shift_repair
+ZT8109SN2868001,object,(996),"(1486),(1189),(2142),(1815),(432),(1209),(996)",fits_header_comma_shift_repair
+ZT8109SN2879001,cd_pla,(962),SN2879,fits_header_comma_shift_repair
+ZT8109SN2879001,object,(1001),"(1558),(368),(1307),(1842),(962),(1609),(1001)",fits_header_comma_shift_repair
+ZT8109SN2880001,cd_pla,(962),SN2880,fits_header_comma_shift_repair
+ZT8109SN2880001,object,(1001),"(1558),(368),(1307),(1842),(962),(1609),(1001)",fits_header_comma_shift_repair
+ZT8109SN2887001,cd_pla,(1581),SN2887,fits_header_comma_shift_repair
+ZT8109SN2887001,object,(541),"(1464),(389),(1784),(847),(1652),(1581),(967),(541)",fits_header_comma_shift_repair
+ZT8109SN2888001,cd_pla,(1581),SN2888,fits_header_comma_shift_repair
+ZT8109SN2888001,object,(541),"(1464),(389),(1784),(847),(1652),(1581),(967),(541)",fits_header_comma_shift_repair
+ZT8109SN2889001,cd_pla,(2115),SN2889,fits_header_comma_shift_repair
+ZT8109SN2889001,object,(838),"(956),(1668),(34),(2115),(289),(838)",fits_header_comma_shift_repair
+ZT8109SN2890001,cd_pla,(2115),SN2890,fits_header_comma_shift_repair
+ZT8109SN2890001,object,(838),"(956),(1668),(34),(2115),(289),(838)",fits_header_comma_shift_repair
+ZT8109SN2891001,cd_pla,(1076),SN2891,fits_header_comma_shift_repair
+ZT8109SN2891001,object,(1461),"(1909),(419),(1726),(241),(1076),(1907),(1461)",fits_header_comma_shift_repair
+ZT8109SN2892001,cd_pla,(1076),SN2892,fits_header_comma_shift_repair
+ZT8109SN2892001,object,(1461),"(1909),(419),(1726),(241),(1076),(1907),(1461)",fits_header_comma_shift_repair
+ZT8109SN2893001,cd_pla,(1564),SN2893,fits_header_comma_shift_repair
+ZT8109SN2893001,object,(900)],"reshoot SN2844[(850),(1783),(1564),(2111),(900)]",fits_header_comma_shift_repair
+ZT8109SN2894001,cd_pla,(1564),SN2894,fits_header_comma_shift_repair
+ZT8109SN2894001,object,(900)],"reshoot SN2844[(850),(1783),(1564),(2111),(900)]",fits_header_comma_shift_repair
+ZT8109SN2895001,cd_pla,(996),SN2895,fits_header_comma_shift_repair
+ZT8109SN2895001,object,(1699),"(2142),(1815),(432),(996),(1209),(1699)",fits_header_comma_shift_repair
+ZT8109SN2896001,cd_pla,(996),SN2896,fits_header_comma_shift_repair
+ZT8109SN2896001,object,(1699),"(2142),(1815),(432),(996),(1209),(1699)",fits_header_comma_shift_repair
+ZT8109SN2897001,cd_pla,(1809),SN2897,fits_header_comma_shift_repair
+ZT8109SN2897001,object,(851),"(1171),(2213),(537),(1809),(1764),(851)",fits_header_comma_shift_repair
+ZT8109SN2898001,cd_pla,(1809),SN2898,fits_header_comma_shift_repair
+ZT8109SN2898001,object,(851),"(1171),(2213),(537),(1809),(1764),(851)",fits_header_comma_shift_repair
+ZT8109SN2899001,cd_pla,(345),SN2899,fits_header_comma_shift_repair
+ZT8109SN2899001,object,(894),"(345),(2052),(894)",fits_header_comma_shift_repair
+ZT8109SN2900001,cd_pla,(345),SN2900,fits_header_comma_shift_repair
+ZT8109SN2900001,object,(894),"(345),(2052),(894)",fits_header_comma_shift_repair
+ZT8109SN2909001,cd_pla,(1680),SN2909,fits_header_comma_shift_repair
+ZT8109SN2909001,object,(1517),"(131),(1680),(382),(1517)",fits_header_comma_shift_repair
+ZT8109SN2910001,cd_pla,(1680),SN2910,fits_header_comma_shift_repair
+ZT8109SN2910001,object,(1517),"(131),(1680),(382),(1517)",fits_header_comma_shift_repair
+ZT8109SN2911001,cd_pla,(1711),SN2911,fits_header_comma_shift_repair
+ZT8109SN2911001,object,(201),"(736),(740),(980),(1711),(294),(201)",fits_header_comma_shift_repair
+ZT8109SN2912001,cd_pla,(1711),SN2912,fits_header_comma_shift_repair
+ZT8109SN2912001,object,(201),"(736),(740),(980),(1711),(294),(201)",fits_header_comma_shift_repair
+ZT8109SN2923001,cd_pla,(188),SN2923,fits_header_comma_shift_repair
+ZT8109SN2923001,object,(1436),"(2106),(1649),(188),(1597),(1436)",fits_header_comma_shift_repair
+ZT8109SN2924001,cd_pla,(188),SN2924,fits_header_comma_shift_repair
+ZT8109SN2924001,object,(1436),"(2106),(1649),(188),(1597),(1436)",fits_header_comma_shift_repair
+ZT8209I702001,cd_pla,3,I702,fits_header_comma_shift_repair
+ZT8209I702001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8209SN2957001,cd_pla,track SN28681,SN2957,fits_header_comma_shift_repair
+ZT8209SN2957001,object,10,"track SN28681,5,10",fits_header_comma_shift_repair
+ZT8209SN2958001,cd_pla,track SN28681,SN2958,fits_header_comma_shift_repair
+ZT8209SN2958001,object,10,"track SN28681,5,10",fits_header_comma_shift_repair
+ZT8209SN2965001,cd_pla,track SN28902,SN2965,fits_header_comma_shift_repair
+ZT8209SN2965001,object,1,"track SN28902,3-SN29202,1",fits_header_comma_shift_repair
+ZT8209SN2966001,cd_pla,track SN28902,SN2966,fits_header_comma_shift_repair
+ZT8209SN2966001,object,1,"track SN28902,3-SN29202,1",fits_header_comma_shift_repair
+ZT8209SN2971001,cd_pla,(703),SN2971,fits_header_comma_shift_repair
+ZT8209SN2971001,object,(1649),"(703),(2106),(1649)",fits_header_comma_shift_repair
+ZT8209SN2972001,cd_pla,(703),SN2972,fits_header_comma_shift_repair
+ZT8209SN2972001,object,(1649),"(703),(2106),(1649)",fits_header_comma_shift_repair
+ZT8209SN2973001,cd_pla,(364),SN2973,fits_header_comma_shift_repair
+ZT8209SN2973001,object,(1097),"(1363),(707),(825),(33),(1233),(1988),(1073),(364),(1061),(1097)",fits_header_comma_shift_repair
+ZT8209SN2974001,cd_pla,(33),SN2974,fits_header_comma_shift_repair
+ZT8209SN2974001,object,etc.,"(1363),(707),(825),(1233),(1988),(1073),(33),(364),etc.",fits_header_comma_shift_repair
+ZT8209SN2975001,cd_pla,(357),SN2975,fits_header_comma_shift_repair
+ZT8209SN2975001,object,(396),"(1590),(357),(1200),(396)",fits_header_comma_shift_repair
+ZT8209SN2976001,cd_pla,(357),SN2976,fits_header_comma_shift_repair
+ZT8209SN2976001,object,(396),"(1590),(357),(1200),(396)",fits_header_comma_shift_repair
+ZT8209SN2997001,cd_pla,(1416),SN2997,fits_header_comma_shift_repair
+ZT8209SN2997001,object,(1848) etc.,"(1651),(2295),(1416),(208),(1848) etc.",fits_header_comma_shift_repair
+ZT8209SN2998001,cd_pla,(1416),SN2998,fits_header_comma_shift_repair
+ZT8209SN2998001,object,(1848) etc.,"(1651),(2295),(1416),(208),(1848) etc.",fits_header_comma_shift_repair
+ZT8209SN2999001,cd_pla,(1957),SN2999,fits_header_comma_shift_repair
+ZT8209SN2999001,object,(1348),"(940),(519),(1957),(1148),(1348)",fits_header_comma_shift_repair
+ZT8209SN3000001,cd_pla,(1957),SN3000,fits_header_comma_shift_repair
+ZT8209SN3000001,object,(1348),"(940),(519),(1957),(1148),(1348)",fits_header_comma_shift_repair
+ZT8209SN3001001,cd_pla,(1979),SN3001,fits_header_comma_shift_repair
+ZT8209SN3001001,object,(160),"(1698),(2256),(632),(1979),(19),(160)",fits_header_comma_shift_repair
+ZT8209SN3002001,cd_pla,(1979),SN3002,fits_header_comma_shift_repair
+ZT8209SN3002001,object,(160),"(1698),(2256),(632),(1979),(19),(160)",fits_header_comma_shift_repair
+ZT8209SN3003001,cd_pla,(1624),SN3003,fits_header_comma_shift_repair
+ZT8209SN3003001,object,(138),"(2268),(1114),(316),(1624),(822),(138)",fits_header_comma_shift_repair
+ZT8209SN3004001,cd_pla,(1624),SN3004,fits_header_comma_shift_repair
+ZT8209SN3004001,object,(138),"(2268),(1114),(316),(1624),(822),(138)",fits_header_comma_shift_repair
+ZT8209SN3005001,cd_pla,(513),SN3005,fits_header_comma_shift_repair
+ZT8209SN3005001,object,(906),"(1982),(1720),(116),(513),(1950),(906)",fits_header_comma_shift_repair
+ZT8209SN3006001,cd_pla,(513),SN3006,fits_header_comma_shift_repair
+ZT8209SN3006001,object,(906),"(1982),(1720),(116),(513),(1950),(906)",fits_header_comma_shift_repair
+ZT8209SN3009001,cd_pla,(1720),SN3009,fits_header_comma_shift_repair
+ZT8209SN3009001,object,(1950),"(570),(1623),(1982),(1720),(116),(1950)",fits_header_comma_shift_repair
+ZT8209SN3010001,cd_pla,(1720),SN3010,fits_header_comma_shift_repair
+ZT8209SN3010001,object,(1950),"(570),(1623),(1982),(1720),(116),(1950)",fits_header_comma_shift_repair
+ZT8209SN3011001,cd_pla,(932),SN3011,fits_header_comma_shift_repair
+ZT8209SN3011001,object,(1181) etc.,"(55),(395),(1790),(932),(35),(1181) etc.",fits_header_comma_shift_repair
+ZT8209SN3012001,cd_pla,(932),SN3012,fits_header_comma_shift_repair
+ZT8209SN3012001,object,(1181) etc.,"(55),(395),(1790),(932),(35),(1181) etc.",fits_header_comma_shift_repair
+ZT8209SN3013001,cd_pla,(525),SN3013,fits_header_comma_shift_repair
+ZT8209SN3013001,object,(1289) etc.,"(906),(257),(2282),(525),(168),(1289) etc.",fits_header_comma_shift_repair
+ZT8209SN3014001,cd_pla,(525),SN3014,fits_header_comma_shift_repair
+ZT8209SN3014001,object,(1289) etc.,"(906),(257),(2282),(525),(168),(1289) etc.",fits_header_comma_shift_repair
+ZT8209SN3017001,cd_pla,(41),SN3017,fits_header_comma_shift_repair
+ZT8209SN3017001,object,(1902),"(41),(259),(1902)",fits_header_comma_shift_repair
+ZT8209SN3018001,cd_pla,(41),SN3018,fits_header_comma_shift_repair
+ZT8209SN3018001,object,(1902),"(41),(259),(1902)",fits_header_comma_shift_repair
+ZT8209SN3019001,cd_pla,(1885),SN3019,fits_header_comma_shift_repair
+ZT8209SN3019001,object,(1712),"(1885),(620),(1712)",fits_header_comma_shift_repair
+ZT8209SN3020001,cd_pla,(1885),SN3020,fits_header_comma_shift_repair
+ZT8209SN3020001,object,(1712),"(1885),(620),(1712)",fits_header_comma_shift_repair
+ZT8209SN3021001,cd_pla,(55),SN3021,fits_header_comma_shift_repair
+ZT8209SN3021001,object,(932) etc.,"(55),(395),(932) etc.",fits_header_comma_shift_repair
+ZT8209SN3022001,cd_pla,(55),SN3022,fits_header_comma_shift_repair
+ZT8209SN3022001,object,(932) etc.,"(55),(395),(932) etc.",fits_header_comma_shift_repair
+ZT8209SN3023001,cd_pla,1,SN3023,fits_header_comma_shift_repair
+ZT8209SN3023001,object,(1913) etc.,"(64),(1913) etc.",fits_header_comma_shift_repair
+ZT8209SN3024001,cd_pla,1,SN3024,fits_header_comma_shift_repair
+ZT8209SN3024001,object,(1913) etc.,"(64),(1913) etc.",fits_header_comma_shift_repair
+ZT8209SN3025001,cd_pla,1,SN3025,fits_header_comma_shift_repair
+ZT8209SN3025001,object,(771) etc.,"(872),(771) etc.",fits_header_comma_shift_repair
+ZT8209SN3026001,cd_pla,1,SN3026,fits_header_comma_shift_repair
+ZT8209SN3026001,object,(771) etc.,"(872),(771) etc.",fits_header_comma_shift_repair
+ZT8209SN3027001,cd_pla,(784),SN3027,fits_header_comma_shift_repair
+ZT8209SN3027001,object,(1298) etc.,"(784),(552),(1298) etc.",fits_header_comma_shift_repair
+ZT8209SN3028001,cd_pla,1,SN3028,fits_header_comma_shift_repair
+ZT8209SN3028001,object,(552) etc.,"(784),(552) etc.",fits_header_comma_shift_repair
+ZT8209SN3029001,cd_pla,1,SN3029,fits_header_comma_shift_repair
+ZT8209SN3029001,object,(1475) etc.,"(363),(1475) etc.",fits_header_comma_shift_repair
+ZT8209SN3030001,cd_pla,1,SN3030,fits_header_comma_shift_repair
+ZT8209SN3030001,object,(1475) etc.,"(363),(1475) etc.",fits_header_comma_shift_repair
+ZT8209SN3031001,cd_pla,1,SN3031,fits_header_comma_shift_repair
+ZT8209SN3031001,object,(237) etc.,"(14),(237) etc.",fits_header_comma_shift_repair
+ZT8209SN3032001,cd_pla,1,SN3032,fits_header_comma_shift_repair
+ZT8209SN3032001,object,(237) etc.,"(14),(237) etc.",fits_header_comma_shift_repair
+ZT8209SN3033001,cd_pla,(1885),SN3033,fits_header_comma_shift_repair
+ZT8209SN3033001,object,(1712),"(1181),(1016),(1885),(620),(1712)",fits_header_comma_shift_repair
+ZT8209SN3034001,cd_pla,(1885),SN3034,fits_header_comma_shift_repair
+ZT8209SN3034001,object,(1712),"(1181),(1016),(1885),(620),(1712)",fits_header_comma_shift_repair
+ZT8209SN3035001,cd_pla,(2233),SN3035,fits_header_comma_shift_repair
+ZT8209SN3035001,object,(1343),"(362),(2242),(2233),(1440),(1343)",fits_header_comma_shift_repair
+ZT8209SN3036001,cd_pla,(2233),SN3036,fits_header_comma_shift_repair
+ZT8209SN3036001,object,(1343),"(362),(2242),(2233),(1440),(1343)",fits_header_comma_shift_repair
+ZT8209SN3037001,cd_pla,(2186),SN3037,fits_header_comma_shift_repair
+ZT8209SN3037001,object,(1305),"(332),(457),(1704),(1045),(769),(2186),(147),(1305)",fits_header_comma_shift_repair
+ZT8209SN3038001,cd_pla,(2186),SN3038,fits_header_comma_shift_repair
+ZT8209SN3038001,object,(1305),"(332),(457),(1704),(1045),(769),(2186),(147),(1305)",fits_header_comma_shift_repair
+ZT8209SN3045001,cd_pla,1,SN3045,fits_header_comma_shift_repair
+ZT8209SN3045001,object,(1549) etc.,"(857),(1549) etc.",fits_header_comma_shift_repair
+ZT8209SN3046001,cd_pla,1,SN3046,fits_header_comma_shift_repair
+ZT8209SN3046001,object,(1549) etc.,"(857),(1549) etc.",fits_header_comma_shift_repair
+ZT8209SN3051001,cd_pla,(2056),SN3051,fits_header_comma_shift_repair
+ZT8209SN3051001,object,(1443),"(125),(1847),(409),(590),(2056),(305),(1443)",fits_header_comma_shift_repair
+ZT8209SN3052001,cd_pla,(2056),SN3052,fits_header_comma_shift_repair
+ZT8209SN3052001,object,(1443),"(125),(1847),(409),(590),(2056),(305),(1443)",fits_header_comma_shift_repair
+ZT8209SN3057001,cd_pla,(1367),SN3057,fits_header_comma_shift_repair
+ZT8209SN3057001,object,(1032),"(1415),(1777),(695),(1367),(2294),(1032)",fits_header_comma_shift_repair
+ZT8209SN3058001,cd_pla,(1367),SN3058,fits_header_comma_shift_repair
+ZT8209SN3058001,object,(1032),"(1415),(1777),(695),(1367),(2294),(1032)",fits_header_comma_shift_repair
+ZT8209SN3059001,cd_pla,(311),SN3059,fits_header_comma_shift_repair
+ZT8209SN3059001,object,(1846),"(2081),(646),(598),(311),(1967),(1846)",fits_header_comma_shift_repair
+ZT8209SN3060001,cd_pla,(311),SN3060,fits_header_comma_shift_repair
+ZT8209SN3060001,object,(1846),"(2081),(646),(598),(311),(1967),(1846)",fits_header_comma_shift_repair
+ZT8209SN3071001,cd_pla,(2274),SN3071,fits_header_comma_shift_repair
+ZT8209SN3071001,object,1978 UQ2,"(1411),(2274),(1512),1978 UQ2",fits_header_comma_shift_repair
+ZT8209SN3072001,cd_pla,(2274),SN3072,fits_header_comma_shift_repair
+ZT8209SN3072001,object,1978 UQ2,"(1411),(2274),(1512),1978 UQ2",fits_header_comma_shift_repair
+ZT8209SN3073001,cd_pla,(1111),SN3073,fits_header_comma_shift_repair
+ZT8209SN3073001,object,(270),"(803),(1420),(1376),(1111),(1103),(270)",fits_header_comma_shift_repair
+ZT8209SN3074001,cd_pla,(1111),SN3074,fits_header_comma_shift_repair
+ZT8209SN3074001,object,(270),"(803),(1420),(1376),(1111),(1103),(270)",fits_header_comma_shift_repair
+ZT8209SN3075001,cd_pla,(119),SN3075,fits_header_comma_shift_repair
+ZT8209SN3075001,object,(2279),"1978Rw1,(114),(119),(1758),(2279)",fits_header_comma_shift_repair
+ZT8209SN3076001,cd_pla,(119),SN3076,fits_header_comma_shift_repair
+ZT8209SN3076001,object,(2279),"1978Rw1,(114),(119),(1758),(2279)",fits_header_comma_shift_repair
+ZT8209SN3077001,cd_pla,(125),SN3077,fits_header_comma_shift_repair
+ZT8209SN3077001,object,(409),"(11),(1385),(125),(1847),(409)",fits_header_comma_shift_repair
+ZT8209SN3078001,cd_pla,(125),SN3078,fits_header_comma_shift_repair
+ZT8209SN3078001,object,(409),"(11),(1385),(125),(1847),(409)",fits_header_comma_shift_repair
+ZT8209SN3083001,cd_pla,(561),SN3083,fits_header_comma_shift_repair
+ZT8209SN3083001,object,(517),"(639),(1249),(1084),(76),(1826),(561),(870),(517)",fits_header_comma_shift_repair
+ZT8209SN3084001,cd_pla,(561),SN3084,fits_header_comma_shift_repair
+ZT8209SN3084001,object,(517),"(639),(1249),(1084),(76),(1826),(561),(870),(517)",fits_header_comma_shift_repair
+ZT8209SN3085001,cd_pla,(1636),SN3085,fits_header_comma_shift_repair
+ZT8209SN3085001,object,(1043),"(1504),(1636),(2227),(1043)",fits_header_comma_shift_repair
+ZT8209SN3086001,cd_pla,(1636),SN3086,fits_header_comma_shift_repair
+ZT8209SN3086001,object,(1043),"(1504),(1636),(2227),(1043)",fits_header_comma_shift_repair
+ZT8209SN3087001,cd_pla,(416),SN3087,fits_header_comma_shift_repair
+ZT8209SN3087001,object,(1491),"(2007),(1787),(779),(416),(1354),(1491)",fits_header_comma_shift_repair
+ZT8209SN3088001,cd_pla,(416),SN3088,fits_header_comma_shift_repair
+ZT8209SN3088001,object,(1491),"(2007),(1787),(779),(416),(1354),(1491)",fits_header_comma_shift_repair
+ZT8209SN3089001,cd_pla,(145),SN3089,fits_header_comma_shift_repair
+ZT8209SN3089001,object,(291),"(135),(1522),(145),(2472),(291)",fits_header_comma_shift_repair
+ZT8209SN3090001,cd_pla,(145),SN3090,fits_header_comma_shift_repair
+ZT8209SN3090001,object,(291),"(135),(1522),(145),(2472),(291)",fits_header_comma_shift_repair
+ZT8209SN3091001,cd_pla,(1823),SN3091,fits_header_comma_shift_repair
+ZT8209SN3091001,object,(1112),"(1401),(38),(1829),(158),(1432),(1576),(1971),(1823),(379),(1112)",fits_header_comma_shift_repair
+ZT8209SN3092001,cd_pla,(1823),SN3092,fits_header_comma_shift_repair
+ZT8209SN3092001,object,(1112),"(1401),(38),(1829),(158),(1432),(1576),(1971),(1823),(379),(1112)",fits_header_comma_shift_repair
+ZT8209SN3093001,cd_pla,(79),SN3093,fits_header_comma_shift_repair
+ZT8209SN3093001,object,(2140),"(2184),(52),(79),(792),(2140)",fits_header_comma_shift_repair
+ZT8209SN3094001,cd_pla,(79),SN3094,fits_header_comma_shift_repair
+ZT8209SN3094001,object,(2140),"(2184),(52),(79),(792),(2140)",fits_header_comma_shift_repair
+ZT8209SN3095001,cd_pla,(245),SN3095,fits_header_comma_shift_repair
+ZT8209SN3095001,object,(394),"(84),(949),(1832),(2278),(245),(866),(394)",fits_header_comma_shift_repair
+ZT8209SN3096001,cd_pla,(245),SN3096,fits_header_comma_shift_repair
+ZT8209SN3096001,object,(394),"(84),(949),(1832),(2278),(245),(866),(394)",fits_header_comma_shift_repair
+ZT8209SN3097001,cd_pla,(239),SN3097,fits_header_comma_shift_repair
+ZT8209SN3097001,object,(189),"(239),(2227),(189)",fits_header_comma_shift_repair
+ZT8209SN3098001,cd_pla,(239),SN3098,fits_header_comma_shift_repair
+ZT8209SN3098001,object,(189),"(239),(2227),(189)",fits_header_comma_shift_repair
+ZT8209SN3099001,cd_pla,(2227),SN3099,fits_header_comma_shift_repair
+ZT8209SN3099001,object,(412),"(239),(1591),(2227),(630),(412)",fits_header_comma_shift_repair
+ZT8209SN3100001,cd_pla,(2227),SN3100,fits_header_comma_shift_repair
+ZT8209SN3100001,object,(412),"(239),(1591),(2227),(630),(412)",fits_header_comma_shift_repair
+ZT8309I707001,cd_pla,3,I707,fits_header_comma_shift_repair
+ZT8309I707001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8309I708001,cd_pla,3,I708,fits_header_comma_shift_repair
+ZT8309I708001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8309I709001,cd_pla,3,I709,fits_header_comma_shift_repair
+ZT8309I709001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8309I710001,cd_pla,3,I710,fits_header_comma_shift_repair
+ZT8309I710001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8309I711001,cd_pla,3,I711,fits_header_comma_shift_repair
+ZT8309I711001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8309I712001,cd_pla,3,I712,fits_header_comma_shift_repair
+ZT8309I712001,object,Aur,"Tau,Aur",fits_header_comma_shift_repair
+ZT8309SN3105001,cd_pla,(590),SN3105,fits_header_comma_shift_repair
+ZT8309SN3105001,object,(1117),"track SN3078,(1847),(125),(409),(590),(2056),(1117)",fits_header_comma_shift_repair
+ZT8309SN3106001,cd_pla,(590),SN3106,fits_header_comma_shift_repair
+ZT8309SN3106001,object,(1117),"track SN3078,(1847),(125),(409),(590),(2056),(1117)",fits_header_comma_shift_repair
+ZT8309SN3107001,cd_pla, (63),SN3107,fits_header_comma_shift_repair
+ZT8309SN3107001,object, (128),"(2065), (254), (917), (106), (2013), (1897), (63), (1321), (128)",fits_header_comma_shift_repair
+ZT8309SN3108001,cd_pla, (63),SN3108,fits_header_comma_shift_repair
+ZT8309SN3108001,object, (128),"(2065), (254), (917), (106), (2013), (1897), (63), (1321), (128)",fits_header_comma_shift_repair
+ZT8309SN3109001,cd_pla,(21),SN3109,fits_header_comma_shift_repair
+ZT8309SN3109001,object,(728),"(1152),(2470),(1477),(603),(21),(1268),(728)",fits_header_comma_shift_repair
+ZT8309SN3110001,cd_pla,(21),SN3110,fits_header_comma_shift_repair
+ZT8309SN3110001,object,(728),"(1152),(2470),(1477),(603),(21),(1268),(728)",fits_header_comma_shift_repair
+ZT8309SN3111001,cd_pla,(192),SN3111,fits_header_comma_shift_repair
+ZT8309SN3111001,object,(1381),"(271),(1225),(192),(2197),(1381)",fits_header_comma_shift_repair
+ZT8309SN3112001,cd_pla,(192),SN3112,fits_header_comma_shift_repair
+ZT8309SN3112001,object,(1381),"(271),(1225),(192),(2197),(1381)",fits_header_comma_shift_repair
+ZT8309SN3113001,cd_pla,(868),SN3113,fits_header_comma_shift_repair
+ZT8309SN3113001,object,(1939),"(1462),(333),(1674),(868),(2090),(1939)",fits_header_comma_shift_repair
+ZT8309SN3114001,cd_pla,(868),SN3114,fits_header_comma_shift_repair
+ZT8309SN3114001,object,(1939),"(1462),(333),(1674),(868),(2090),(1939)",fits_header_comma_shift_repair
+ZT8309SN3115001,cd_pla,(465),SN3115,fits_header_comma_shift_repair
+ZT8309SN3115001,object,(243),"(269),(299),(1714),(1007),(1094),(465),(800),(243)",fits_header_comma_shift_repair
+ZT8309SN3116001,cd_pla,(465),SN3116,fits_header_comma_shift_repair
+ZT8309SN3116001,object,(243),"(269),(299),(1714),(1007),(1094),(465),(800),(243)",fits_header_comma_shift_repair
+ZT8309SN3117001,cd_pla,(106),SN3117,fits_header_comma_shift_repair
+ZT8309SN3117001,object,(128),"track SN3108,(487),(106),(63),(128)",fits_header_comma_shift_repair
+ZT8309SN3118001,cd_pla,(106),SN3118,fits_header_comma_shift_repair
+ZT8309SN3118001,object,(128),"track SN3108,(487),(106),(63),(128)",fits_header_comma_shift_repair
+ZT8309SN3119001,cd_pla,(1425),SN3119,fits_header_comma_shift_repair
+ZT8309SN3119001,object,(137),"(1760),(635),(1425),(1306),(137)",fits_header_comma_shift_repair
+ZT8309SN3120001,cd_pla,(1425),SN3120,fits_header_comma_shift_repair
+ZT8309SN3120001,object,(137),"(1760),(635),(1425),(1306),(137)",fits_header_comma_shift_repair
+ZT8309SN3121001,cd_pla,(1555),SN3121,fits_header_comma_shift_repair
+ZT8309SN3121001,object,(2271),"(2051),(2126),(687),(606),(59),(1555),(2067),(2271)",fits_header_comma_shift_repair
+ZT8309SN3122001,cd_pla,(1555),SN3122,fits_header_comma_shift_repair
+ZT8309SN3122001,object,(2271),"(2051),(2126),(687),(606),(59),(1555),(2067),(2271)",fits_header_comma_shift_repair
+ZT8309SN3123001,cd_pla,(757),SN3123,fits_header_comma_shift_repair
+ZT8309SN3123001,object,(2034),"(1861),(1773),(512),(1035),(757),(1620),(2034)",fits_header_comma_shift_repair
+ZT8309SN3124001,cd_pla,(757),SN3124,fits_header_comma_shift_repair
+ZT8309SN3124001,object,(2034),"(1861),(1773),(512),(1035),(757),(1620),(2034)",fits_header_comma_shift_repair
+ZT8309SN3125001,cd_pla, (1840),SN3125,fits_header_comma_shift_repair
+ZT8309SN3125001,object,etc.,"(1578), (1218), (850), (1098), (1721), (1840),( 1338),etc.",fits_header_comma_shift_repair
+ZT8309SN3126001,cd_pla, (1840),SN3126,fits_header_comma_shift_repair
+ZT8309SN3126001,object,etc.,"(1578), (1218), (850), (1098), (1721), (1840),( 1338),etc.",fits_header_comma_shift_repair
+ZT8309SN3127001,cd_pla,(584),SN3127,fits_header_comma_shift_repair
+ZT8309SN3127001,object,(614),"(1095),(219),(2307),(584),(1110),(614)",fits_header_comma_shift_repair
+ZT8309SN3128001,cd_pla,(584),SN3128,fits_header_comma_shift_repair
+ZT8309SN3128001,object,(614),"(1095),(219),(2307),(584),(1110),(614)",fits_header_comma_shift_repair
+ZT8309SN3129001,cd_pla,(252),SN3129,fits_header_comma_shift_repair
+ZT8309SN3129001,object,(672),"(218),(368),(252),(102),(672)",fits_header_comma_shift_repair
+ZT8309SN3130001,cd_pla,(252),SN3130,fits_header_comma_shift_repair
+ZT8309SN3130001,object,(672),"(218),(368),(252),(102),(672)",fits_header_comma_shift_repair
+ZT8309SN3131001,cd_pla,(359),SN3131,fits_header_comma_shift_repair
+ZT8309SN3131001,object,(1544),"(1603),(2087),(725),(294),(359),(2073),(1544)",fits_header_comma_shift_repair
+ZT8309SN3132001,cd_pla,(359),SN3132,fits_header_comma_shift_repair
+ZT8309SN3132001,object,(1544),"(1603),(2087),(725),(294),(359),(2073),(1544)",fits_header_comma_shift_repair
+ZT8309SN3133001,cd_pla,(876),SN3133,fits_header_comma_shift_repair
+ZT8309SN3133001,object,(600) etc.,"(71),(317),(1147),(876),(901),(600) etc.",fits_header_comma_shift_repair
+ZT8309SN3134001,cd_pla,(876),SN3134,fits_header_comma_shift_repair
+ZT8309SN3134001,object,(600) etc.,"(71),(317),(1147),(876),(901),(600) etc.",fits_header_comma_shift_repair
+ZT8309SN3135001,cd_pla,(817),SN3135,fits_header_comma_shift_repair
+ZT8309SN3135001,object,(1366),"(1063),(196),(1460),(817),(2236),(1366)",fits_header_comma_shift_repair
+ZT8309SN3136001,cd_pla,(817),SN3136,fits_header_comma_shift_repair
+ZT8309SN3136001,object,(1366),"(1063),(116),(1460),(817),(2236),(1366)",fits_header_comma_shift_repair
+ZT8309SN3137001,cd_pla,2,SN3137,fits_header_comma_shift_repair
+ZT8309SN3137001,object,(1620) etc.,"track SN3124,(1620) etc.",fits_header_comma_shift_repair
+ZT8309SN3138001,cd_pla,1,SN3138,fits_header_comma_shift_repair
+ZT8309SN3138001,object,(1620) etc.,"track SN3124,(1620) etc.",fits_header_comma_shift_repair
+ZT8309SN3147001,cd_pla,(2054),SN3147,fits_header_comma_shift_repair
+ZT8309SN3147001,object,(1857),"1935oK,(460),(894),(2054),(2557),(1857)",fits_header_comma_shift_repair
+ZT8309SN3148001,cd_pla,(2054),SN3148,fits_header_comma_shift_repair
+ZT8309SN3148001,object,(1857),"1935oK,(460),(894),(2054),(2557),(1857)",fits_header_comma_shift_repair
+ZT8309SN3149001,cd_pla,(2586),SN3149,fits_header_comma_shift_repair
+ZT8309SN3149001,object,(33),"(190),(1608),(2592),(2586),(2559),(33)",fits_header_comma_shift_repair
+ZT8309SN3150001,cd_pla,(2586),SN3150,fits_header_comma_shift_repair
+ZT8309SN3150001,object,(33),"(190),(1608),(2592),(2586),(2559),(33)",fits_header_comma_shift_repair
+ZT8309SN3153001,cd_pla,1,SN3153,fits_header_comma_shift_repair
+ZT8309SN3153001,object,comet 1983c,"track SN31466,comet 1983c",fits_header_comma_shift_repair
+ZT8309SN3154001,cd_pla,3,SN3154,fits_header_comma_shift_repair
+ZT8309SN3154001,object,comet 1983c,"track SN31466,comet 1983c",fits_header_comma_shift_repair
+ZT8309SN3157001,cd_pla,(15),SN3157,fits_header_comma_shift_repair
+ZT8309SN3157001,object,(686) etc.,"(15),(188),(686) etc.",fits_header_comma_shift_repair
+ZT8309SN3158001,cd_pla,(15),SN3158,fits_header_comma_shift_repair
+ZT8309SN3158001,object,(686) etc.,"(15),(188),(686) etc.",fits_header_comma_shift_repair
+ZT8309SN3159001,cd_pla,(2051),SN3159,fits_header_comma_shift_repair
+ZT8309SN3159001,object,(59) etc.,"(2051),(606),(59) etc.",fits_header_comma_shift_repair
+ZT8309SN3160001,cd_pla,(2051),SN3160,fits_header_comma_shift_repair
+ZT8309SN3160001,object,(59) etc.,"(2051),(606),(59) etc.",fits_header_comma_shift_repair
+ZT8309SN3163001,cd_pla,1,SN3163,fits_header_comma_shift_repair
+ZT8309SN3163001,object,(289) etc.,"(1256),(289) etc.",fits_header_comma_shift_repair
+ZT8309SN3164001,cd_pla,1,SN3164,fits_header_comma_shift_repair
+ZT8309SN3164001,object,(289) etc.,"(1256),(289) etc.",fits_header_comma_shift_repair
+ZT8309SN3165001,cd_pla,(1332),SN3165,fits_header_comma_shift_repair
+ZT8309SN3165001,object,(515) etc.,"(1332),(688),(515) etc.",fits_header_comma_shift_repair
+ZT8309SN3166001,cd_pla,(1332),SN3166,fits_header_comma_shift_repair
+ZT8309SN3166001,object,(515) etc.,"(1332),(688),(515) etc.",fits_header_comma_shift_repair
+ZT8309SN3167001,cd_pla,1,SN3167,fits_header_comma_shift_repair
+ZT8309SN3167001,object,comet 1983c,"track SN31466,comet 1983c",fits_header_comma_shift_repair
+ZT8309SN3168001,cd_pla,1,SN3168,fits_header_comma_shift_repair
+ZT8309SN3168001,object,comet 1983c,"track SN31466,comet 1983c",fits_header_comma_shift_repair
+ZT8309SN3171001,cd_pla,(386),SN3171,fits_header_comma_shift_repair
+ZT8309SN3171001,object,(250) etc.,"(386),(201),(250) etc.",fits_header_comma_shift_repair
+ZT8309SN3172001,cd_pla,(386),SN3172,fits_header_comma_shift_repair
+ZT8309SN3172001,object,(250) etc.,"(386),(201),(250) etc.",fits_header_comma_shift_repair
+ZT8309SN3191001,cd_pla,1,SN3191,fits_header_comma_shift_repair
+ZT8309SN3191001,object, comet 1983d,"positioning, comet 1983d",fits_header_comma_shift_repair
+ZT8309SN3192001,cd_pla,1,SN3192,fits_header_comma_shift_repair
+ZT8309SN3192001,object, comet 1983d,"positioning, comet 1983d",fits_header_comma_shift_repair
+ZT8309SN3207001,cd_pla,(248),SN3207,fits_header_comma_shift_repair
+ZT8309SN3207001,object,(376),"(514),(1034),(123),(248),(227),(376)",fits_header_comma_shift_repair
+ZT8309SN3208001,cd_pla,(248),SN3208,fits_header_comma_shift_repair
+ZT8309SN3208001,object,(376),"(514),(1034),(123),(248),(227),(376)",fits_header_comma_shift_repair
+ZT8309SN3209001,cd_pla,(1207),SN3209,fits_header_comma_shift_repair
+ZT8309SN3209001,object,(637),"(184),(1561),(2177),(1008),(1207),(2264),(637)",fits_header_comma_shift_repair
+ZT8309SN3210001,cd_pla,(1207),SN3210,fits_header_comma_shift_repair
+ZT8309SN3210001,object,(637),"(184),(1561),(2177),(1008),(1207),(2264),(637)",fits_header_comma_shift_repair
+ZT8309SN3211001,cd_pla,(2042),SN3211,fits_header_comma_shift_repair
+ZT8309SN3211001,object,(1219),"(82),(2181),(2123),(2042),(20),(1219)",fits_header_comma_shift_repair
+ZT8309SN3212001,cd_pla,(2042),SN3212,fits_header_comma_shift_repair
+ZT8309SN3212001,object,(1219),"(82),(2181),(2123),(2042),(20),(1219)",fits_header_comma_shift_repair
+ZT8309SN3215001,cd_pla,(31),SN3215,fits_header_comma_shift_repair
+ZT8309SN3215001,object,(1109),"(177),(1383),(1692),(31),(215),(1109)",fits_header_comma_shift_repair
+ZT8309SN3216001,cd_pla,(31),SN3216,fits_header_comma_shift_repair
+ZT8309SN3216001,object,(1109),"(177),(1383),(1692),(31),(215),(1109)",fits_header_comma_shift_repair
+ZT8309SN3219001,cd_pla,( 223),SN3219,fits_header_comma_shift_repair
+ZT8309SN3219001,object, etc.,"(1183), (277), (1851), (80), (1990), (384),( 223), (2238), etc.",fits_header_comma_shift_repair
+ZT8309SN3220001,cd_pla,(2238),SN3220,fits_header_comma_shift_repair
+ZT8309SN3220001,object,etc.,"(1183),(277),(1851),(80),(1990),(384),(223),(2238),(2439),etc.",fits_header_comma_shift_repair
+ZT8309SN3221001,cd_pla,(2263),SN3221,fits_header_comma_shift_repair
+ZT8309SN3221001,object,(1594) etc.,"(2263),(2355),(1594) etc.",fits_header_comma_shift_repair
+ZT8309SN3222001,cd_pla,(2263),SN3222,fits_header_comma_shift_repair
+ZT8309SN3222001,object,(1594) etc.,"(2263),(2355),(1594) etc.",fits_header_comma_shift_repair
+ZT8309SN3223001,cd_pla,(1675),SN3223,fits_header_comma_shift_repair
+ZT8309SN3223001,object,(1072) etc.,"(1675),(2182),(1072) etc.",fits_header_comma_shift_repair
+ZT8309SN3224001,cd_pla,(1675),SN3224,fits_header_comma_shift_repair
+ZT8309SN3224001,object,(1072) etc.,"(1675),(2182),(1072) etc.",fits_header_comma_shift_repair
+ZT8309SN3225001,cd_pla,(961),SN3225,fits_header_comma_shift_repair
+ZT8309SN3225001,object,(2324) etc.,"(961),(615),(2324) etc.",fits_header_comma_shift_repair
+ZT8309SN3226001,cd_pla,(961),SN3226,fits_header_comma_shift_repair
+ZT8309SN3226001,object,(2324) etc.,"(961),(615),(2324) etc.",fits_header_comma_shift_repair
+ZT8309SN3227001,cd_pla,(965),SN3227,fits_header_comma_shift_repair
+ZT8309SN3227001,object,(1051) etc.,"(965),(1925),(1051) etc.",fits_header_comma_shift_repair
+ZT8309SN3228001,cd_pla,(965),SN3228,fits_header_comma_shift_repair
+ZT8309SN3228001,object,(1051) etc.,"(965),(1925),(1051) etc.",fits_header_comma_shift_repair
+ZT8309SN3231001,cd_pla,(1843),SN3231,fits_header_comma_shift_repair
+ZT8309SN3231001,object,(899),"(1959),(1641),(1184),(1264),(1843),(1243),(899)",fits_header_comma_shift_repair
+ZT8309SN3232001,cd_pla,(1843),SN3232,fits_header_comma_shift_repair
+ZT8309SN3232001,object,(899),"(1959),(1641),(1184),(1264),(1843),(1243),(899)",fits_header_comma_shift_repair
+ZT8309SN3235001,cd_pla,(1309),SN3235,fits_header_comma_shift_repair
+ZT8309SN3235001,object,(462),"(121),(621),(1309),(1601),(462)",fits_header_comma_shift_repair
+ZT8309SN3236001,cd_pla,(1309),SN3236,fits_header_comma_shift_repair
+ZT8309SN3236001,object,(462),"(121),(621),(1309),(1601),(462)",fits_header_comma_shift_repair
+ZT8309SN3237001,cd_pla,(912),SN3237,fits_header_comma_shift_repair
+ZT8309SN3237001,object,(1176),"(450),(1541),(550),(912),(1325),(1176)",fits_header_comma_shift_repair
+ZT8309SN3238001,cd_pla,(912),SN3238,fits_header_comma_shift_repair
+ZT8309SN3238001,object,(1176),"(450),(1541),(550),(912),(1325),(1176)",fits_header_comma_shift_repair
+ZT8309SN3239001,cd_pla,(1071),SN3239,fits_header_comma_shift_repair
+ZT8309SN3239001,object,etc.,"(2465),(167),(2366),(1650),(1382),(122),(1753),(1071),(1693),etc.",fits_header_comma_shift_repair
+ZT8309SN3240001,cd_pla,(1071),SN3240,fits_header_comma_shift_repair
+ZT8309SN3240001,object,etc.,"(2465),(167),(2366),(1650),(1382),(122),(1753),(1071),(1693),etc.",fits_header_comma_shift_repair
+ZT8309SN3245001,cd_pla,(2270),SN3245,fits_header_comma_shift_repair
+ZT8309SN3245001,object,(565),"(2016),(954),(1331),(2270),(1502),(565)",fits_header_comma_shift_repair
+ZT8309SN3246001,cd_pla,(2270),SN3246,fits_header_comma_shift_repair
+ZT8309SN3246001,object,(565),"(2016),(954),(1331),(2270),(1502),(565)",fits_header_comma_shift_repair
+ZT8309SN3251001,cd_pla,1,SN3251,fits_header_comma_shift_repair
+ZT8309SN3251001,object,9,"track SN32323,9",fits_header_comma_shift_repair
+ZT8309SN3252001,cd_pla,1,SN3252,fits_header_comma_shift_repair
+ZT8309SN3252001,object,9,"track SN32323,9",fits_header_comma_shift_repair
+ZT8309SN3255001,cd_pla,track SN32423,SN3255,fits_header_comma_shift_repair
+ZT8309SN3255001,object,9,"track SN32423,7,9",fits_header_comma_shift_repair
+ZT8309SN3256001,cd_pla,track SN32423,SN3256,fits_header_comma_shift_repair
+ZT8309SN3256001,object,9,"track SN32423,7,9",fits_header_comma_shift_repair
+ZT8309SN3261001,cd_pla,(143),SN3261,fits_header_comma_shift_repair
+ZT8309SN3261001,object,(1227),"(143),(795),(1227)",fits_header_comma_shift_repair
+ZT8309SN3262001,cd_pla,(143),SN3262,fits_header_comma_shift_repair
+ZT8309SN3262001,object,(1227),"(143),(795),(1227)",fits_header_comma_shift_repair
+ZT8309SN3263001,cd_pla,(674),SN3263,fits_header_comma_shift_repair
+ZT8309SN3263001,object,(100),"(920),(674),(1890),(100)",fits_header_comma_shift_repair
+ZT8309SN3264001,cd_pla,(674),SN3264,fits_header_comma_shift_repair
+ZT8309SN3264001,object,(100),"(920),(674),(1890),(100)",fits_header_comma_shift_repair
+ZT8309SN3265001,cd_pla,1,SN3265,fits_header_comma_shift_repair
+ZT8309SN3265001,object,(1153) etc.,"(797),(1153) etc.",fits_header_comma_shift_repair
+ZT8309SN3266001,cd_pla,1,SN3266,fits_header_comma_shift_repair
+ZT8309SN3266001,object,(1153) etc.,"(797),(1153) etc.",fits_header_comma_shift_repair
+ZT8309SN3267001,cd_pla,1,SN3267,fits_header_comma_shift_repair
+ZT8309SN3267001,object,(1793) etc.,"(1336),(1793) etc.",fits_header_comma_shift_repair
+ZT8309SN3268001,cd_pla,1,SN3268,fits_header_comma_shift_repair
+ZT8309SN3268001,object,(1793) etc.,"(1336),(1793) etc.",fits_header_comma_shift_repair
+ZT8309SN3275001,cd_pla,1,SN3275,fits_header_comma_shift_repair
+ZT8309SN3275001,object,(1100) etc.,"(1406),(1100) etc.",fits_header_comma_shift_repair
+ZT8309SN3276001,cd_pla,1,SN3276,fits_header_comma_shift_repair
+ZT8309SN3276001,object,(1100) etc.,"(1406),(1100) etc.",fits_header_comma_shift_repair
+ZT8309SN3281001,cd_pla,1,SN3281,fits_header_comma_shift_repair
+ZT8309SN3281001,object,(260) etc.,"(716),(260) etc.",fits_header_comma_shift_repair
+ZT8309SN3282001,cd_pla,1,SN3282,fits_header_comma_shift_repair
+ZT8309SN3282001,object,(260) etc.,"(716),(260) etc.",fits_header_comma_shift_repair
+ZT8309SN3283001,cd_pla,1,SN3283,fits_header_comma_shift_repair
+ZT8309SN3283001,object,(1904) etc.,"(1394),(1904) etc.",fits_header_comma_shift_repair
+ZT8309SN3284001,cd_pla,1,SN3284,fits_header_comma_shift_repair
+ZT8309SN3284001,object,(1904) etc.,"(1394),(1904) etc.",fits_header_comma_shift_repair
+ZT8309SN3291001,cd_pla,(259),SN3291,fits_header_comma_shift_repair
+ZT8309SN3291001,object,(461) etc.,"(259),(199),(461) etc.",fits_header_comma_shift_repair
+ZT8309SN3292001,cd_pla,(259),SN3292,fits_header_comma_shift_repair
+ZT8309SN3292001,object,(461) etc.,"(259),(199),(461) etc.",fits_header_comma_shift_repair
+ZT8309SN3299001,cd_pla,1,SN3299,fits_header_comma_shift_repair
+ZT8309SN3299001,object,(891) etc.,"(213),(891) etc.",fits_header_comma_shift_repair
+ZT8309SN3300001,cd_pla,1,SN3300,fits_header_comma_shift_repair
+ZT8309SN3300001,object,(891) etc.,"(213),(891) etc.",fits_header_comma_shift_repair
+ZT8309SN3301001,cd_pla,1,SN3301,fits_header_comma_shift_repair
+ZT8309SN3301001,object,(2222) etc.,"(1848),(2222) etc.",fits_header_comma_shift_repair
+ZT8309SN3302001,cd_pla,1,SN3302,fits_header_comma_shift_repair
+ZT8309SN3302001,object,(2222) etc.,"(1848),(2222) etc.",fits_header_comma_shift_repair
+ZT8309SN3329001,cd_pla,(528),SN3329,fits_header_comma_shift_repair
+ZT8309SN3329001,object,(1889),"(528),(1238),(1889)",fits_header_comma_shift_repair
+ZT8309SN3330001,cd_pla,(528),SN3330,fits_header_comma_shift_repair
+ZT8309SN3330001,object,(1889),"(528),(1238),(1889)",fits_header_comma_shift_repair
+ZT8309SN3331001,cd_pla,(2153),SN3331,fits_header_comma_shift_repair
+ZT8309SN3331001,object,(2556) etc.,"(2781),(1643),(1449),(2153),(92),(2556) etc.",fits_header_comma_shift_repair
+ZT8309SN3332001,cd_pla,(2153),SN3332,fits_header_comma_shift_repair
+ZT8309SN3332001,object,(2556) etc.,"(2781),(1643),(1449),(2153),(92),(2556) etc.",fits_header_comma_shift_repair
+ZT8309SN3333001,cd_pla,(1264),SN3333,fits_header_comma_shift_repair
+ZT8309SN3333001,object,(2169),"(1624),(1457),(2494),(1264),(2163),(2169)",fits_header_comma_shift_repair
+ZT8309SN3334001,cd_pla,(1264),SN3334,fits_header_comma_shift_repair
+ZT8309SN3334001,object,(2169),"(1624),(1457),(2494),(1264),(2163),(2169)",fits_header_comma_shift_repair
+ZT8309SN3335001,cd_pla,(1020),SN3335,fits_header_comma_shift_repair
+ZT8309SN3335001,object,(774),"(1365),(558),(1020),(168),(774)",fits_header_comma_shift_repair
+ZT8309SN3336001,cd_pla,(1020),SN3336,fits_header_comma_shift_repair
+ZT8309SN3336001,object,(774),"(1365),(558),(1020),(168),(774)",fits_header_comma_shift_repair
+ZT8309SN3337001,cd_pla,(35),SN3337,fits_header_comma_shift_repair
+ZT8309SN3337001,object,(776),"(1062),(711),(35),(1512),(776)",fits_header_comma_shift_repair
+ZT8309SN3338001,cd_pla,(35),SN3338,fits_header_comma_shift_repair
+ZT8309SN3338001,object,(776),"(1062),(711),(35),(1512),(776)",fits_header_comma_shift_repair
+ZT8309SN3339001,cd_pla,(976),SN3339,fits_header_comma_shift_repair
+ZT8309SN3339001,object,(4419),"(1732),(220),(976),(1845),(4419)",fits_header_comma_shift_repair
+ZT8309SN3340001,cd_pla,(976),SN3340,fits_header_comma_shift_repair
+ZT8309SN3340001,object,(4419),"(1732),(220),(976),(1845),(4419)",fits_header_comma_shift_repair
+ZT8409SN3345001,cd_pla,(1741),SN3345,fits_header_comma_shift_repair
+ZT8409SN3345001,object,(604) etc.,"(2779),(2412),(665),(1741),(126),(604) etc.",fits_header_comma_shift_repair
+ZT8409SN3346001,cd_pla,(1741),SN3346,fits_header_comma_shift_repair
+ZT8409SN3346001,object,(604) etc.,"(2779),(2412),(665),(1741),(126),(604) etc.",fits_header_comma_shift_repair
+ZT8409SN3347001,cd_pla,(1648),SN3347,fits_header_comma_shift_repair
+ZT8409SN3347001,object,(856) etc.,"(1130),(395),(1129),(1648),(352),(856) etc.",fits_header_comma_shift_repair
+ZT8409SN3348001,cd_pla,(1648),SN3348,fits_header_comma_shift_repair
+ZT8409SN3348001,object,(856) etc.,"(1130),(395),(1129),(1648),(352),(856) etc.",fits_header_comma_shift_repair
+ZT8409SN3351001,cd_pla,1,SN3351,fits_header_comma_shift_repair
+ZT8409SN3351001,object,(989) etc.,"(999),(989) etc.",fits_header_comma_shift_repair
+ZT8409SN3352001,cd_pla,1,SN3352,fits_header_comma_shift_repair
+ZT8409SN3352001,object,(989) etc.,"(999),(989) etc.",fits_header_comma_shift_repair
+ZT8409SN3353001,cd_pla,2,SN3353,fits_header_comma_shift_repair
+ZT8409SN3353001,object,(422) etc.,"(623),(422) etc.",fits_header_comma_shift_repair
+ZT8409SN3354001,cd_pla,1,SN3354,fits_header_comma_shift_repair
+ZT8409SN3354001,object,(422) etc.,"(623),(422) etc.",fits_header_comma_shift_repair
+ZT8409SN3355001,cd_pla,1,SN3355,fits_header_comma_shift_repair
+ZT8409SN3355001,object,(552) etc.,"(1362),(552) etc.",fits_header_comma_shift_repair
+ZT8409SN3356001,cd_pla,1,SN3356,fits_header_comma_shift_repair
+ZT8409SN3356001,object,(552) etc.,"(1362),(552) etc.",fits_header_comma_shift_repair
+ZT8409SN3361001,cd_pla,(138),SN3361,fits_header_comma_shift_repair
+ZT8409SN3361001,object,(861),"(566),(2383),(1687),(1348),(138),(1662),(861)",fits_header_comma_shift_repair
+ZT8409SN3362001,cd_pla,(138),SN3362,fits_header_comma_shift_repair
+ZT8409SN3362001,object,(861),"(566),(2383),(1687),(1348),(138),(1662),(861)",fits_header_comma_shift_repair
+ZT8409SN3363001,cd_pla,(2219),SN3363,fits_header_comma_shift_repair
+ZT8409SN3363001,object,(2157),"(93),(930),(942),(2219),(1088),(2157)",fits_header_comma_shift_repair
+ZT8409SN3364001,cd_pla,(2219),SN3364,fits_header_comma_shift_repair
+ZT8409SN3364001,object,(2157),"(93),(930),(942),(2219),(1088),(2157)",fits_header_comma_shift_repair
+ZT8409SN3367001,cd_pla,1,SN3367,fits_header_comma_shift_repair
+ZT8409SN3367001,object,(256) etc.,"(1114),(256) etc.",fits_header_comma_shift_repair
+ZT8409SN3368001,cd_pla,1,SN3368,fits_header_comma_shift_repair
+ZT8409SN3368001,object,(256) etc.,"(1114),(256) etc.",fits_header_comma_shift_repair
+ZT8409SN3371001,cd_pla,1,SN3371,fits_header_comma_shift_repair
+ZT8409SN3371001,object,(2464) etc.,"(324),(2464) etc.",fits_header_comma_shift_repair
+ZT8409SN3372001,cd_pla,1,SN3372,fits_header_comma_shift_repair
+ZT8409SN3372001,object,(2464) etc.,"(324),(2464) etc.",fits_header_comma_shift_repair
+ZT8409SN3377001,cd_pla,1,SN3377,fits_header_comma_shift_repair
+ZT8409SN3377001,object,(268) etc.,"(2057),(268) etc.",fits_header_comma_shift_repair
+ZT8409SN3378001,cd_pla,1,SN3378,fits_header_comma_shift_repair
+ZT8409SN3378001,object,(268) etc.,"(2057),(268) etc.",fits_header_comma_shift_repair
+ZT8409SN3379001,cd_pla,(791),SN3379,fits_header_comma_shift_repair
+ZT8409SN3379001,object,(770) etc.,"(791),(1056),(770) etc.",fits_header_comma_shift_repair
+ZT8409SN3380001,cd_pla,(791),SN3380,fits_header_comma_shift_repair
+ZT8409SN3380001,object,(770) etc.,"(791),(1056),(770) etc.",fits_header_comma_shift_repair
+ZT8409SN3381001,cd_pla,1,SN3381,fits_header_comma_shift_repair
+ZT8409SN3381001,object,(335) etc.,"(1585),(335) etc.",fits_header_comma_shift_repair
+ZT8409SN3382001,cd_pla,1,SN3382,fits_header_comma_shift_repair
+ZT8409SN3382001,object,(335) etc.,"(1585),(335) etc.",fits_header_comma_shift_repair
+ZT8409SN3387001,cd_pla,(1043),SN3387,fits_header_comma_shift_repair
+ZT8409SN3387001,object,(970),"(1585),(335),(1043),(1623),(970)",fits_header_comma_shift_repair
+ZT8409SN3388001,cd_pla,(1043),SN3388,fits_header_comma_shift_repair
+ZT8409SN3388001,object,(970),"(1585),(335),(1043),(1623),(970)",fits_header_comma_shift_repair
+ZT8409SN3389001,cd_pla,(349),SN3389,fits_header_comma_shift_repair
+ZT8409SN3389001,object,(530),"(166),(261),(349),(373),(530)",fits_header_comma_shift_repair
+ZT8409SN3390001,cd_pla,(349),SN3390,fits_header_comma_shift_repair
+ZT8409SN3390001,object,(530),"(166),(261),(349),(373),(530)",fits_header_comma_shift_repair
+ZT8409SN3399001,cd_pla,(125),SN3399,fits_header_comma_shift_repair
+ZT8409SN3399001,object,(379) etc.,"(1033),(19),(133),(1887),(125),(434),(379) etc.",fits_header_comma_shift_repair
+ZT8409SN3400001,cd_pla,(125),SN3400,fits_header_comma_shift_repair
+ZT8409SN3400001,object,(379) etc.,"(1033),(19),(133),(1887),(125),(434),(379) etc.",fits_header_comma_shift_repair
+ZT8409SN3419001,cd_pla,(333),SN3419,fits_header_comma_shift_repair
+ZT8409SN3419001,object,(1777) etc.,"(922),(1286),(333),(73),(1777) etc.",fits_header_comma_shift_repair
+ZT8409SN3420001,cd_pla,(333),SN3420,fits_header_comma_shift_repair
+ZT8409SN3420001,object,(1777) etc.,"(922),(1286),(333),(73),(1777) etc.",fits_header_comma_shift_repair
+ZT8409SN3423001,cd_pla,(2323),SN3423,fits_header_comma_shift_repair
+ZT8409SN3423001,object, (2411) etc.,"(489), (108),(733), (2391),(297),( 1443),(2323),(1878), (2411) etc.",fits_header_comma_shift_repair
+ZT8409SN3424001,cd_pla,(2323),SN3424,fits_header_comma_shift_repair
+ZT8409SN3424001,object, (2411) etc.,"(489), (108),(733), (2391),(297),( 1443),(2323),(1878), (2411) etc.",fits_header_comma_shift_repair
+ZT8409SN3425001,cd_pla,(927),SN3425,fits_header_comma_shift_repair
+ZT8409SN3425001,object,(1188) etc.,"(1135), (1268),(1495), (189),(927),( 645),(1188) etc.",fits_header_comma_shift_repair
+ZT8409SN3426001,cd_pla,(927),SN3426,fits_header_comma_shift_repair
+ZT8409SN3426001,object,(1188) etc.,"(1135), (1268),(1495), (189),(927),( 645),(1188) etc.",fits_header_comma_shift_repair
+ZT8409SN3427001,cd_pla, (119),SN3427,fits_header_comma_shift_repair
+ZT8409SN3427001,object,(2014),"(305), (119),(2348),(2014)",fits_header_comma_shift_repair
+ZT8409SN3428001,cd_pla, (119),SN3428,fits_header_comma_shift_repair
+ZT8409SN3428001,object,(2014),"(305), (119),(2348),(2014)",fits_header_comma_shift_repair
+ZT8409SN3431001,cd_pla,1,SN3431,fits_header_comma_shift_repair
+ZT8409SN3431001,object, Hydra,"Apollo object 1984KD, Hydra",fits_header_comma_shift_repair
+ZT8409SN3433001,cd_pla,(419),SN3433,fits_header_comma_shift_repair
+ZT8409SN3433001,object,(180) etc.,"(419),(312),(180) etc.",fits_header_comma_shift_repair
+ZT8409SN3434001,cd_pla,(419),SN3434,fits_header_comma_shift_repair
+ZT8409SN3434001,object,(180) etc.,"(419),(312),(180) etc.",fits_header_comma_shift_repair
+ZT8409SN3435001,cd_pla,(1635),SN3435,fits_header_comma_shift_repair
+ZT8409SN3435001,object,(508),"(1635),(276),(508)",fits_header_comma_shift_repair
+ZT8409SN3436001,cd_pla,(1635),SN3436,fits_header_comma_shift_repair
+ZT8409SN3436001,object,(508),"(1635),(276),(508)",fits_header_comma_shift_repair
+ZT8409SN3437001,cd_pla,(159),SN3437,fits_header_comma_shift_repair
+ZT8409SN3437001,object,(2308),"(159),(2195),(2308)",fits_header_comma_shift_repair
+ZT8409SN3438001,cd_pla,(159),SN3438,fits_header_comma_shift_repair
+ZT8409SN3438001,object,(2308),"(159),(2195),(2308)",fits_header_comma_shift_repair
+ZT8409SN3439001,cd_pla,(853),SN3439,fits_header_comma_shift_repair
+ZT8409SN3439001,object,(1567) etc.,"(853),(2633),(1567) etc.",fits_header_comma_shift_repair
+ZT8409SN3440001,cd_pla,(853),SN3440,fits_header_comma_shift_repair
+ZT8409SN3440001,object,(1567) etc.,"(853),(2633),(1567) etc.",fits_header_comma_shift_repair
+ZT8409SN3441001,cd_pla,(2883),SN3441,fits_header_comma_shift_repair
+ZT8409SN3441001,object,(321) etc.,"(2883),(1482),(321) etc.",fits_header_comma_shift_repair
+ZT8409SN3442001,cd_pla,(2883),SN3442,fits_header_comma_shift_repair
+ZT8409SN3442001,object,(321) etc.,"(2883),(1482),(321) etc.",fits_header_comma_shift_repair
+ZT8409SN3443001,cd_pla,(2194),SN3443,fits_header_comma_shift_repair
+ZT8409SN3443001,object,(1671) etc.,"(2194),(291),(1671) etc.",fits_header_comma_shift_repair
+ZT8409SN3444001,cd_pla,(2194),SN3444,fits_header_comma_shift_repair
+ZT8409SN3444001,object,(1671) etc.,"(2194),(291),(1671) etc.",fits_header_comma_shift_repair
+ZT8409SN3445001,cd_pla,(284),SN3445,fits_header_comma_shift_repair
+ZT8409SN3445001,object,(309) etc.,"(673),(284),(24),(309) etc.",fits_header_comma_shift_repair
+ZT8409SN3446001,cd_pla,(284),SN3446,fits_header_comma_shift_repair
+ZT8409SN3446001,object,(309) etc.,"(673),(284),(24),(309) etc.",fits_header_comma_shift_repair
+ZT8409SN3447001,cd_pla,(432),SN3447,fits_header_comma_shift_repair
+ZT8409SN3447001,object,(786),"(1070),(2127),(432),(754),(786)",fits_header_comma_shift_repair
+ZT8409SN3448001,cd_pla,(432),SN3448,fits_header_comma_shift_repair
+ZT8409SN3448001,object,(786),"(1070),(2127),(432),(754),(786)",fits_header_comma_shift_repair
+ZT8409SN3449001,cd_pla,(956),SN3449,fits_header_comma_shift_repair
+ZT8409SN3449001,object,(144) etc.,"(1352),(292),(540),(1236),(956),(735),(144) etc.",fits_header_comma_shift_repair
+ZT8409SN3450001,cd_pla,(956),SN3450,fits_header_comma_shift_repair
+ZT8409SN3450001,object,(144) etc.,"(1352),(292),(540),(1236),(956),(735),(144) etc.",fits_header_comma_shift_repair
+ZT8409SN3455001,cd_pla,(284),SN3455,fits_header_comma_shift_repair
+ZT8409SN3455001,object,(39) etc.,"reshoot SN3446,(284),(245),(39) etc.",fits_header_comma_shift_repair
+ZT8409SN3456001,cd_pla,(284),SN3456,fits_header_comma_shift_repair
+ZT8409SN3456001,object,(39) etc.,"reshoot SN3446,(284),(245),(39) etc.",fits_header_comma_shift_repair
+ZT8409SN3457001,cd_pla,(282),SN3457,fits_header_comma_shift_repair
+ZT8409SN3457001,object,(908) etc.,"(787),(282),(404),(908) etc.",fits_header_comma_shift_repair
+ZT8409SN3458001,cd_pla,(282),SN3458,fits_header_comma_shift_repair
+ZT8409SN3458001,object,(908) etc.,"(787),(282),(404),(908) etc.",fits_header_comma_shift_repair
+ZT8409SN3459001,cd_pla,(418),SN3459,fits_header_comma_shift_repair
+ZT8409SN3459001,object,(1496),"(882),(2239),(1199),(418),(2701),(1496)",fits_header_comma_shift_repair
+ZT8409SN3460001,cd_pla,(418),SN3460,fits_header_comma_shift_repair
+ZT8409SN3460001,object,(1496),"(882),(2239),(1199),(418),(2701),(1496)",fits_header_comma_shift_repair
+ZT8409SN3461001,cd_pla,(755),SN3461,fits_header_comma_shift_repair
+ZT8409SN3461001,object,(1328),"(1486),(851),(344),(755),(204),(1328)",fits_header_comma_shift_repair
+ZT8409SN3462001,cd_pla,(755),SN3462,fits_header_comma_shift_repair
+ZT8409SN3462001,object,(1328),"(1486),(851),(344),(755),(204),(1328)",fits_header_comma_shift_repair
+ZT8409SN3465001,cd_pla,(174),SN3465,fits_header_comma_shift_repair
+ZT8409SN3465001,object,(1002),"(174),(480),(1002)",fits_header_comma_shift_repair
+ZT8409SN3466001,cd_pla,(174),SN3466,fits_header_comma_shift_repair
+ZT8409SN3466001,object,(1002),"(174),(480),(1002)",fits_header_comma_shift_repair
+ZT8409SN3469001,cd_pla,(371),SN3469,fits_header_comma_shift_repair
+ZT8409SN3469001,object,(1086),"(1002),(371),(1426),(1086)",fits_header_comma_shift_repair
+ZT8409SN3470001,cd_pla,(371),SN3470,fits_header_comma_shift_repair
+ZT8409SN3470001,object,(1086),"(1002),(371),(1426),(1086)",fits_header_comma_shift_repair
+ZT8409SN3472001,cd_pla,(371),SN3472,fits_header_comma_shift_repair
+ZT8409SN3472001,object,(1086),"(1002),(371),(1426),(1086)",fits_header_comma_shift_repair
+ZT8409SN3491001,cd_pla,(497),SN3491,fits_header_comma_shift_repair
+ZT8409SN3491001,object,(815) etc.,"(497),(198),(815) etc.",fits_header_comma_shift_repair
+ZT8409SN3492001,cd_pla,(497),SN3492,fits_header_comma_shift_repair
+ZT8409SN3492001,object,(815) etc.,"(497),(198),(815) etc.",fits_header_comma_shift_repair
+ZT8409SN3493001,cd_pla,(405),SN3493,fits_header_comma_shift_repair
+ZT8409SN3493001,object,(7) etc.,"(405),(124),(7) etc.",fits_header_comma_shift_repair
+ZT8409SN3494001,cd_pla,(405),SN3494,fits_header_comma_shift_repair
+ZT8409SN3494001,object,(7) etc.,"(405),(124),(7) etc.",fits_header_comma_shift_repair
+ZT8409SN3499001,cd_pla,(607),SN3499,fits_header_comma_shift_repair
+ZT8409SN3499001,object,(544) etc.,"(607),(707),(544) etc.",fits_header_comma_shift_repair
+ZT8409SN3500001,cd_pla,(607),SN3500,fits_header_comma_shift_repair
+ZT8409SN3500001,object,(544) etc.,"(607),(707),(544) etc.",fits_header_comma_shift_repair
+ZT8409SN3501001,cd_pla,(2125),SN3501,fits_header_comma_shift_repair
+ZT8409SN3501001,object,(1824) etc.,"(2125),(858),(1824) etc.",fits_header_comma_shift_repair
+ZT8409SN3502001,cd_pla,(2125),SN3502,fits_header_comma_shift_repair
+ZT8409SN3502001,object,(1824) etc.,"(2125),(858),(1824) etc.",fits_header_comma_shift_repair
+ZT8409SN3503001,cd_pla,(1514),SN3503,fits_header_comma_shift_repair
+ZT8409SN3503001,object,(2264) etc.,"(1514),(2659),(2264) etc.",fits_header_comma_shift_repair
+ZT8409SN3504001,cd_pla,(1514),SN3504,fits_header_comma_shift_repair
+ZT8409SN3504001,object,(2264) etc.,"(1514),(2659),(2264) etc.",fits_header_comma_shift_repair
+ZT8409SN3505001,cd_pla,(2741),SN3505,fits_header_comma_shift_repair
+ZT8409SN3505001,object,(1734) etc.,"(2741),(824),(1734) etc.",fits_header_comma_shift_repair
+ZT8409SN3506001,cd_pla,(2741),SN3506,fits_header_comma_shift_repair
+ZT8409SN3506001,object,(1734) etc.,"(2741),(824),(1734) etc.",fits_header_comma_shift_repair
+ZT8409SN3509001,cd_pla,2,SN3509,fits_header_comma_shift_repair
+ZT8409SN3509001,object,(351) etc.,"(322),(351) etc.",fits_header_comma_shift_repair
+ZT8409SN3510001,cd_pla,2,SN3510,fits_header_comma_shift_repair
+ZT8409SN3510001,object,(351) etc.,"(322),(351) etc.",fits_header_comma_shift_repair
+ZT8409SN3511001,cd_pla,(2228),SN3511,fits_header_comma_shift_repair
+ZT8409SN3511001,object,(658) etc.,"(2228),(40),(658) etc.",fits_header_comma_shift_repair
+ZT8409SN3512001,cd_pla,(2228),SN3512,fits_header_comma_shift_repair
+ZT8409SN3512001,object,(658) etc.,"(2228),(40),(658) etc.",fits_header_comma_shift_repair
+ZT8409SN3513001,cd_pla,(1244),SN3513,fits_header_comma_shift_repair
+ZT8409SN3513001,object,(504) etc.,"(1244),(557),(504) etc.",fits_header_comma_shift_repair
+ZT8409SN3514001,cd_pla,(1244),SN3514,fits_header_comma_shift_repair
+ZT8409SN3514001,object,(504) etc.,"(1244),(557),(504) etc.",fits_header_comma_shift_repair
+ZT8509SN3522001,cd_pla,(2245),SN3522,fits_header_comma_shift_repair
+ZT8509SN3522001,object,(151) etc.,"(2245),(579),(151) etc.",fits_header_comma_shift_repair
+ZT8509SN3523001,cd_pla,(2460),SN3523,fits_header_comma_shift_repair
+ZT8509SN3523001,object,(888) etc.,"(2460),(1644),(888) etc.",fits_header_comma_shift_repair
+ZT8509SN3524001,cd_pla,(2460),SN3524,fits_header_comma_shift_repair
+ZT8509SN3524001,object,(888) etc.,"(2460),(1644),(888) etc.",fits_header_comma_shift_repair
+ZT8509SN3527001,cd_pla,2,SN3527,fits_header_comma_shift_repair
+ZT8509SN3527001,object,(1599) etc.,"(987),(1599) etc.",fits_header_comma_shift_repair
+ZT8509SN3528001,cd_pla,2,SN3528,fits_header_comma_shift_repair
+ZT8509SN3528001,object,(1599) etc.,"(987),(1599) etc.",fits_header_comma_shift_repair
+ZT8509SN3530001,cd_pla,2,SN3530,fits_header_comma_shift_repair
+ZT8509SN3530001,object,(376) etc.,"(1853),(376) etc.",fits_header_comma_shift_repair
+ZT8509SN3531001,cd_pla,2,SN3531,fits_header_comma_shift_repair
+ZT8509SN3531001,object,(488) etc.,"(984),(488) etc.",fits_header_comma_shift_repair
+ZT8509SN3532001,cd_pla,1,SN3532,fits_header_comma_shift_repair
+ZT8509SN3532001,object,(488) etc.,"(984),(488) etc.",fits_header_comma_shift_repair
+ZT8509SN3533001,cd_pla,3,SN3533,fits_header_comma_shift_repair
+ZT8509SN3533001,object,(277) etc.,"(215),(277) etc.",fits_header_comma_shift_repair
+ZT8509SN3534001,cd_pla,3,SN3534,fits_header_comma_shift_repair
+ZT8509SN3534001,object,(277) etc.,"(215),(277) etc.",fits_header_comma_shift_repair
+ZT8509SN3535001,cd_pla,3,SN3535,fits_header_comma_shift_repair
+ZT8509SN3535001,object,(2015) etc.,"(143),(2015) etc.",fits_header_comma_shift_repair
+ZT8509SN3536001,cd_pla,3,SN3536,fits_header_comma_shift_repair
+ZT8509SN3536001,object,(2015) etc.,"(143),(2015) etc.",fits_header_comma_shift_repair
+ZT8509SN3541001,cd_pla,2,SN3541,fits_header_comma_shift_repair
+ZT8509SN3541001,object,(2068) etc.,"(68),(2068) etc.",fits_header_comma_shift_repair
+ZT8509SN3542001,cd_pla,3,SN3542,fits_header_comma_shift_repair
+ZT8509SN3542001,object,(2068) etc.,"(68),(2068) etc.",fits_header_comma_shift_repair
+ZT8509SN3551001,cd_pla,(2015),SN3551,fits_header_comma_shift_repair
+ZT8509SN3551001,object,(385) etc.,"(340),(143),(1180),(2015),(1184),(385) etc.",fits_header_comma_shift_repair
+ZT8509SN3552001,cd_pla,(2015),SN3552,fits_header_comma_shift_repair
+ZT8509SN3552001,object,(385) etc.,"(340),(143),(1180),(2015),(1184),(385) etc.",fits_header_comma_shift_repair
+ZT8509SN3553001,cd_pla,(217),SN3553,fits_header_comma_shift_repair
+ZT8509SN3553001,object,(122) etc.,"(2647),(2709),(1324),(1422),(217),(244),(122) etc.",fits_header_comma_shift_repair
+ZT8509SN3554001,cd_pla,(217),SN3554,fits_header_comma_shift_repair
+ZT8509SN3554001,object,(122) etc.,"(2647),(2709),(1324),(1422),(217),(244),(122) etc.",fits_header_comma_shift_repair
+ZT8509SN3555001,cd_pla,(1633),SN3555,fits_header_comma_shift_repair
+ZT8509SN3555001,object,(231) etc.,"(167),(306),(1183),(1633),(140),(231) etc.",fits_header_comma_shift_repair
+ZT8509SN3556001,cd_pla,(1633),SN3556,fits_header_comma_shift_repair
+ZT8509SN3556001,object,(231) etc.,"(167),(306),(1183),(1633),(140),(231) etc.",fits_header_comma_shift_repair
+ZT8509SN3559001,cd_pla,(1148),SN3559,fits_header_comma_shift_repair
+ZT8509SN3559001,object,(1091) etc.,"(662),(1156),(621),(1148),(53),(1091) etc.",fits_header_comma_shift_repair
+ZT8509SN3560001,cd_pla,(1148),SN3560,fits_header_comma_shift_repair
+ZT8509SN3560001,object,(1091) etc.,"(662),(1156),(621),(1148),(53),(1091) etc.",fits_header_comma_shift_repair
+ZT8509SN3607001,cd_pla,(467),SN3607,fits_header_comma_shift_repair
+ZT8509SN3607001,object,(847) etc.,"(467),(153),(847) etc.",fits_header_comma_shift_repair
+ZT8509SN3608001,cd_pla,(467),SN3608,fits_header_comma_shift_repair
+ZT8509SN3608001,object,(847) etc.,"(467),(153),(847) etc.",fits_header_comma_shift_repair
+ZT8509SN3609001,cd_pla,(2486),SN3609,fits_header_comma_shift_repair
+ZT8509SN3609001,object,(94) etc.,"(2486),(2509),(94) etc.",fits_header_comma_shift_repair
+ZT8509SN3610001,cd_pla,(2486),SN3610,fits_header_comma_shift_repair
+ZT8509SN3610001,object,(94) etc.,"(2486),(2509),(94) etc.",fits_header_comma_shift_repair
+ZT8509SN3611001,cd_pla,1,SN3611,fits_header_comma_shift_repair
+ZT8509SN3611001,object,(10) etc.,"(2454),(10) etc.",fits_header_comma_shift_repair
+ZT8509SN3612001,cd_pla,2,SN3612,fits_header_comma_shift_repair
+ZT8509SN3612001,object,(10) etc.,"(2454),(10) etc.",fits_header_comma_shift_repair
+ZT8509SN3641001,cd_pla,(964),SN3641,fits_header_comma_shift_repair
+ZT8509SN3641001,object,(1500) etc.,"(964),(1835),(1500) etc.",fits_header_comma_shift_repair
+ZT8509SN3642001,cd_pla,(964),SN3642,fits_header_comma_shift_repair
+ZT8509SN3642001,object,(1500) etc.,"(964),(1835),(1500) etc.",fits_header_comma_shift_repair
+ZT8509SN3645001,cd_pla,(72),SN3645,fits_header_comma_shift_repair
+ZT8509SN3645001,object,(178) etc.,"(72),(2583),(178) etc.",fits_header_comma_shift_repair
+ZT8509SN3646001,cd_pla,(72),SN3646,fits_header_comma_shift_repair
+ZT8509SN3646001,object,(178) etc.,"(72),(2583),(178) etc.",fits_header_comma_shift_repair
+ZT8809SN4004001,cd_pla,(518),SN4004,fits_header_comma_shift_repair
+ZT8809SN4004001,object,(124) etc.,"(518),(1589),(124) etc.",fits_header_comma_shift_repair

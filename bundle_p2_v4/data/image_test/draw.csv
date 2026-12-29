@@ -1,0 +1,54 @@
+filename,group,rank,wanted,state
+BJ8603SD2800001,chosen for its date,0,8,tested
+BJ7904DA1884001,chosen for its date,1,8,tested
+BJ8104DA2862001,chosen for its date,2,8,tested
+BJ7704DA1318001,chosen for its date,3,8,tested
+BJ7904DA1885001,chosen for its date,4,8,tested
+BJ8104DA2861001,chosen for its date,5,8,tested
+BJ8303SD1782001,chosen for its date,6,8,tested
+BJ8603SD2776001,chosen for its date,7,8,tested
+ZT6111T2370001,"drawn, Purple Mountain",0,6,tested
+ZT6509SN187001,"drawn, Purple Mountain",1,6,tested
+ZT8409SN3434001,"drawn, Purple Mountain",2,6,tested
+ZT7909SN2351001,"drawn, Purple Mountain",3,6,tested
+ZT8409SN3474001,"drawn, Purple Mountain",4,6,tested
+ZT6509SN464001,"drawn, Purple Mountain",5,6,tested
+ZT6211T2964001,"drawn, Purple Mountain",6,6,"reserve, not needed"
+ZT7309SN1127001,"drawn, Purple Mountain",7,6,"reserve, not needed"
+ZT8509SN3610001,"drawn, Purple Mountain",8,6,"reserve, not needed"
+ZT7309SN1128001,"drawn, Purple Mountain",9,6,"reserve, not needed"
+ZT6211T2840001,"drawn, Purple Mountain",10,6,"reserve, not needed"
+ZT8509SN3522001,"drawn, Purple Mountain",11,6,"reserve, not needed"
+BJ7104DA855001,"drawn, Xinglong 40 cm",0,7,tested
+BJ8204DA3184001,"drawn, Xinglong 40 cm",1,7,tested
+BJ8104DA2635001,"drawn, Xinglong 40 cm",2,7,tested
+BJ8104DA2908001,"drawn, Xinglong 40 cm",3,7,tested
+BJ8304DA3718001,"drawn, Xinglong 40 cm",4,7,tested
+BJ8204DA3299001,"drawn, Xinglong 40 cm",5,7,tested
+BJ8104DA2741001,"drawn, Xinglong 40 cm",6,7,tested
+BJ8204DA3256001,"drawn, Xinglong 40 cm",7,7,"reserve, not needed"
+BJ8104DA2922001,"drawn, Xinglong 40 cm",8,7,"reserve, not needed"
+BJ8104DA2647001,"drawn, Xinglong 40 cm",9,7,"reserve, not needed"
+BJ8304DA3576001,"drawn, Xinglong 40 cm",10,7,"reserve, not needed"
+BJ8104DA2653001,"drawn, Xinglong 40 cm",11,7,"reserve, not needed"
+BJ8104DA3065001,"drawn, Xinglong 40 cm",12,7,"reserve, not needed"
+BJ8603SD2777001,"drawn, Xinglong 60/90 cm",0,10,tested
+BJ8303SD1883001,"drawn, Xinglong 60/90 cm",1,10,tested
+BJ8703SD2856001,"drawn, Xinglong 60/90 cm",2,10,tested
+BJ8603SD2784001,"drawn, Xinglong 60/90 cm",3,10,tested
+BJ8303SD1890001,"drawn, Xinglong 60/90 cm",4,10,star match failed
+BJ8303SP1321001,"drawn, Xinglong 60/90 cm",5,10,tested
+BJ8603SD2783001,"drawn, Xinglong 60/90 cm",6,10,tested
+BJ8503SD2386001,"drawn, Xinglong 60/90 cm",7,10,tested
+BJ7403SD306001,"drawn, Xinglong 60/90 cm",8,10,no star service gave a full list
+BJ7703SD371001,"drawn, Xinglong 60/90 cm",9,10,tested
+BJ8603SD2786001,"drawn, Xinglong 60/90 cm",10,10,"reserve, not needed"
+BJ8603SD2795001,"drawn, Xinglong 60/90 cm",11,10,"reserve, not needed"
+BJ8303SD1877001,"drawn, Xinglong 60/90 cm",12,10,"reserve, not needed"
+BJ8603SD2806001,"drawn, Xinglong 60/90 cm",13,10,"reserve, not needed"
+BJ8103SD1302001,"drawn, Xinglong 60/90 cm",14,10,"reserve, not needed"
+BJ8303SD1884001,"drawn, Xinglong 60/90 cm",15,10,"reserve, not needed"
+BJ8203SD1454001,record of another plate,0,4,tested
+BJ8203SD1455001,record of another plate,1,4,tested
+BJ7904DA2093001,record of another plate,2,4,tested
+BJ8504DA4138001,record of another plate,3,4,tested

@@ -1,0 +1,1952 @@
+{
+ "records": 15696,
+ "with_date_and_time": 13975,
+ "star_lists_measured": 13899,
+ "usable_for_the_refraction_clock": 10254,
+ "clock_decided": 13322,
+ "coverage": {
+  "populated_recorded_instant_ut": 13322,
+  "populated_start_ut_all": 13107,
+  "populated_start_ut_normal_decided": 13094,
+  "populated_start_ut_replaced_records": 13,
+  "populated_middle_ut_all": 13122,
+  "populated_both_start_and_middle_all": 13080,
+  "populated_both_start_and_middle_normal_decided": 13067,
+  "usable_start_ut": 13047,
+  "usable_middle_ut": 13063,
+  "batch_with_both_start_and_middle": 10716,
+  "batch_start_only_missing_duration": 17
+ },
+ "partition_exact": {
+  "batch_count": 10733,
+  "not_in_the_batch": {
+   "right_as_recorded": 2123,
+   "ut_midpoint_duration_unknown": 40,
+   "ut_midpoint_half_minute_tie": 28,
+   "event_open_start_or_middle_undecided": 186,
+   "clock_named_by_the_archive": 152,
+   "only_likely": 51,
+   "clock_known_but_date_open": 9,
+   "record_of_another_plate": 21,
+   "no_clock_decided": 632
+  },
+  "sum_check": 13975
+ },
+ "start_differs_by_more_than_half_a_minute": 10931,
+ "of_these": {
+  "named by the archive": 147,
+  "shown on the plate": 5306,
+  "by its series, plate agrees": 3185,
+  "by its series": 2242,
+  "only likely": 44,
+  "clock as above, date open": 7
+ },
+ "wrong_without_a_label": 10733,
+ "wrong_without_a_label_by_kind": {
+  "middle stored as start": {
+   "shown on the plate": 1778,
+   "by its series, plate agrees": 2671,
+   "by its series": 1439
+  },
+  "clock is not universal time": {
+   "shown on the plate": 3528,
+   "by its series, plate agrees": 514,
+   "by its series": 803
+  }
+ },
+ "clock_is_not_universal_time": 5046,
+ "middle_stored_as_start": 5920,
+ "middle_stored_as_start_duration_unknown": 41,
+ "middle_of_these_shown_by_a_published_position": 1769,
+ "plates_with_a_position_on_a_second_exposure": {
+  "middle_stored_as_start": 1329,
+  "of_these_without_another_proof": 1320
+ },
+ "universal_date_differs_from_recorded_date": 1407,
+ "right_as_recorded": 2123,
+ "status_right_literal": 2135,
+ "status_right_breakdown": {
+  "clock_known_but_date_open": 2,
+  "clock_named_by_the_archive": 3,
+  "only_likely": 7,
+  "right_as_recorded": 2123
+ },
+ "labelled_by_the_archive": 164,
+ "status_by_observatory": {
+  "Beijing (Xinglong / pre-1968)": {
+   "Beijing time": 3721,
+   "Beijing time, hour taken off by mistake": 11,
+   "Beijing time, read as UT although 12 hours too large": 6,
+   "Beijing time, summer time crossed midnight": 1,
+   "no clock fits the refraction, open": 75,
+   "no usable date and time in the archive": 1065,
+   "not decided": 59,
+   "record of another plate, copied": 6,
+   "record of another plate, exchanged": 14,
+   "right": 17,
+   "sidereal time": 5
+  },
+  "Purple Mountain": {
+   "Beijing time, middle stored as start, duration unknown": 1,
+   "Beijing time, start or middle not decided": 4,
+   "middle stored as start": 5894,
+   "middle stored as start, duration unknown": 41,
+   "no clock fits the refraction, open": 8,
+   "no usable date and time in the archive": 283,
+   "not decided": 59,
+   "recorded date is impossible, the envelope has another one": 1,
+   "recorded time is impossible": 8,
+   "refraction contradicts the clock of the telescope, open": 272,
+   "right": 1541,
+   "sidereal time, start or middle not decided": 2,
+   "universal time, start or middle not decided": 169
+  },
+  "Shanghai (Sheshan)": {
+   "Beijing time": 294,
+   "Beijing time, 12 for 0 hours": 12,
+   "Beijing time, evening hour without + 12": 128,
+   "no clock fits the refraction, open": 32,
+   "no usable date and time in the archive": 340,
+   "not decided": 53,
+   "record of another plate, exchanged": 4,
+   "recorded time is impossible": 5,
+   "right": 255,
+   "sidereal time": 408,
+   "sidereal time minus 8 hours": 8
+  },
+  "Yunnan": {
+   "Beijing time": 381,
+   "Beijing time, 12 for 0 hours": 1,
+   "no clock fits the refraction, open": 14,
+   "no usable date and time in the archive": 15,
+   "not decided": 28,
+   "right": 314,
+   "sidereal time": 2
+  },
+  "Qingdao": {
+   "Beijing time": 60,
+   "Beijing time, 12 for 0 hours, middle stored as start": 1,
+   "middle stored as start": 26,
+   "no clock fits the refraction, open": 7,
+   "no usable date and time in the archive": 15,
+   "not decided": 11,
+   "right": 8,
+   "universal time, start or middle not decided": 11
+  }
+ },
+ "confidence_of_the_decided_plates": {
+  "by its series": 2933,
+  "by its series, plate agrees": 3465,
+  "clock as above, date open": 9,
+  "named by the archive": 157,
+  "only likely": 52,
+  "shown on the plate": 6706
+ },
+ "shift_in_minutes": {
+  "Beijing (Xinglong / pre-1968), Beijing time": {
+   "plates": 3721,
+   "first": "1964-10-06",
+   "last": "1992-07-31",
+   "least_min": -480.0,
+   "median_min": -480.0,
+   "most_min": -480.0
+  },
+  "Beijing (Xinglong / pre-1968), Beijing time, hour taken off by mistake": {
+   "plates": 11,
+   "first": "1986-06-02",
+   "last": "1986-06-03",
+   "least_min": -432.5,
+   "median_min": -432.5,
+   "most_min": -432.5
+  },
+  "Beijing (Xinglong / pre-1968), Beijing time, read as UT although 12 hours too large": {
+   "plates": 6,
+   "first": "1986-05-03",
+   "last": "1986-05-03",
+   "least_min": -240.0,
+   "median_min": -240.0,
+   "most_min": -240.0
+  },
+  "Beijing (Xinglong / pre-1968), Beijing time, summer time crossed midnight": {
+   "plates": 1,
+   "first": "1986-06-05",
+   "last": "1986-06-05",
+   "least_min": -480.0,
+   "median_min": -480.0,
+   "most_min": -480.0
+  },
+  "Beijing (Xinglong / pre-1968), sidereal time": {
+   "plates": 5,
+   "first": "1964-10-07",
+   "last": "1986-12-06",
+   "least_min": -535.1,
+   "median_min": -140.7,
+   "most_min": 801.6
+  },
+  "Purple Mountain, middle stored as start": {
+   "plates": 5894,
+   "first": "1956-10-31",
+   "last": "1988-11-05",
+   "least_min": -67.5,
+   "median_min": -11.5,
+   "most_min": -0.5
+  },
+  "Qingdao, Beijing time": {
+   "plates": 60,
+   "first": "1983-05-16",
+   "last": "1997-01-02",
+   "least_min": -480.0,
+   "median_min": -480.0,
+   "most_min": -480.0
+  },
+  "Qingdao, Beijing time, 12 for 0 hours, middle stored as start": {
+   "plates": 1,
+   "first": "1961-01-21",
+   "last": "1961-01-21",
+   "least_min": 210.0,
+   "median_min": 210.0,
+   "most_min": 210.0
+  },
+  "Qingdao, middle stored as start": {
+   "plates": 26,
+   "first": "1960-10-18",
+   "last": "1985-10-23",
+   "least_min": -35.0,
+   "median_min": -20.0,
+   "most_min": -2.5
+  },
+  "Shanghai (Sheshan), Beijing time": {
+   "plates": 294,
+   "first": "1955-09-11",
+   "last": "1993-01-17",
+   "least_min": -480.0,
+   "median_min": -480.0,
+   "most_min": -480.0
+  },
+  "Shanghai (Sheshan), Beijing time, 12 for 0 hours": {
+   "plates": 12,
+   "first": "1956-03-14",
+   "last": "1989-11-23",
+   "least_min": 240.0,
+   "median_min": 240.0,
+   "most_min": 240.0
+  },
+  "Shanghai (Sheshan), Beijing time, evening hour without + 12": {
+   "plates": 128,
+   "first": "1917-06-09",
+   "last": "1989-12-02",
+   "least_min": 240.0,
+   "median_min": 240.0,
+   "most_min": 240.0
+  },
+  "Shanghai (Sheshan), sidereal time": {
+   "plates": 408,
+   "first": "1904-08-11",
+   "last": "1998-12-25",
+   "least_min": -816.8,
+   "median_min": 481.2,
+   "most_min": 1033.8
+  },
+  "Shanghai (Sheshan), sidereal time minus 8 hours": {
+   "plates": 8,
+   "first": "1990-11-12",
+   "last": "1990-11-14",
+   "least_min": -218.2,
+   "median_min": -214.4,
+   "most_min": -210.1
+  },
+  "Yunnan, Beijing time": {
+   "plates": 381,
+   "first": "1979-09-21",
+   "last": "1985-08-09",
+   "least_min": -480.0,
+   "median_min": -480.0,
+   "most_min": -480.0
+  },
+  "Yunnan, Beijing time, 12 for 0 hours": {
+   "plates": 1,
+   "first": "1984-08-22",
+   "last": "1984-08-22",
+   "least_min": 240.0,
+   "median_min": 240.0,
+   "most_min": 240.0
+  },
+  "Yunnan, sidereal time": {
+   "plates": 2,
+   "first": "1985-05-15",
+   "last": "1985-05-15",
+   "least_min": 95.2,
+   "median_min": 95.4,
+   "most_min": 95.6
+  }
+ },
+ "clock_votes": {
+  "Beijing (60/90 cm Schmidt)": {
+   "usable": 1730,
+   "expected": "BT",
+   "deciding": 1559,
+   "accept": 1497,
+   "accept_exactly_one": {
+    "BT": 1348,
+    "LST": 11,
+    "UT": 1
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 1497,
+    "UT": 1
+   }
+  },
+  "Beijing (40 cm astrograph)": {
+   "usable": 1710,
+   "expected": "BT",
+   "deciding": 1660,
+   "accept": 1587,
+   "accept_exactly_one": {
+    "BT": 1370,
+    "LST": 9,
+    "UT": 11
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 1587,
+    "UT": 25
+   }
+  },
+  "Purple Mountain": {
+   "usable": 4898,
+   "expected": "UT",
+   "deciding": 4486,
+   "accept": 4114,
+   "accept_exactly_one": {
+    "BT": 36,
+    "LST": 29,
+    "UT": 3981
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 40,
+    "UT": 4088
+   }
+  },
+  "Shanghai, V series 1962 to 1990": {
+   "usable": 242,
+   "expected": "UT",
+   "deciding": 241,
+   "accept": 227,
+   "accept_exactly_one": {
+    "BT": 4,
+    "UT": 210
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 4,
+    "UT": 227
+   }
+  },
+  "Shanghai, S series 1986 to 1991": {
+   "usable": 51,
+   "expected": "LST",
+   "deciding": 48,
+   "accept": 47,
+   "accept_exactly_one": {
+    "LST": 35
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 12
+   }
+  },
+  "Shanghai, G series 1960 to 1964": {
+   "usable": 158,
+   "expected": "BT",
+   "deciding": 155,
+   "accept": 149,
+   "accept_exactly_one": {
+    "BT": 148
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 149
+   }
+  },
+  "Shanghai, 1.56 m telescope": {
+   "usable": 73,
+   "expected": "LST",
+   "deciding": 73,
+   "accept": 67,
+   "accept_exactly_one": {
+    "BT": 4,
+    "LST": 56
+   },
+   "exactly_one_of_UT_and_BT": {
+    "BT": 15
+   }
+  }
+ },
+ "plates_with_a_label": {
+  "BJ": {
+   "agrees, all other clocks fail": 10,
+   "agrees, another one possible": 2,
+   "disagrees, one other clock fits": 2
+  },
+  "MT": {
+   "agrees, all other clocks fail": 1
+  },
+  "ST": {
+   "agrees, all other clocks fail": 93,
+   "agrees, another one possible": 28,
+   "disagrees, no single other clock": 9
+  },
+  "UT": {
+   "agrees, all other clocks fail": 5,
+   "disagrees, no single other clock": 2
+  }
+ },
+ "pre_1968_beijing_site_sensitivity": {
+  "pre_1968_entries": 216,
+  "pre_1968_timed": 44,
+  "pre_1968_refraction_usable": 32,
+  "scenarios": {
+   "xinglong_p091": {
+    "bt_accepted": 15,
+    "bt_rejected": 16,
+    "only_BT": 15,
+    "only_UT": 10
+   },
+   "shaho324_p091": {
+    "bt_accepted": 15,
+    "bt_rejected": 16,
+    "only_BT": 15,
+    "only_UT": 10
+   },
+   "shaho324_p100": {
+    "bt_accepted": 15,
+    "bt_rejected": 15,
+    "only_BT": 15,
+    "only_UT": 10
+   }
+  },
+  "key_plates": {
+   "DA30": {
+    "xinglong_p091": {
+     "chi2_BT": 2.2,
+     "chi2_UT": 9999.3
+    },
+    "shaho324_p091": {
+     "chi2_BT": 4.4,
+     "chi2_UT": 9999.0
+    },
+    "shaho324_p100": {
+     "chi2_BT": 1.4,
+     "chi2_UT": 9999.1
+    }
+   },
+   "DA31": {
+    "xinglong_p091": {
+     "chi2_BT": 0.4,
+     "chi2_UT": 9999.7
+    },
+    "shaho324_p091": {
+     "chi2_BT": 0.6,
+     "chi2_UT": 9999.8
+    },
+    "shaho324_p100": {
+     "chi2_BT": 0.4,
+     "chi2_UT": 9999.7
+    }
+   },
+   "DA33": {
+    "xinglong_p091": {
+     "chi2_BT": 0.4,
+     "chi2_UT": 10000.0
+    },
+    "shaho324_p091": {
+     "chi2_BT": 0.3,
+     "chi2_UT": 10000.0
+    },
+    "shaho324_p100": {
+     "chi2_BT": 0.3,
+     "chi2_UT": 10000.0
+    }
+   },
+   "DA35": {
+    "xinglong_p091": {
+     "chi2_BT": 0.2,
+     "chi2_UT": 10000.0
+    },
+    "shaho324_p091": {
+     "chi2_BT": 0.1,
+     "chi2_UT": 10000.0
+    },
+    "shaho324_p100": {
+     "chi2_BT": 0.2,
+     "chi2_UT": 10000.0
+    }
+   },
+   "DA39": {
+    "xinglong_p091": {
+     "chi2_BT": 16.1,
+     "chi2_UT": 9998.0
+    },
+    "shaho324_p091": {
+     "chi2_BT": 32.7,
+     "chi2_UT": 9998.3
+    },
+    "shaho324_p100": {
+     "chi2_BT": 12.4,
+     "chi2_UT": 9998.5
+    }
+   }
+  }
+ },
+ "start_or_middle_from_refraction": {
+  "Beijing (Xinglong / pre-1968), 40 cm astrograph": {
+   "plates": 1181,
+   "middle_minus_START_O_min": 7.8,
+   "error": 0.2,
+   "mean_half_exposure_min": 7.0,
+   "fraction": 1.12,
+   "fraction_error": 0.03,
+   "slope": 0.91,
+   "slope_error": 0.05
+  },
+  "Beijing (Xinglong / pre-1968), 60/90 cm Schmidt": {
+   "plates": 1244,
+   "middle_minus_START_O_min": 7.0,
+   "error": 0.3,
+   "mean_half_exposure_min": 6.4,
+   "fraction": 1.1,
+   "fraction_error": 0.05,
+   "slope": 0.93,
+   "slope_error": 0.06
+  },
+  "Purple Mountain, N from plate N604": {
+   "plates": 237,
+   "middle_minus_START_O_min": 6.8,
+   "error": 1.8,
+   "mean_half_exposure_min": 9.0,
+   "fraction": 0.76,
+   "fraction_error": 0.2,
+   "slope": 0.73,
+   "slope_error": 0.6
+  },
+  "Purple Mountain, N to plate N600": {
+   "plates": 168,
+   "middle_minus_START_O_min": 8.6,
+   "error": 1.9,
+   "mean_half_exposure_min": 9.3,
+   "fraction": 0.92,
+   "fraction_error": 0.2,
+   "slope": 1.53,
+   "slope_error": 0.64
+  },
+  "Purple Mountain, NO": {
+   "plates": 27,
+   "middle_minus_START_O_min": 5.6,
+   "error": 4.4,
+   "mean_half_exposure_min": 13.2,
+   "fraction": 0.42,
+   "fraction_error": 0.33,
+   "slope": 0.68,
+   "slope_error": 0.73
+  },
+  "Purple Mountain, SN, 1964 to 1986": {
+   "plates": 2101,
+   "middle_minus_START_O_min": 3.5,
+   "error": 0.2,
+   "mean_half_exposure_min": 18.4,
+   "fraction": 0.19,
+   "fraction_error": 0.01,
+   "slope": -0.11,
+   "slope_error": 0.02
+  },
+  "Purple Mountain, T from 2 April 1957": {
+   "plates": 578,
+   "middle_minus_START_O_min": -0.4,
+   "error": 0.5,
+   "mean_half_exposure_min": 9.9,
+   "fraction": -0.04,
+   "fraction_error": 0.05,
+   "slope": -0.23,
+   "slope_error": 0.2
+  },
+  "Purple Mountain, T to 6 January 1957": {
+   "plates": 192,
+   "middle_minus_START_O_min": 15.9,
+   "error": 1.6,
+   "mean_half_exposure_min": 9.9,
+   "fraction": 1.61,
+   "fraction_error": 0.16,
+   "slope": 2.49,
+   "slope_error": 1.07
+  },
+  "Purple Mountain, cluster series I to IV": {
+   "plates": 203,
+   "middle_minus_START_O_min": 6.8,
+   "error": 0.5,
+   "mean_half_exposure_min": 8.3,
+   "fraction": 0.83,
+   "fraction_error": 0.07,
+   "slope": 0.95,
+   "slope_error": 0.11
+  },
+  "Qingdao, H series 1960 and 1961": {
+   "plates": 10,
+   "middle_minus_START_O_min": 0.0,
+   "error": 3.8,
+   "mean_half_exposure_min": 28.5,
+   "fraction": 0.0,
+   "fraction_error": 0.13,
+   "slope": 0.21,
+   "slope_error": 0.96
+  },
+  "Qingdao, comets with the middle, 1973 and 1985": {
+   "plates": 10,
+   "middle_minus_START_O_min": 1.8,
+   "error": 2.0,
+   "mean_half_exposure_min": 5.9,
+   "fraction": 0.31,
+   "fraction_error": 0.33,
+   "slope": -0.26,
+   "slope_error": 0.31
+  },
+  "Qingdao, start, after 1970": {
+   "plates": 46,
+   "middle_minus_START_O_min": 10.0,
+   "error": 1.3,
+   "mean_half_exposure_min": 9.1,
+   "fraction": 1.1,
+   "fraction_error": 0.14,
+   "slope": 0.93,
+   "slope_error": 0.17
+  },
+  "Shanghai (Sheshan), Beijing time": {
+   "plates": 330,
+   "middle_minus_START_O_min": 24.7,
+   "error": 0.7,
+   "mean_half_exposure_min": 22.7,
+   "fraction": 1.09,
+   "fraction_error": 0.03,
+   "slope": 1.0,
+   "slope_error": 0.08
+  },
+  "Shanghai (Sheshan), sidereal time": {
+   "plates": 186,
+   "middle_minus_START_O_min": 15.7,
+   "error": 0.9,
+   "mean_half_exposure_min": 16.0,
+   "fraction": 0.98,
+   "fraction_error": 0.06,
+   "slope": 0.9,
+   "slope_error": 0.11
+  },
+  "Shanghai (Sheshan), universal time": {
+   "plates": 139,
+   "middle_minus_START_O_min": 12.0,
+   "error": 1.0,
+   "mean_half_exposure_min": 12.4,
+   "fraction": 0.97,
+   "fraction_error": 0.08,
+   "slope": 1.06,
+   "slope_error": 0.23
+  },
+  "Yunnan, Beijing time": {
+   "plates": 185,
+   "middle_minus_START_O_min": 13.7,
+   "error": 0.7,
+   "mean_half_exposure_min": 9.1,
+   "fraction": 1.51,
+   "fraction_error": 0.08,
+   "slope": 0.52,
+   "slope_error": 0.09
+  },
+  "Yunnan, universal time": {
+   "plates": 151,
+   "middle_minus_START_O_min": 7.1,
+   "error": 0.7,
+   "mean_half_exposure_min": 4.3,
+   "fraction": 1.65,
+   "fraction_error": 0.16,
+   "slope": 0.73,
+   "slope_error": 0.24
+  }
+ },
+ "start_or_middle_from_published_positions": {
+  "09": {
+   "START_is_middle": {
+    "plates": 487,
+    "positions_with_orbit": 1007,
+    "first": "1964-10-08",
+    "last": "1985-11-08",
+    "half_exposure": 15.0,
+    "median_time_error_min": 0.25,
+    "error": 0.19
+   },
+   "START_is_start": {
+    "plates": 18,
+    "positions_with_orbit": 30,
+    "first": "1964-12-03",
+    "last": "1985-12-01",
+    "half_exposure": 15.0,
+    "median_time_error_min": 0.26,
+    "error": 0.57
+   }
+  },
+  "10": {
+   "START_is_middle": {
+    "plates": 207,
+    "positions_with_orbit": 232,
+    "first": "1956-10-31",
+    "last": "1959-07-30",
+    "half_exposure": 10.0,
+    "median_time_error_min": -1.79,
+    "error": 0.4
+   },
+   "START_is_start": {
+    "plates": 162,
+    "positions_with_orbit": 166,
+    "first": "1954-10-19",
+    "last": "1956-10-31",
+    "half_exposure": 10.0,
+    "median_time_error_min": -2.2,
+    "error": 0.68
+   }
+  },
+  "11": {
+   "START_is_middle": {
+    "plates": 1054,
+    "positions_with_orbit": 1248,
+    "first": "1957-04-02",
+    "last": "1964-12-30",
+    "half_exposure": 10.0,
+    "median_time_error_min": -1.23,
+    "error": 0.18
+   },
+   "START_is_start": {
+    "plates": 358,
+    "positions_with_orbit": 186,
+    "first": "1949-12-27",
+    "last": "1957-11-13",
+    "half_exposure": 10.0,
+    "median_time_error_min": -1.8,
+    "error": 0.56
+   }
+  },
+  "most_chance_plates_with_the_clock_moved": {
+   "09": 75,
+   "10": 9,
+   "11": 27
+  },
+  "two_tubes_of_telescope_09": {
+   "middle": 938,
+   "start": 3,
+   "neither": 52
+  },
+  "second_exposures_on_telescope_09": {
+   "START_O_is_the_middle": {
+    "positions": 4243,
+    "plates": 1554,
+    "median_time_error_min": -0.46,
+    "error": 0.07
+   },
+   "START_O_is_the_start": {
+    "positions": 1,
+    "plates": 1,
+    "median_time_error_min": null,
+    "error": null
+   }
+  },
+  "two_fields_at_once_on_telescope_09": {
+   "all": {
+    "pairs": 658,
+    "overlap_if_start": 361,
+    "overlap_if_middle": 16
+   },
+   "both_without_a_position": {
+    "pairs": 73,
+    "overlap_if_start": 27,
+    "overlap_if_middle": 2
+   }
+  },
+  "comets_of_Qingdao_and_Xinglong_against_JPL_Horizons": {
+   "Beijing (station 324, Shaho), start, or end of the line": {
+    "positions": 3,
+    "median_time_error_min": 2.966,
+    "largest_time_error_min": 4.451,
+    "median_half_exposure_min": 30.0,
+    "by_plate": {
+     "DA33": 4.451,
+     "DA35": -2.918,
+     "DA39": 2.966
+    }
+   },
+   "Qingdao, middle": {
+    "positions": 11,
+    "median_time_error_min": 0.133,
+    "largest_time_error_min": 3.025,
+    "median_half_exposure_min": 7.5,
+    "by_plate": {
+     "73f-004": -0.196,
+     "73f-006": 0.843,
+     "73f-008": -1.056,
+     "73f-010": -0.358,
+     "73f-011": 0.951,
+     "73f-037": -0.505,
+     "Ha-12": -2.453,
+     "Ha-16": 0.133,
+     "Ha-17": 0.142,
+     "Ha-18": 3.025
+    }
+   }
+  }
+ },
+ "protocol3_by_year_summary": {
+  "total_telescope_years": 38,
+  "status_counts": {
+   "exception_low_ratio_or_residuals": 3,
+   "pass_plate_rule": 22,
+   "pass_plate_rule_assoc_exception": 1,
+   "pre_change_start_regime": 10,
+   "transition_year_mixed": 2
+  },
+  "numbered_object_check": {
+   "full_protocol3_field_test_status": "incomplete_delimited_to_mpc_linked_subset_plus_t1930_horizons_check",
+   "raw_parenthesized_tokens": {
+    "plates": 5948,
+    "pairs": 10681,
+    "mpc_linked_plates": 4068,
+    "mpc_linked_pairs": 6912,
+    "mpc_linked_associations": 6940,
+    "fully_linked_plates": 3115,
+    "partial_plates": 953,
+    "wholly_unlinked_plates": 1880,
+    "unlinked_pairs_total": 3769,
+    "unlinked_pairs_on_partial_plates": 1379,
+    "unlinked_pairs_on_wholly_unlinked_plates": 2390,
+    "max_oc_deg": 0.769024,
+    "max_oc_example": "ZT6111T2338001:(489)"
+   },
+   "confirmed_minor_planet_target": {
+    "plates": 5675,
+    "pairs": 10408,
+    "mpc_linked_plates": 4068,
+    "mpc_linked_pairs": 6912,
+    "mpc_linked_associations": 6940,
+    "fully_linked_plates": 3115,
+    "partial_plates": 953,
+    "wholly_unlinked_plates": 1607,
+    "unlinked_pairs_total": 3496,
+    "unlinked_pairs_on_partial_plates": 1379,
+    "unlinked_pairs_on_wholly_unlinked_plates": 2117,
+    "max_oc_deg": 0.769024,
+    "max_oc_example": "ZT6111T2338001:(489)"
+   },
+   "non_asteroid_field_annotation": {
+    "plates": 167,
+    "pairs": 167,
+    "mpc_linked_plates": 0,
+    "mpc_linked_pairs": 0,
+    "mpc_linked_associations": 0,
+    "fully_linked_plates": 0,
+    "partial_plates": 0,
+    "wholly_unlinked_plates": 167,
+    "unlinked_pairs_total": 167,
+    "unlinked_pairs_on_partial_plates": 0,
+    "unlinked_pairs_on_wholly_unlinked_plates": 167,
+    "max_oc_deg": null,
+    "max_oc_example": null
+   },
+   "ambiguous_parenthesized_token": {
+    "plates": 106,
+    "pairs": 106,
+    "mpc_linked_plates": 0,
+    "mpc_linked_pairs": 0,
+    "mpc_linked_associations": 0,
+    "fully_linked_plates": 0,
+    "partial_plates": 0,
+    "wholly_unlinked_plates": 106,
+    "unlinked_pairs_total": 106,
+    "unlinked_pairs_on_partial_plates": 0,
+    "unlinked_pairs_on_wholly_unlinked_plates": 106,
+    "max_oc_deg": null,
+    "max_oc_example": null
+   },
+   "linked_pairs_omitted_by_classification": 0,
+   "verified_horizons_field_exception": {
+    "filename": "ZT5711T1930001",
+    "contrast_filename": "ZT5911T1930001",
+    "field_corner_bound_deg": 3.894,
+    "separations_deg": {
+     "ZT5711T1930001_(171)": 67.76427,
+     "ZT5711T1930001_(598)": 69.05355,
+     "ZT5911T1930001_(171)": 0.91048,
+     "ZT5911T1930001_(598)": 0.78594
+    },
+    "flagged_identity_status": "target_field_mismatch"
+   }
+  }
+ },
+ "middle_on_plates_without_a_position_of_their_own": {
+  "telescope 09": {
+   "plates_with_a_position": 355,
+   "refraction_minus_START_O_min": 2.9,
+   "error": 0.5,
+   "other_plates": 1739,
+   "refraction_minus_START_O_of_the_others_min": 3.6,
+   "error_of_the_others": 0.2,
+   "difference_min": 0.7,
+   "error_of_the_difference": 0.5,
+   "difference_if_the_others_held_the_start_min": 18.9,
+   "start_excluded_by_sigma": 33.3
+  },
+  "telescope 10": {
+   "plates_with_a_position": 93,
+   "refraction_minus_START_O_min": 10.1,
+   "error": 2.9,
+   "other_plates": 144,
+   "refraction_minus_START_O_of_the_others_min": 5.6,
+   "error_of_the_others": 2.4,
+   "difference_min": -4.5,
+   "error_of_the_difference": 3.8,
+   "difference_if_the_others_held_the_start_min": 9.2,
+   "start_excluded_by_sigma": 3.6
+  },
+  "telescope 11": {
+   "plates_with_a_position": 236,
+   "refraction_minus_START_O_min": -1.0,
+   "error": 0.8,
+   "other_plates": 341,
+   "refraction_minus_START_O_of_the_others_min": 0.0,
+   "error_of_the_others": 0.6,
+   "difference_min": 0.9,
+   "error_of_the_difference": 1.0,
+   "difference_if_the_others_held_the_start_min": 9.6,
+   "start_excluded_by_sigma": 8.3
+  }
+ },
+ "middle_stored_as_start_by_telescope": {
+  "09": {
+   "plates": 2805,
+   "with_a_published_position": 494
+  },
+  "10": {
+   "plates": 514,
+   "with_a_published_position": 207
+  },
+  "11": {
+   "plates": 2574,
+   "with_a_published_position": 1054
+  },
+  "1500": {
+   "plates": 1,
+   "with_a_published_position": 0
+  }
+ },
+ "our_orbits_against_JPL_Horizons": {
+  "positions": 40,
+  "median_difference_arcsec": 0.87,
+  "largest_difference_arcsec": 8.76,
+  "published_times_1954_to_1985": {
+   "asked": 40,
+   "used": 40,
+   "median_time_error_min": -0.11,
+   "error": 0.76
+  },
+  "published_times_1950_to_1952": {
+   "asked": 60,
+   "used": 50,
+   "median_time_error_min": -1.54,
+   "error": 0.86
+  }
+ },
+ "refraction_on_plates_with_a_published_position": {
+  "telescope 09": {
+   "plates": 478,
+   "accepted": 447,
+   "rejected": 8
+  },
+  "telescope 10": {
+   "plates": 235,
+   "accepted": 157,
+   "rejected": 35
+  },
+  "telescope 11": {
+   "plates": 394,
+   "accepted": 278,
+   "rejected": 40
+  }
+ },
+ "motion_of_the_asteroids_in_half_an_exposure": {
+  "associations": 13724,
+  "median_arcsec_by_association": 8.73,
+  "p90_arcsec_by_association": 17.97,
+  "unique_mpc_lines": 7572,
+  "median_arcsec_by_unique_mpc_line": 10.53,
+  "p90_arcsec_by_unique_mpc_line": 14.99
+ },
+ "asteroid_test": {
+  "chosen for its date": {
+   "drawn": 8,
+   "tested": 8,
+   "reported": 5,
+   "found_within_20_min_of_the_pretest_middle": 4,
+   "found_within_20_min_of_the_middle_as_recorded": 0,
+   "recorded_time_untested_outside_window": 0,
+   "object_scan_matches_at_recorded_times_pm15": 0,
+   "object_scan_matches_at_pretest_times_pm15": 20
+  },
+  "drawn, Purple Mountain": {
+   "drawn": 6,
+   "tested": 6,
+   "reported": 6,
+   "found_within_20_min_of_the_pretest_middle": 6,
+   "found_within_20_min_of_the_middle_as_recorded": 3,
+   "recorded_time_untested_outside_window": 0,
+   "object_scan_matches_at_recorded_times_pm15": 33,
+   "object_scan_matches_at_pretest_times_pm15": 36
+  },
+  "drawn, Xinglong 40 cm": {
+   "drawn": 7,
+   "tested": 7,
+   "reported": 4,
+   "found_within_20_min_of_the_pretest_middle": 3,
+   "found_within_20_min_of_the_middle_as_recorded": 0,
+   "recorded_time_untested_outside_window": 0,
+   "object_scan_matches_at_recorded_times_pm15": 0,
+   "object_scan_matches_at_pretest_times_pm15": 16
+  },
+  "drawn, Xinglong 60/90 cm": {
+   "drawn": 10,
+   "tested": 8,
+   "reported": 6,
+   "found_within_20_min_of_the_pretest_middle": 6,
+   "found_within_20_min_of_the_middle_as_recorded": 0,
+   "recorded_time_untested_outside_window": 0,
+   "object_scan_matches_at_recorded_times_pm15": 0,
+   "object_scan_matches_at_pretest_times_pm15": 30
+  },
+  "record of another plate": {
+   "drawn": 4,
+   "tested": 4,
+   "reported": 1,
+   "found_within_20_min_of_the_pretest_middle": 1,
+   "found_within_20_min_of_the_middle_as_recorded": 0,
+   "recorded_time_untested_outside_window": 3,
+   "object_scan_matches_at_recorded_times_pm15": 0,
+   "object_scan_matches_at_pretest_times_pm15": 7
+  },
+  "ordinary_bj_23_breakdown": {
+   "recorded_ut_pm15": {
+    "scans": 23,
+    "object_scan_matches": 0,
+    "distinct_objects": 0,
+    "scans_with_matches": 0
+   },
+   "proposed_pretest_pm15": {
+    "scans": 23,
+    "object_scan_matches": 66,
+    "distinct_objects": 45,
+    "scans_with_matches": 18
+   },
+   "proposed_pretest_exact": {
+    "scans": 23,
+    "object_scan_matches": 65,
+    "distinct_objects": 44,
+    "scans_with_matches": 18
+   },
+   "excluding_shift_calibrators_pm15": {
+    "scans": 21,
+    "object_scan_matches": 56,
+    "distinct_objects": 44,
+    "scans_with_matches": 16
+   },
+   "excluding_june_2_3_1986_pm15": {
+    "scans": 19,
+    "object_scan_matches": 49,
+    "distinct_objects": 42,
+    "scans_with_matches": 14
+   },
+   "excluding_june_2_3_1986_exact": {
+    "scans": 19,
+    "object_scan_matches": 48,
+    "distinct_objects": 41,
+    "scans_with_matches": 14
+   },
+   "only_reporting_scans_pm15": {
+    "scans": 15,
+    "object_scan_matches": 59,
+    "distinct_objects": 38,
+    "scans_with_matches": 13
+   }
+  }
+ },
+ "scans_of_amendment_9": {
+  "lines": {
+   "drawn, short exposure": {
+    "scans": 4,
+    "scans_with_two_lines": 4,
+    "of_these_middle": 3,
+    "median_middle_after_START_O_min": 3.8,
+    "asteroids": 19,
+    "lines": 11,
+    "second_marks": 4,
+    "moved_places": 152,
+    "lines_at_moved_places": 1,
+    "second_marks_at_moved_places": 0
+   },
+   "used before": {
+    "scans": 5,
+    "scans_with_two_lines": 5,
+    "of_these_middle": 5,
+    "median_middle_after_START_O_min": -0.1,
+    "asteroids": 29,
+    "lines": 23,
+    "second_marks": 6,
+    "moved_places": 232,
+    "lines_at_moved_places": 0,
+    "second_marks_at_moved_places": 0
+   }
+  },
+  "median_of_the_drawn_scans_min": 3.8,
+  "best_minute": {
+   "N after the change": {
+    "plates": 3,
+    "fraction": 0.18,
+    "error": 0.17
+   },
+   "N before the change": {
+    "plates": 1,
+    "fraction": 0.74,
+    "error": 0.28
+   },
+   "T before the change": {
+    "plates": 3,
+    "fraction": 0.75,
+    "error": 0.31
+   }
+  },
+  "shutter": {
+   "T837": {
+    "filename": "ZT5511T837001",
+    "date": "1955-11-21",
+    "exposure_min": 20.0,
+    "asteroids": 3,
+    "middle_after_START_O_min": 13,
+    "error_min": 1.0,
+    "ln_l": 29.4,
+    "ln_l_middle_minus_start": -16.4,
+    "ln_l_with_minus_without_second_exposure": -5.1,
+    "ln_l_on_paths_beside": "3.4 7.3 4.6 1.8"
+   },
+   "T848": {
+    "filename": "ZT5511T848001",
+    "date": "1955-12-02",
+    "exposure_min": 20.0,
+    "asteroids": 4,
+    "middle_after_START_O_min": 13,
+    "error_min": 2.5,
+    "ln_l": 14.9,
+    "ln_l_middle_minus_start": -5.1,
+    "ln_l_with_minus_without_second_exposure": -2.8,
+    "ln_l_on_paths_beside": "7.2 7.5 4.0 5.2"
+   },
+   "T872": {
+    "filename": "ZT5611T872001",
+    "date": "1956-02-14",
+    "exposure_min": 20.0,
+    "asteroids": 3,
+    "middle_after_START_O_min": 11,
+    "error_min": 1.0,
+    "ln_l": 29.9,
+    "ln_l_middle_minus_start": -11.4,
+    "ln_l_with_minus_without_second_exposure": -8.0,
+    "ln_l_on_paths_beside": "3.1 7.1 15.3 2.8"
+   },
+   "T1280": {
+    "filename": "ZT5711T1280001",
+    "date": "1957-10-31",
+    "exposure_min": 20.333333333333332,
+    "asteroids": 3,
+    "middle_after_START_O_min": 2,
+    "error_min": 1.5,
+    "ln_l": 29.0,
+    "ln_l_middle_minus_start": 8.4,
+    "ln_l_with_minus_without_second_exposure": -18.4,
+    "ln_l_on_paths_beside": "4.1 10.8 8.7 4.9"
+   },
+   "T1525": {
+    "filename": "ZT5811T1525001",
+    "date": "1958-11-05",
+    "exposure_min": 20.0,
+    "asteroids": 4,
+    "middle_after_START_O_min": 4,
+    "error_min": 0.5,
+    "ln_l": 50.5,
+    "ln_l_middle_minus_start": 6.0,
+    "ln_l_with_minus_without_second_exposure": -32.3,
+    "ln_l_on_paths_beside": "6.7 6.5 10.8 6.3"
+   },
+   "T2249": {
+    "filename": "ZT6011T2249001",
+    "date": "1960-11-17",
+    "exposure_min": 20.0,
+    "asteroids": 4,
+    "middle_after_START_O_min": 2,
+    "error_min": 2.0,
+    "ln_l": 17.8,
+    "ln_l_middle_minus_start": 2.3,
+    "ln_l_with_minus_without_second_exposure": -5.8,
+    "ln_l_on_paths_beside": "9.8 24.1 12.3 10.5"
+   },
+   "SN0595": {
+    "filename": "ZT6609SN595001",
+    "date": "1966-02-14",
+    "exposure_min": 30.0,
+    "asteroids": 9,
+    "middle_after_START_O_min": 0,
+    "error_min": 1.0,
+    "ln_l": 103.3,
+    "ln_l_middle_minus_start": 86.7,
+    "ln_l_with_minus_without_second_exposure": 49.7,
+    "ln_l_on_paths_beside": "4.9 6.8 9.4 7.3"
+   },
+   "SN1034": {
+    "filename": "ZT7209SN1034001",
+    "date": "1972-11-28",
+    "exposure_min": 40.0,
+    "asteroids": 4,
+    "middle_after_START_O_min": -1,
+    "error_min": 1.0,
+    "ln_l": 83.1,
+    "ln_l_middle_minus_start": 78.3,
+    "ln_l_with_minus_without_second_exposure": 44.4,
+    "ln_l_on_paths_beside": "4.1 7.0 4.7 3.2"
+   },
+   "SN2339": {
+    "filename": "ZT7909SN2339001",
+    "date": "1979-10-10",
+    "exposure_min": 60.0,
+    "asteroids": 4,
+    "middle_after_START_O_min": 6,
+    "error_min": 1.0,
+    "ln_l": 67.6,
+    "ln_l_middle_minus_start": 56.4,
+    "ln_l_with_minus_without_second_exposure": -24.9,
+    "ln_l_on_paths_beside": "1.5 2.6 2.3 4.8"
+   },
+   "SN2893": {
+    "filename": "ZT8109SN2893001",
+    "date": "1981-12-21",
+    "exposure_min": 60.0,
+    "asteroids": 5,
+    "middle_after_START_O_min": 1,
+    "error_min": 1.0,
+    "ln_l": 82.8,
+    "ln_l_middle_minus_start": 76.2,
+    "ln_l_with_minus_without_second_exposure": -29.1,
+    "ln_l_on_paths_beside": "2.2 4.1 1.0 5.8"
+   },
+   "SN3096": {
+    "filename": "ZT8209SN3096001",
+    "date": "1982-12-19",
+    "exposure_min": 30.0,
+    "asteroids": 6,
+    "middle_after_START_O_min": 0,
+    "error_min": 0.5,
+    "ln_l": 50.8,
+    "ln_l_middle_minus_start": 39.7,
+    "ln_l_with_minus_without_second_exposure": 20.9,
+    "ln_l_on_paths_beside": "7.1 3.1 6.4 13.2"
+   },
+   "SN3474": {
+    "filename": "ZT8409SN3474001",
+    "date": "1984-10-30",
+    "exposure_min": 30.0,
+    "asteroids": 6,
+    "middle_after_START_O_min": 1,
+    "error_min": 0.5,
+    "ln_l": 132.0,
+    "ln_l_middle_minus_start": 118.8,
+    "ln_l_with_minus_without_second_exposure": 69.2,
+    "ln_l_on_paths_beside": "5.6 5.0 5.2 4.0"
+   }
+  }
+ },
+ "pulsating_stars": {
+  "Xinglong": {
+   "stars": 206,
+   "points": 6645,
+   "best_shift_min": -499.5,
+   "error_min": 9.8,
+   "ln_l_over_universal_time": 205.0,
+   "ln_l_over_beijing_time": 2.0,
+   "ln_l_over_the_mean": 125.5,
+   "most_with_exchanged_brightnesses": 29.4,
+   "trials": 10
+  },
+  "Purple Mountain": {
+   "stars": 97,
+   "points": 1267,
+   "best_shift_min": 27.6,
+   "error_min": 23.6,
+   "ln_l_over_universal_time": 0.6,
+   "ln_l_over_beijing_time": 48.7,
+   "ln_l_over_the_mean": 34.1,
+   "most_with_exchanged_brightnesses": 17.7,
+   "trials": 10
+  },
+  "published_light_curves": {
+   "stars": 29,
+   "points": 665,
+   "sum_of_ln_l_corrected_minus_published": 169.0,
+   "stars_for_which_the_corrected_times_are_better": 26,
+   "stars_with_a_clear_answer": 24,
+   "of_these_for_the_corrected_times": 22
+  }
+ },
+ "photometric_release": {
+  "plates_in_photometric_index": 15680,
+  "exact_filename_stem_join": {
+   "common_with_15696_image_inventory": 15679,
+   "image_only_without_photometry": 17,
+   "photometry_only_exact_stem": [
+    "BJ8703SD2899001"
+   ],
+   "of_these_with_a_decided_clock": 13306,
+   "in_repaired_batch": 10718
+  },
+  "exposure_level_join_with_demonstrated_sd2899_alias": {
+   "common_exposures": 15680,
+   "image_only_without_photometry": 16,
+   "photometry_only": [],
+   "of_these_with_a_decided_clock": 13307,
+   "in_repaired_batch": 10719,
+   "demonstrated_aliases": {
+    "BJ8703SD2899001": "BJ87003SD2899001"
+   },
+   "alias_matched_sources": 12114,
+   "global_zero_stripping_applied": false
+  },
+  "light_curve_points_compared": 14879,
+  "of_these_with_date_and_time_copied_unchanged": 14879
+ },
+ "night_of_2_June_1986": {
+  "shift_from_refraction_min": 48.2,
+  "error": 6.0,
+  "plates": 11,
+  "shift_from_asteroids_min": 47.5,
+  "plates_with_asteroids": 2
+ },
+ "twin_plates": {
+  "one_date": 119,
+  "two_dates": 10
+ },
+ "dates_moved": {
+  "Beijing (Xinglong / pre-1968), asteroids on the scan": 1,
+  "Beijing (Xinglong / pre-1968), night read on the envelope": 1,
+  "Beijing (Xinglong / pre-1968), order of the plate numbers": 18,
+  "Beijing (Xinglong / pre-1968), summer time crossed midnight": 1,
+  "Beijing (Xinglong / pre-1968), twin plate": 8,
+  "Shanghai (Sheshan), order of the plate numbers": 3,
+  "Yunnan, night read on the envelope": 2,
+  "Yunnan, order of the plate numbers": 8
+ },
+ "star_years": {
+  "usable": 15591,
+  "agree": 15558,
+  "flagged": 26,
+  "of_these_with_the_record_of_another_plate": 13
+ },
+ "records_of_other_plates": {
+  "total": 24,
+  "by_kind": {
+   "copied": 6,
+   "exchanged, seen in the star colours": 10,
+   "exchanged, seen in the star motions": 8
+  },
+  "supplying_replacement_start_ut": 13
+ },
+ "filters": {
+  "plates_with_a_class_and_a_colour_term": 1880,
+  "classes": {
+   "blue": {
+    "plates": 1278,
+    "median": 1.16,
+    "middle_90_per_cent": [
+     1.01,
+     1.39
+    ],
+    "record_wrong": 34
+   },
+   "yellow": {
+    "plates": 384,
+    "median": 0.36,
+    "middle_90_per_cent": [
+     0.2,
+     0.54
+    ],
+    "record_wrong": 7
+   },
+   "ultraviolet": {
+    "plates": 218,
+    "median": 2.45,
+    "middle_90_per_cent": [
+     1.39,
+     2.77
+    ],
+    "record_wrong": 9
+   }
+  },
+  "record_called_wrong_by_the_whole_plate": 52,
+  "all_four_quarters_agree": 50,
+  "groups": {
+   "quarters disagree, no claim": {
+    "plates": 2,
+    "first": "1982-03-17 22:06:30",
+    "last": "1985-05-20 21:36:50",
+    "least_k": 0.78,
+    "most_k": 0.81
+   },
+   "record of another plate": {
+    "plates": 13,
+    "first": "1979-08-25 00:14:00",
+    "last": "1986-12-26 02:31:56",
+    "least_k": 0.27,
+    "most_k": 2.78
+   },
+   "single plate": {
+    "plates": 15,
+    "first": "1980-07-15 01:38:30",
+    "last": "1990-08-24 20:09:00",
+    "least_k": 0.07,
+    "most_k": 2.43
+   },
+   "stretch of the night 1980-09-11/12": {
+    "plates": 10,
+    "first": "1980-09-11 23:05:50",
+    "last": "1980-09-12 02:19:03",
+    "least_k": 0.65,
+    "most_k": 0.73
+   },
+   "stretch of the night 1983-01-21/22": {
+    "plates": 12,
+    "first": "1983-01-21 22:50:00",
+    "last": "1983-01-22 02:59:30",
+    "least_k": 0.58,
+    "most_k": 0.66
+   }
+  }
+ },
+ "plates_after_midnight": {
+  "envelopes_drawn": 54,
+  "date_of_the_evening": 2,
+  "per_cent": 3.7,
+  "per_cent_95": [
+   0.5,
+   12.7
+  ],
+  "plates_with_beijing_time_after_midnight": 1499,
+  "night_not_checked": 1397
+ },
+ "predictions": [
+  {
+   "protocol": "1, 1",
+   "design": "prospective",
+   "prediction": "at least 95 of 100 plates agree with their recorded year",
+   "found": "15558 of 15591 (99.8 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "1, 2",
+   "design": "prospective",
+   "prediction": "plates whose file name and date disagree in the year contain at least 20 real errors, and star motions decide where they differ by 2 years or more",
+   "found": "only 6 of 90 conflicts differ by >=2 years with err < 0.5 yr (4 fit date, 2 file name); selected subset cannot test >=20 total errors",
+   "result": "not tested"
+  },
+  {
+   "protocol": "1, 3",
+   "design": "prospective",
+   "prediction": "fewer than 1 in 100 flagged plates with formal error below 0.3 years turn out right on the envelope",
+   "found": "3 of 7 with err < 0.3 yr repeat recorded date (5 of 10 across all errors; an envelope repeating an error does not vindicate the plate)",
+   "result": "missed"
+  },
+  {
+   "protocol": "2, D1",
+   "design": "prospective",
+   "prediction": "Beijing (60/90 cm Schmidt): at least 95 per cent of the deciding plates accept BT",
+   "found": "1497 of 1559 (96.0 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D1",
+   "design": "prospective",
+   "prediction": "Beijing (60/90 cm Schmidt): of the plates that accept exactly one of UT and BT at least 90 per cent accept BT",
+   "found": "1497 of 1498 (99.9 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D1",
+   "design": "prospective",
+   "prediction": "Beijing (40 cm astrograph): at least 95 per cent of the deciding plates accept BT",
+   "found": "1587 of 1660 (95.6 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D1",
+   "design": "prospective",
+   "prediction": "Beijing (40 cm astrograph): of the plates that accept exactly one of UT and BT at least 90 per cent accept BT",
+   "found": "1587 of 1612 (98.4 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D2",
+   "design": "prospective",
+   "prediction": "Purple Mountain: at least 95 per cent of the deciding plates accept UT",
+   "found": "4114 of 4486 (91.7 per cent)",
+   "result": "missed"
+  },
+  {
+   "protocol": "2, D2",
+   "design": "prospective",
+   "prediction": "Purple Mountain: of the plates that accept exactly one of UT and BT at least 90 per cent accept UT",
+   "found": "4088 of 4128 (99.0 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D3",
+   "design": "prospective",
+   "prediction": "the Beijing/Xinglong plates that the Sun had put into UT: all usable ones accept UT, none accepts only BT",
+   "found": "19 of 22 (86.4 per cent) accept UT, 0 accept BT and not UT",
+   "result": "missed"
+  },
+  {
+   "protocol": "2, D4",
+   "design": "prospective",
+   "prediction": "Shanghai, V series 1962 to 1990 (held out from dev_list): at least 90 per cent of the plates that accept exactly one clock accept UT",
+   "found": "163 of 165 (98.8 per cent) held-out (210 of 214 incl. dev_list)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D4",
+   "design": "prospective",
+   "prediction": "Shanghai, S series 1986 to 1991 (held out from dev_list): at least 90 per cent of the plates that accept exactly one clock accept LST",
+   "found": "27 of 27 (100.0 per cent) held-out (35 of 35 incl. dev_list)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D4",
+   "design": "prospective",
+   "prediction": "Shanghai, 1.56 m telescope (held out from dev_list): at least 90 per cent of the plates that accept exactly one clock accept LST",
+   "found": "40 of 44 (90.9 per cent) held-out (56 of 60 incl. dev_list)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, D4",
+   "design": "prospective",
+   "prediction": "Shanghai, G series 1960 to 1964 (held out from dev_list): at least 90 per cent of the plates that accept exactly one clock accept BT",
+   "found": "118 of 118 (100.0 per cent) held-out (148 of 148 incl. dev_list)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, F",
+   "design": "prospective",
+   "prediction": "drawn Xinglong plates that report: at least 80 per cent within 20 minutes of the pretest corrected time",
+   "found": "9 of 10 (90.0 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, F",
+   "design": "prospective",
+   "prediction": "none of them gives the recorded time read as UT",
+   "found": "0 of 10",
+   "result": "held"
+  },
+  {
+   "protocol": "2, F",
+   "design": "prospective",
+   "prediction": "the control plates of Purple Mountain that report give the recorded time",
+   "found": "6 of 6 (100.0 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "2, F",
+   "design": "prospective",
+   "prediction": "the same for drawn plates of Shanghai",
+   "found": "no plate of Shanghai is large enough for the draw",
+   "result": "not tested"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 09 (two 40 cm tubes), START is middle: median time error within 1 minute of zero",
+   "found": "+0.25 +- 0.19 min",
+   "result": "held"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 09: the time error is nearer to 0 than to half the exposure by more than 5 errors",
+   "found": "+0.25 against 15 min",
+   "result": "held"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 09 (two 40 cm tubes), START is start: median time error within 1 minute of zero",
+   "found": "+0.26 +- 0.57 min",
+   "result": "held"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 10 (N series), START is middle: median time error within 1 minute of zero",
+   "found": "-1.79 +- 0.40 min",
+   "result": "missed"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 10: the time error is nearer to 0 than to half the exposure by more than 5 errors",
+   "found": "-1.79 against 10 min",
+   "result": "held"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 10 (N series), START is start: median time error within 1 minute of zero",
+   "found": "-2.20 +- 0.68 min",
+   "result": "missed"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 11 (T series), START is middle: median time error within 1 minute of zero",
+   "found": "-1.23 +- 0.18 min",
+   "result": "missed"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 11: the time error is nearer to 0 than to half the exposure by more than 5 errors",
+   "found": "-1.23 against 10 min",
+   "result": "held"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "telescope 11 (T series), START is start: median time error within 1 minute of zero",
+   "found": "-1.80 +- 0.56 min",
+   "result": "missed"
+  },
+  {
+   "protocol": "3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "double camera: the pairs decide",
+   "found": "938 pairs share their middle, 3 their start, 52 neither (exact-second comparisons)",
+   "result": "held"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "SD2800: middle of the exposure at 1986-06-04 23:46:22 + 7.5 min Beijing time",
+   "found": "+0.8 min from the prediction, 5 asteroids",
+   "result": "held"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "DA1884: middle of the exposure at 1979-05-27 00:45:12 + 4 min Beijing time",
+   "found": "the plate gives no answer",
+   "result": "not tested"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "DA1885: middle of the exposure at 1979-05-27 00:45:12 + 4 min Beijing time",
+   "found": "-449204.5 min from the prediction, 1 asteroids",
+   "result": "missed"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "DA2861: middle of the exposure at 1981-05-28 01:23:28 + 10 min Beijing time",
+   "found": "+2.2 min from the prediction, 5 asteroids",
+   "result": "held"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "DA2862: middle of the exposure at 1981-05-28 01:23:28 + 10 min Beijing time",
+   "found": "+2.2 min from the prediction, 4 asteroids",
+   "result": "held"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "DA1318: middle of the exposure at 1977-05-15 03:09:40 + 3 min Beijing time",
+   "found": "the plate gives no answer",
+   "result": "not tested"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "SD1782: middle of the exposure at 1983-04-16 03:48:00 + 7.5 min Beijing time",
+   "found": "the plate gives no answer",
+   "result": "not tested"
+  },
+  {
+   "protocol": "4",
+   "design": "prospective",
+   "prediction": "SD2776: middle of the exposure at 1986-06-02 21:42:49 + 55 min Beijing time",
+   "found": "-3.1 min from the prediction, 4 asteroids",
+   "result": "held"
+  },
+  {
+   "protocol": "A2, 1",
+   "design": "prospective",
+   "prediction": "SN, 1964 to 1986: fraction below 0.35, slope within 0.25 of zero",
+   "found": "0.19 +- 0.01, slope -0.11, 2101 plates",
+   "result": "held"
+  },
+  {
+   "protocol": "A2, 2",
+   "design": "prospective",
+   "prediction": "T from 2 April 1957: fraction below 0.35",
+   "found": "-0.04 +- 0.05, slope -0.23, 578 plates",
+   "result": "held"
+  },
+  {
+   "protocol": "A2, 2",
+   "design": "prospective",
+   "prediction": "N from plate N604: fraction below 0.35",
+   "found": "0.76 +- 0.2, slope 0.73, 237 plates",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A2, 3",
+   "design": "prospective",
+   "prediction": "T to 6 January 1957: fraction from 0.7 to 1.3",
+   "found": "1.61 +- 0.16, slope 2.49, 192 plates",
+   "result": "missed"
+  },
+  {
+   "protocol": "A2, 3",
+   "design": "prospective",
+   "prediction": "N to plate N600: fraction from 0.7 to 1.3",
+   "found": "0.92 +- 0.2, slope 1.53, 168 plates",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A2, 4",
+   "design": "prospective",
+   "prediction": "cluster series I to IV: fraction from 0.7 to 1.3",
+   "found": "0.83 +- 0.07, slope 0.95, 203 plates",
+   "result": "held"
+  },
+  {
+   "protocol": "5, 1",
+   "design": "prospective",
+   "prediction": "pulsating stars, Xinglong: best common shift within 20 min of -480 min, and at least 50 in ln L better than universal time",
+   "found": "-499.5 +- 9.8 min, 205.0 better",
+   "result": "held"
+  },
+  {
+   "protocol": "5, 2",
+   "design": "prospective",
+   "prediction": "pulsating stars, Purple Mountain: best common shift within 20 min of zero, and at least 50 in ln L better than Beijing time",
+   "found": "+27.6 +- 23.6 min, 48.7 better",
+   "result": "missed"
+  },
+  {
+   "protocol": "5, 3",
+   "design": "prospective",
+   "prediction": "Xinglong: with exchanged brightnesses the best shift stands out by less than one fifth of the true value",
+   "found": "29.4 against 125.5",
+   "result": "missed"
+  },
+  {
+   "protocol": "5, 3",
+   "design": "prospective",
+   "prediction": "Purple Mountain: with exchanged brightnesses the best shift stands out by less than one fifth of the true value",
+   "found": "17.7 against 34.1",
+   "result": "missed"
+  },
+  {
+   "protocol": "5, 4",
+   "design": "prospective",
+   "prediction": "light curves with plates of both observatories: corrected times better by at least 30 in ln L, and on at least 70 per cent of the stars",
+   "found": "169.0 better, 26 of 29 stars",
+   "result": "held"
+  },
+  {
+   "protocol": "A5, 1",
+   "design": "prospective",
+   "prediction": "DA2093 and DA4138: with the header of the other plate the refraction of both is accepted",
+   "found": "chi2 0.0 and 0.1",
+   "result": "held"
+  },
+  {
+   "protocol": "A5, 1",
+   "design": "prospective",
+   "prediction": "with their own headers at least one of the two is rejected (25 or more)",
+   "found": "chi2 15.3 and 14.9",
+   "result": "missed"
+  },
+  {
+   "protocol": "A5, 2",
+   "design": "prospective",
+   "prediction": "the envelopes of SD1454 to SD1458 say 1982",
+   "found": "4 of 4 (SD1458 has no envelope image)",
+   "result": "held"
+  },
+  {
+   "protocol": "A5, 3",
+   "design": "prospective",
+   "prediction": "the envelopes of the plates with exchanged dates carry the recorded dates",
+   "found": "3 of 3",
+   "result": "held"
+  },
+  {
+   "protocol": "A5, 4",
+   "design": "prospective",
+   "prediction": "G63062 has an envelope of 1963",
+   "found": "the archive has no image of this envelope",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A6",
+   "design": "prospective",
+   "prediction": "SD1454: middle of the exposure at 1982-02-24 20:40:30 Beijing time",
+   "found": "the plate gives no answer by the rule, its best night is the predicted one (-1.8 min)",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A6",
+   "design": "prospective",
+   "prediction": "SD1455: middle of the exposure at 1982-02-24 20:49:30 Beijing time",
+   "found": "the plate gives no answer",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A6",
+   "design": "prospective",
+   "prediction": "DA2093: middle of the exposure at 1985-09-24 00:58:00 Beijing time",
+   "found": "the plate gives no answer",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A6",
+   "design": "prospective",
+   "prediction": "DA4138: middle of the exposure at 1979-10-30 00:44:00 Beijing time",
+   "found": "+0.7 min from the prediction, 4 asteroids",
+   "result": "held"
+  },
+  {
+   "protocol": "6, 1",
+   "design": "mixed / post-hoc rule",
+   "prediction": "filters: at least 95 per cent of the flagged plates pass the test of the four quarters",
+   "found": "50 of 52 (96.2 per cent)",
+   "result": "held"
+  },
+  {
+   "protocol": "6, 2",
+   "design": "mixed / post-hoc rule",
+   "prediction": "stretch of 21/22 January 1983: all plates inside fail, all comparison plates pass (controls on both sides)",
+   "found": "12 of 12 fail, 14 of 14 pass",
+   "result": "held"
+  },
+  {
+   "protocol": "6, 2",
+   "design": "mixed / post-hoc rule",
+   "prediction": "stretch of 11/12 September 1980: all plates inside fail, all comparison plates pass (preceding controls only)",
+   "found": "10 of 10 fail, 4 of 4 pass",
+   "result": "held"
+  },
+  {
+   "protocol": "6, 3",
+   "design": "mixed / post-hoc rule",
+   "prediction": "the envelopes of the two stretches say 103a-O and GG13 like the archive",
+   "found": "22 of 22 read",
+   "result": "held"
+  },
+  {
+   "protocol": "6, 4",
+   "design": "mixed / post-hoc rule",
+   "prediction": "exchanged neighbours with star times more than half an hour apart (only SD877 and SD878): chi2 lower by more than 9 with the record of the other plate",
+   "found": "90.8 becomes 3.5",
+   "result": "held"
+  },
+  {
+   "protocol": "6, 5",
+   "design": "prospective",
+   "prediction": "plates whose star lists had not been read: at most 4 flagged",
+   "found": "0 of 77",
+   "result": "held"
+  },
+  {
+   "protocol": "A7",
+   "design": "question",
+   "prediction": "how many plates after midnight carry the date of the evening? (question without a prediction)",
+   "found": "2 of 54, 3.7 per cent (0.5 to 12.7)",
+   "result": "not tested"
+  },
+  {
+   "protocol": "A9, 6a",
+   "design": "prospective",
+   "prediction": "lines of asteroids on drawn scans of telescope 09: on every scan with two lines the middle lies nearer to START_O than to START_O + half the exposure, median within 4 min of START_O",
+   "found": "3 of 4 scans, median +3.8 min",
+   "result": "missed"
+  },
+  {
+   "protocol": "A9, 6b",
+   "design": "prospective",
+   "prediction": "short plates: at least half of the asteroids with a line show the second mark. Long plates: at most one in ten",
+   "found": "short 4 of 11 (missed); long 0 of 0 (not tested)",
+   "result": "missed"
+  },
+  {
+   "protocol": "A9, 6c",
+   "design": "prospective",
+   "prediction": "at places moved by 5 arcmin fewer than 3 per cent show a line",
+   "found": "1 of 152",
+   "result": "held"
+  },
+  {
+   "protocol": "A9, 7a",
+   "design": "prospective",
+   "prediction": "telescopes 10 and 11: the best minute lies nearer to the start before the change and nearer to the middle after it (0 middle, 1 start)",
+   "found": "N after the change: 0.18 +- 0.17 (3 plates); N before the change: 0.74 +- 0.28 (1 plates); T before the change: 0.75 +- 0.31 (3 plates)",
+   "result": "held"
+  },
+  {
+   "protocol": "A9, 7b",
+   "design": "prospective",
+   "prediction": "the two groups differ by at least 3 times their joint error",
+   "found": "0.56 +- 0.27",
+   "result": "missed"
+  },
+  {
+   "protocol": "A10, 8a",
+   "design": "prospective",
+   "prediction": "pixels along the paths of the asteroids, telescope 09: on every scan the best middle lies within 5 min of START_O and ln L of the middle is at least 4 above the start",
+   "found": "middle at +0, -1, +6, +1, +0 min, ln L +87, +78, +56, +76, +40",
+   "result": "missed"
+  },
+  {
+   "protocol": "A10, 8b",
+   "design": "prospective",
+   "prediction": "a second exposure raises ln L by at least 4 on every short scan and does not raise it on the long ones",
+   "found": "short +50, +44, +21, long -25, -29",
+   "result": "held"
+  },
+  {
+   "protocol": "A10, 8c",
+   "design": "prospective",
+   "prediction": "telescope 11: ln L of the middle minus the start sums up to less than -4 before the change and to more than +4 after it",
+   "found": "before -32.9 (3 scans), after +16.7 (3 scans)",
+   "result": "held"
+  },
+  {
+   "protocol": "A10, 8d",
+   "design": "prospective",
+   "prediction": "on every scan ln L on the path is higher than on four paths beside it",
+   "found": "10 of 11 scans (not on T2249)",
+   "result": "missed"
+  }
+ ]
+}

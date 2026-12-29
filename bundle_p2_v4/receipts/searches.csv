@@ -1,0 +1,41 @@
+where,words,searched_utc,hits_read,earlier_reports,remark
+Zenodo,"""China Astronomical Plates""",2026-12-28T21:33:20Z,1,0,"1 hits in all, 1 name one of the observatories or this archive"
+DataCite,"""China Astronomical Plates""",2026-12-28T21:33:21Z,2,0,"2 hits in all, 2 name one of the observatories or this archive"
+Zenodo,Chinese astronomical plates time,2026-12-28T21:33:31Z,10,0,"639747 hits in all, 1 name one of the observatories or this archive"
+DataCite,Chinese astronomical plates time,2026-12-28T21:33:33Z,10,0,"14 hits in all, 0 name one of the observatories or this archive"
+Zenodo,Purple Mountain Observatory plates universal time start middle exposure,2026-12-28T21:33:53Z,10,0,"873328 hits in all, 10 name one of the observatories or this archive"
+DataCite,Purple Mountain Observatory plates universal time start middle exposure,2026-12-28T21:33:58Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+Zenodo,Xinglong Schmidt plates Beijing time,2026-12-28T21:34:03Z,10,0,"611003 hits in all, 9 name one of the observatories or this archive"
+DataCite,Xinglong Schmidt plates Beijing time,2026-12-28T21:34:13Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+Zenodo,"""10.12149/100742""",2026-12-28T21:34:26Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+DataCite,10.12149/100742,2026-12-28T21:34:33Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+Zenodo,"""10.12149/103032""",2026-12-28T21:34:44Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+DataCite,10.12149/103032,2026-12-28T21:34:48Z,1,0,"1 hits in all, 1 name one of the observatories or this archive"
+Zenodo,phot_r_mean_mag,2026-12-28T21:34:51Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+Zenodo,START_O TIMESYS plates,2026-12-28T21:34:56Z,5,0,"47397 hits in all, 0 name one of the observatories or this archive"
+Crossref,China Astronomical Plates START_O time system,2026-12-28T21:35:00Z,10,0,"11097796 hits in all, 0 name one of the observatories or this archive"
+Crossref,10.12149/100742 10.12149/103032,2026-12-28T21:35:05Z,10,0,"6620502 hits in all, 0 name one of the observatories or this archive"
+Crossref,Xinglong Purple Mountain photographic plates Beijing time,2026-12-28T21:35:09Z,10,0,"2429454 hits in all, 1 name one of the observatories or this archive"
+arXiv,"all:""astronomical plates"" AND all:China",2026-12-28T21:35:10Z,2,0,"2 hits in all, 1 name one of the observatories or this archive"
+arXiv,"all:""photographic plates"" AND all:""Beijing time""",2026-12-28T21:35:10Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+arXiv,"all:""photographic plates"" AND all:Xinglong",2026-12-28T21:35:11Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+arXiv,"all:""photographic plates"" AND all:""Purple Mountain""",2026-12-28T21:35:12Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+arXiv,all:phot_r_mean_mag OR all:START_O,2026-12-28T21:35:13Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+GitHub repositories,china astronomical plates,2026-12-28T21:35:14Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+GitHub repositories,legacyplate,2026-12-28T21:35:15Z,0,0,"0 hits in all, 0 name one of the observatories or this archive"
+GitHub repositories,chinese plate archive,2026-12-28T21:35:16Z,1,0,"1 hits in all, 0 name one of the observatories or this archive"
+GitHub repositories,blinddate,2026-12-28T21:35:17Z,10,0,"118 hits in all, 0 name one of the observatories or this archive"
+Web search,China-VO digitized astronomical photographic plates database Shanghai Astronomical Observatory released single-exposure images observation time catalog 2024 2025,2026-12-28T10:53:10Z,10,0,papers and pages of the archive itself
+Web search,Chinese digitized astronomical plates observation time error Beijing time UT sidereal time FITS header TIMESYS correction Shanghai plate archive legacy plates NADC,2026-12-28T10:55:00Z,10,0,"two papers on the archive, papers on other archives. None speaks of the clock of these plates"
+Web search,"in Chinese: astronomical plates, digitization, observing time, Beijing time, universal time, sidereal time, error, plate library, START_O, TIMESYS, Shanghai Observatory, Purple Mountain Observatory",2026-12-28T11:51:06Z,9,0,release notes. None names a clock
+Web search,"Chinese astronomical plates digitized archive observation time errors ""Beijing time"" UT sidereal time plate archive NADC 100742 asteroid light time correction",2026-12-28T11:51:07Z,10,0,"two papers on the archive, papers on other archives. None speaks of the clock of these plates"
+Web search,hour angle or observation time of a photographic plate from differential refraction astrometric distortion determine time of old plates blind dating,2026-12-28T11:51:08Z,10,0,no earlier use of refraction as a clock for an archive found. This proves nothing
+Web search,"China astronomical plates digitized archive START_O ""Beijing time"" wrong observation time universal time error",2026-12-28T14:21:17Z,9,0,"two papers on the archive, papers on other archives. None speaks of the clock of these plates"
+Web search,"in Chinese: Chinese astronomical plates, digitization, observing time, Beijing time, universal time, error, plate database",2026-12-28T14:21:17Z,9,0,release notes and the usage guide of the archive. None names a clock
+Web search,Purple Mountain Observatory photographic plates digitized recorded time middle of exposure not start asteroid positions correction,2026-12-28T14:21:18Z,9,0,nothing on start or middle
+Web search,"in Chinese: astronomical plates, Purple Mountain Observatory, Xinglong, Schmidt, filter, wrong record, middle of the exposure, digitization, star catalogue",2026-12-28T14:21:18Z,9,0,nothing on wrong filters or on the middle of the exposure
+Web search,"""Ulugh Beg Astronomical Institute"" digitized plates FITS header TIMESYS UT DATE_B1 exposure Shanghai Astronomical Observatory arXiv",2026-12-28T14:22:00Z,10,0,"the sister archive of Uzbek plates, scanned by the same laboratory, uses the same header and names UT (MNRAS 547, stag335, Table A1)"
+Web search,"Chinese digitized plates light curves dataset 103032 ""exposure start"" time system UT Beijing time offset 8 hours variable stars Shang",2026-12-28T14:22:01Z,9,0,papers and pages of the two releases. None names a clock
+Web search,China astronomical plates digitized archive START_O middle of exposure Beijing time error corrected observation times,2026-12-28T16:21:30Z,10,0,"papers and pages of the archive itself, papers on other archives. None speaks of the clock or the middle on these plates"
+Web search,"in Chinese: Chinese astronomical plates, digitization, observing time, Beijing time, universal time, middle of the exposure, error, Purple Mountain Observatory, Xinglong, plate database",2026-12-28T16:21:30Z,9,0,release notes and the usage guide of the archive. None names a clock or the middle
+Web search,"in Chinese: Xinglong 60/90 Schmidt photographic plates, digitization, start of exposure, Beijing time, conversion, universal time, Shanghai Observatory",2026-12-28T14:22:02Z,10,0,nothing on the clock of the plates

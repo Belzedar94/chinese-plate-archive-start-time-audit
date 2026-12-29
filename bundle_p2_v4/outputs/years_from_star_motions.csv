@@ -1,0 +1,27 @@
+filename,plate,object,recorded_date,year_from_stars,error_years,difference_years,sigma,quarters_that_agree,explained_by
+SH5601G63062001,G63062,KNO180,1956-03-11,1963.69,0.14,7.5,54.1,4 of 4,
+SH5601G56018001,G56018,KNO141,1956-07-10,1959.77,0.10,3.2,31.4,4 of 4,"record of another plate, exchanged, belongs to G59038"
+BJ7904DA2093001,DA2093,TT Ari,1979-10-29,1985.76,0.23,5.9,25.3,4 of 4,"record of another plate, exchanged, belongs to DA4138"
+BJ8504DA4138001,DA4138,TT Ari,1985-09-24,1979.81,0.25,-5.9,23.8,4 of 4,"record of another plate, exchanged, belongs to DA2093"
+SH1301CL31001,CL31,NGC7089,1913-09-28,1919.54,0.29,5.8,20.0,0 of 0,
+SH5901G59038001,G59038,KNO141,1959-09-27,1956.66,0.16,-3.1,19.1,4 of 4,"record of another plate, exchanged, belongs to G56018"
+SH2301CL56001,CL56,NGC 7089,1923-10-14,1916.35,0.50,-7.4,14.8,0 of 0,
+SH1901CL53001,CL53,NGC 7089,1919-10-20,1923.86,0.29,4.1,13.8,0 of 0,
+SH5701G57035001,G57035,KNO33,1957-11-01,1956.74,0.10,-1.1,11.0,4 of 4,"record of another plate, exchanged, belongs to 56051"
+SH5601G56051001,56051,KNO33,1956-11-05,1957.93,0.12,1.1,9.0,4 of 4,"record of another plate, exchanged, belongs to G57035"
+SH1601358001,Q358,NGC6530,1916-05-16,1912.83,0.40,-3.5,8.8,0 of 0,
+BJ6804DA694001,DA694,A570,1968-01-28,1971.73,0.43,3.7,8.5,4 of 4,
+SH600161077001,61077,KNO30,1960-12-06,1962.11,0.15,1.2,7.9,0 of 0,
+ZT5811T1368001,T1368,(40)Harmonia,1958-02-11,1962.28,0.54,4.2,7.8,0 of 0,
+BJ8203SD1457001,SD1457,-999,1983-06-06,1982.32,0.17,-1.1,6.5,4 of 4,"record of another plate, copied, belongs to SD1857"
+ZT6211T2829001,T2829,(44)Nysa,1962-03-30,1958.71,0.55,-3.5,6.4,0 of 0,
+BJ9003SD2891001,SD2891a,-999,1987-12-20,1991.19,0.51,3.2,6.3,3 of 4,"record of another plate, exchanged, belongs to SD2891b"
+SH5701CL57003001,57003,M42,1957-02-11,1959.02,0.32,1.9,6.0,0 of 0,
+BJ8203SD1458001,SD1458,Sco-Oph,1983-06-06,1982.42,0.17,-1.0,5.9,2 of 4,"record of another plate, copied, belongs to SD1858 (not in the archive)"
+SH6401V64094001,V64094,V487 Sco,1964-08-04,1965.82,0.21,1.2,5.9,3 of 4,
+BJ8203SD1456001,SD1456,-999,1983-06-06,1982.42,0.19,-1.0,5.3,3 of 4,"record of another plate, copied, belongs to SD1856"
+YN8105249001,249,M53,1981-03-02,1978.03,0.60,-3.1,5.2,0 of 0,
+BJ8203SD1454001,SD1454,339+88Degree1,1983-06-05,1982.24,0.24,-1.2,5.0,3 of 4,"record of another plate, copied, belongs to SD1854"
+BJ8703SD2891001,SD2891b,NGC 7000,1990-08-22,1988.12,0.51,-2.5,5.0,3 of 4,"record of another plate, exchanged, belongs to SD2891a"
+BJ8203SD1455001,SD1455,-999,1983-06-06,1982.30,0.25,-1.1,4.6,4 of 4,"record of another plate, copied, belongs to SD1855"
+BJ7404DA1119001,DA1119,M6,1974-06-25,1976.51,0.47,2.0,4.3,2 of 4,

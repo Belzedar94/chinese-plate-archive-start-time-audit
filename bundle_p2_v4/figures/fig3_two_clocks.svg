@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="405" viewBox="0 0 860 405" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>One column, two clocks</title>
+<desc>Refraction time minus recorded START_O read as universal time (exposure middle), single-interval plates with width &lt; 2 h.
+Each bar is 0.5 h wide; vertical scales differ. Universal time puts plates near 0 h; Beijing time near -8 h.</desc>
+<rect width="860" height="405" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="16.5" fill="#191919" text-anchor="start" font-weight="bold">One column, two clocks</text>
+<text x="24.0" y="52.0" font-size="11.8" fill="#666666" text-anchor="start" font-weight="normal">Refraction time minus recorded START_O read as universal time (exposure middle), single-interval plates with width &lt; 2 h.</text>
+<text x="24.0" y="68.0" font-size="11.8" fill="#666666" text-anchor="start" font-weight="normal">Each bar is 0.5 h wide; vertical scales differ. Universal time puts plates near 0 h; Beijing time near -8 h.</text>
+<line x1="90.0" y1="208.0" x2="810.0" y2="208.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="212.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="90.0" y1="147.1" x2="810.0" y2="147.1" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="151.1" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1000</text>
+<rect x="91.0" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="105.7" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="120.4" y="207.8" width="12.7" height="0.2" fill="#257de0"/>
+<rect x="135.1" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="149.8" y="207.8" width="12.7" height="0.2" fill="#257de0"/>
+<rect x="164.5" y="207.8" width="12.7" height="0.2" fill="#257de0"/>
+<rect x="179.2" y="206.8" width="12.7" height="1.2" fill="#257de0"/>
+<rect x="193.9" y="199.4" width="12.7" height="8.6" fill="#257de0"/>
+<rect x="208.6" y="108.0" width="12.7" height="100.0" fill="#257de0"/>
+<rect x="223.2" y="196.5" width="12.7" height="11.5" fill="#257de0"/>
+<rect x="237.9" y="205.7" width="12.7" height="2.3" fill="#257de0"/>
+<rect x="252.6" y="207.7" width="12.7" height="0.3" fill="#257de0"/>
+<rect x="267.3" y="207.6" width="12.7" height="0.4" fill="#257de0"/>
+<rect x="282.0" y="207.8" width="12.7" height="0.2" fill="#257de0"/>
+<rect x="296.7" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="311.4" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="326.1" y="207.7" width="12.7" height="0.3" fill="#257de0"/>
+<rect x="340.8" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="370.2" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="414.3" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="443.7" y="207.3" width="12.7" height="0.7" fill="#257de0"/>
+<rect x="458.3" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="502.4" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="561.2" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="590.6" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="634.7" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="664.1" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="678.8" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="693.4" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="708.1" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="722.8" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="737.5" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<rect x="766.9" y="207.9" width="12.7" height="0.1" fill="#257de0"/>
+<text x="810.0" y="112.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="normal">Beijing (Xinglong / pre-1968), 2,097 plates</text>
+<text x="97.3" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">-12</text>
+<text x="214.9" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">-8</text>
+<text x="332.4" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">-4</text>
+<text x="450.0" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<text x="567.6" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">+4</text>
+<text x="685.1" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">+8</text>
+<text x="802.7" y="223.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">+12</text>
+<line x1="90.0" y1="353.0" x2="810.0" y2="353.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="357.0" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">0</text>
+<line x1="90.0" y1="309.2" x2="810.0" y2="309.2" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="313.2" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">1000</text>
+<line x1="90.0" y1="265.5" x2="810.0" y2="265.5" stroke="#e4e4e4" stroke-width="1"/>
+<text x="82.0" y="269.5" font-size="11" fill="#666666" text-anchor="end" font-weight="normal">2000</text>
+<rect x="105.7" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="208.6" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="223.2" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="252.6" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="282.0" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="296.7" y="352.8" width="12.7" height="0.2" fill="#f47230"/>
+<rect x="311.4" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="326.1" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="340.8" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="355.5" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="370.2" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="384.9" y="352.6" width="12.7" height="0.4" fill="#f47230"/>
+<rect x="399.6" y="352.3" width="12.7" height="0.7" fill="#f47230"/>
+<rect x="414.3" y="350.5" width="12.7" height="2.5" fill="#f47230"/>
+<rect x="429.0" y="342.6" width="12.7" height="10.4" fill="#f47230"/>
+<rect x="443.7" y="253.0" width="12.7" height="100.0" fill="#f47230"/>
+<rect x="458.3" y="337.7" width="12.7" height="15.3" fill="#f47230"/>
+<rect x="473.0" y="348.9" width="12.7" height="4.1" fill="#f47230"/>
+<rect x="487.7" y="350.9" width="12.7" height="2.1" fill="#f47230"/>
+<rect x="502.4" y="351.7" width="12.7" height="1.3" fill="#f47230"/>
+<rect x="517.1" y="352.3" width="12.7" height="0.7" fill="#f47230"/>
+<rect x="531.8" y="352.2" width="12.7" height="0.8" fill="#f47230"/>
+<rect x="546.5" y="352.3" width="12.7" height="0.7" fill="#f47230"/>
+<rect x="561.2" y="352.5" width="12.7" height="0.5" fill="#f47230"/>
+<rect x="575.9" y="352.6" width="12.7" height="0.4" fill="#f47230"/>
+<rect x="590.6" y="352.8" width="12.7" height="0.2" fill="#f47230"/>
+<rect x="605.3" y="352.8" width="12.7" height="0.2" fill="#f47230"/>
+<rect x="620.0" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="634.7" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="649.4" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="664.1" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<rect x="678.8" y="352.9" width="12.7" height="0.1" fill="#f47230"/>
+<rect x="708.1" y="353.0" width="12.7" height="0.0" fill="#f47230"/>
+<text x="810.0" y="257.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="normal">Purple Mountain, 3,236 plates</text>
+<text x="97.3" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">-12</text>
+<text x="214.9" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">-8</text>
+<text x="332.4" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">-4</text>
+<text x="450.0" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<text x="567.6" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">+4</text>
+<text x="685.1" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">+8</text>
+<text x="802.7" y="368.0" font-size="11.5" fill="#666666" text-anchor="middle" font-weight="normal">+12</text>
+<text x="450.0" y="393.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">hours</text>
+</svg>

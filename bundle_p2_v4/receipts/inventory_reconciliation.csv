@@ -1,0 +1,6 @@
+filename,in_live_fits_index,in_live_out_index,in_live_phot_index,disposition,note
+BJ8203SD1404001,yes,yes,yes,included_v2,"Timed Xinglong Schmidt plate absent from v1 CSV; squeeze min chi2=49.45 (>9, refraction-unusable), assigned BT by block (series_only) without inflating proven counts."
+YN8105Y2001,yes,yes,yes,included_v2,"Untimed Yunnan plate (START_O=-999, EXP_O=-999) absent from v1 CSV; reconciled into 15,696 full image inventory."
+YN8105Y5001,yes,yes,yes,included_v2,"Untimed Yunnan plate (START_O=-999, EXP_O=-999) absent from v1 CSV; reconciled into 15,696 full image inventory."
+YN8105Y6001,yes,yes,yes,included_v2,"Untimed Yunnan plate (START_O=-999, EXP_O=-999) absent from v1 CSV; reconciled into 15,696 full image inventory."
+BJ8703SD2899001,no,no,yes,phot_only_exact_stem_aliased_to_BJ87003SD2899001,"Literal photometric file BJ8703SD2899001-B.fits (short-key FITS endpoint returns HTTP 200 HTML warning) is absent by exact stem from fits/ and out/, but source-level crosswalk (receipts/sd2899_source_crosswalk.csv) proves 12114/12114 identical Gaia DR2 IDs and (RA,Dec,X,Y,mag) with image file BJ87003SD2899001.out. Exact filename-stem join: 15679 common, 17 image-only, 1 photometry-only, 10718 in batch; exposure-level join counting this alias once (no global zero-stripping): 15680 common, 16 image-only, 0 photometry-only, 10719 in batch."

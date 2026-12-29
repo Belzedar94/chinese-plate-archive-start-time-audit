@@ -1,0 +1,145 @@
+{
+ "target_caught": true,
+ "revision": 4,
+ "hunt": "misdated-historical-images",
+ "hunt_url": "https://skydex.org/hunts/misdated-historical-images",
+ "title": "The start time in the Chinese plate archive holds four different things",
+ "claim_type": "systematic error in the records of a public plate archive, with its causes/limits, and a corrected table",
+ "proposed_tier": "S",
+ "proposed_evidence": "E2",
+ "category": "INFRA",
+ "fallback_if_the_reach_is_not_accepted": "A, E2, INFRA",
+ "certified": false,
+ "published": false,
+ "state": "sealed locally (revision 4), waits for the outside check",
+ "archive": {
+  "name": "Digitized Data of China Astronomical Plates",
+  "doi": "10.12149/100742",
+  "records": 15696,
+  "with_date_and_time": 13975,
+  "public_inventory_reconciled": true,
+  "read_on": "2026-12-29"
+ },
+ "batch_count": 10733,
+ "batch_threshold": "abs(start_ut_minus_START_O_min) > 0.5 min, decided clock and non-open event, confidence in {shown on the plate, by its series plate agrees, by its series}",
+ "batch": {
+  "middle_of_the_exposure_stored_as_its_start": 5888,
+  "clock_is_not_universal_time_and_not_named": 4845,
+  "shown_on_the_plate_itself": 5306,
+  "by_its_series_and_the_plate_agrees": 3185,
+  "by_its_series_only": 2242
+ },
+ "not_in_the_batch": {
+  "right_as_recorded": 2123,
+  "ut_midpoint_duration_unknown": 40,
+  "ut_midpoint_half_minute_tie": 28,
+  "event_open_start_or_middle_undecided": 186,
+  "clock_named_by_the_archive": 152,
+  "only_likely": 51,
+  "clock_known_but_date_open": 9,
+  "record_of_another_plate": 21,
+  "no_clock_decided": 632
+ },
+ "status_right_literal_vs_exclusive_partition": {
+  "exclusive_partition_right_as_recorded": 2123,
+  "literal_status_eq_right": 2135,
+  "breakdown": {
+   "clock_known_but_date_open": 2,
+   "clock_named_by_the_archive": 3,
+   "only_likely": 7,
+   "right_as_recorded": 2123
+  }
+ },
+ "partition_sum_check": 13975,
+ "coverage": {
+  "populated_recorded_instant_ut": 13322,
+  "populated_start_ut_all": 13107,
+  "populated_start_ut_normal_decided": 13094,
+  "populated_start_ut_replaced_records": 13,
+  "populated_middle_ut_all": 13122,
+  "populated_both_start_and_middle_all": 13080,
+  "populated_both_start_and_middle_normal_decided": 13067,
+  "usable_start_ut": 13047,
+  "usable_middle_ut": 13063,
+  "batch_with_both_start_and_middle": 10716,
+  "batch_start_only_missing_duration": 17
+ },
+ "other_errors": {
+  "suspect_records_of_other_plates": 24,
+  "suspect_records_by_kind": {
+   "copied": 6,
+   "exchanged, seen in the star colours": 10,
+   "exchanged, seen in the star motions": 8
+  },
+  "suspect_records_supplying_replacement_start_ut": 13,
+  "target_field_mismatch_flagged": [
+   "ZT5711T1930001"
+  ],
+  "protocol3_numbered_object_test_status": "incomplete_delimited_to_mpc_linked_subset_plus_t1930_horizons_check",
+  "protocol3_numbered_object_census": {
+   "raw_parenthesized_tokens": {
+    "plates": 5948,
+    "pairs": 10681,
+    "mpc_linked_plates": 4068,
+    "mpc_linked_pairs": 6912,
+    "fully_linked_plates": 3115,
+    "partial_plates": 953,
+    "wholly_unlinked_plates": 1880,
+    "unlinked_pairs_on_partial_plates": 1379,
+    "unlinked_pairs_on_wholly_unlinked_plates": 2390,
+    "max_oc_deg": 0.769024
+   },
+   "confirmed_minor_planet_target": {
+    "plates": 5675,
+    "pairs": 10408,
+    "mpc_linked_plates": 4068,
+    "mpc_linked_pairs": 6912,
+    "fully_linked_plates": 3115,
+    "partial_plates": 953,
+    "wholly_unlinked_plates": 1607,
+    "unlinked_pairs_on_partial_plates": 1379,
+    "unlinked_pairs_on_wholly_unlinked_plates": 2117
+   },
+   "non_asteroid_field_annotation_plates": 167,
+   "ambiguous_parenthesized_token_plates": 106,
+   "linked_pairs_omitted_by_classification": 0
+  },
+  "plates_of_two_nights_with_anomalous_effective_colour": 22,
+  "single_plates_with_anomalous_effective_colour": 15
+ },
+ "also_affected": {
+  "name": "Photometric Catalogs of Single-exposure Plates and Variable Candidates",
+  "doi": "10.12149/103032",
+  "plates_in_photometric_index": 15680,
+  "exact_filename_stem_join": {
+   "common": 15679,
+   "image_only": 17,
+   "photometry_only": 1,
+   "photometry_only_keys": [
+    "BJ8703SD2899001"
+   ],
+   "in_repaired_batch": 10718
+  },
+  "exposure_level_join_with_demonstrated_sd2899_alias": {
+   "common": 15680,
+   "image_only": 16,
+   "photometry_only": 0,
+   "in_repaired_batch": 10719,
+   "demonstrated_alias": {
+    "BJ8703SD2899001": "BJ87003SD2899001"
+   },
+   "alias_matched_sources": 12114,
+   "global_zero_stripping_applied": false
+  }
+ },
+ "root_cause": "Measured pattern: START_O holds unlabelled Beijing time, 12-hour Beijing time, sidereal time, or universal time (with TIMESYS = -999), and on Purple Mountain asteroid series and Qingdao comet series holds exposure midpoints instead of starts. Inferred history (no archive data-entry logs are available, and public envelope images are absent for Purple Mountain telescopes 09 and 10): envelope times appear to have been transcribed without a clock tag and converted to universal time only on some nights or series, while midpoints entered START_O at an unrecorded stage.",
+ "earlier_reports_found": 0,
+ "overlap_with_bloom_2026": 0,
+ "overlap_with_skydex": 0,
+ "novelty_scope_note": "provisional negative screen on 2026-12-29 UTC across SkyDex (all 10 hunt entries), arXiv, Crossref, DataCite, Zenodo, GitHub, and targeted English/Chinese web searches; does not prove absolute priority or nonpublic knowledge",
+ "predictions": {
+  "held": 42,
+  "missed": 18,
+  "not tested": 12
+ }
+}
